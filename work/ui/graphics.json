@@ -1,0 +1,1990 @@
+{
+ "1481": {
+  "path": "data/menu/cm/cm_h00.gim",
+  "width": 54,
+  "height": 18,
+  "text": "Kata.",
+  "copies": 1
+ },
+ "1482": {
+  "path": "data/menu/cm/cm_h01.gim",
+  "width": 54,
+  "height": 18,
+  "text": "Hira.",
+  "copies": 1
+ },
+ "1483": {
+  "path": "data/menu/cm/cm_h02.gim",
+  "width": 54,
+  "height": 18,
+  "text": "ABC",
+  "copies": 1
+ },
+ "1484": {
+  "path": "data/menu/cm/cm_h03.gim",
+  "width": 54,
+  "height": 18,
+  "text": "Other",
+  "copies": 1
+ },
+ "1485": {
+  "path": "data/menu/cm/cm_h04.gim",
+  "width": 90,
+  "height": 18,
+  "text": "Done",
+  "copies": 1
+ },
+ "1486": {
+  "path": "data/menu/cm/cm_h05.gim",
+  "width": 54,
+  "height": 18,
+  "text": "Kata.",
+  "copies": 1
+ },
+ "1487": {
+  "path": "data/menu/cm/cm_h06.gim",
+  "width": 54,
+  "height": 18,
+  "text": "Hira.",
+  "copies": 1
+ },
+ "1488": {
+  "path": "data/menu/cm/cm_h07.gim",
+  "width": 54,
+  "height": 18,
+  "text": "ABC",
+  "copies": 1
+ },
+ "1489": {
+  "path": "data/menu/cm/cm_h08.gim",
+  "width": 54,
+  "height": 18,
+  "text": "Other",
+  "copies": 1
+ },
+ "1490": {
+  "path": "data/menu/cm/cm_h09.gim",
+  "width": 90,
+  "height": 18,
+  "text": "Done",
+  "copies": 1
+ },
+ "1503": {
+  "path": "data/menu/cm/cm_s05.gim",
+  "width": 94,
+  "height": 52,
+  "text": "Cpl.",
+  "copies": 1
+ },
+ "1515": {
+  "path": "data/menu/co/co_s00.gim",
+  "width": 34,
+  "height": 14,
+  "text": "Fire",
+  "copies": 1
+ },
+ "1516": {
+  "path": "data/menu/co/co_s01.gim",
+  "width": 34,
+  "height": 14,
+  "text": "Melee",
+  "copies": 1
+ },
+ "1517": {
+  "path": "data/menu/co/co_s02.gim",
+  "width": 46,
+  "height": 14,
+  "text": "Sub",
+  "copies": 1
+ },
+ "1518": {
+  "path": "data/menu/co/co_s03.gim",
+  "width": 62,
+  "height": 14,
+  "text": "Boost",
+  "copies": 1
+ },
+ "1519": {
+  "path": "data/menu/co/co_s04.gim",
+  "width": 40,
+  "height": 14,
+  "text": "Guard",
+  "copies": 1
+ },
+ "1520": {
+  "path": "data/menu/co/co_s05.gim",
+  "width": 58,
+  "height": 14,
+  "text": "Lock On",
+  "copies": 1
+ },
+ "1521": {
+  "path": "data/menu/co/co_s06.gim",
+  "width": 62,
+  "height": 14,
+  "text": "Special",
+  "copies": 1
+ },
+ "1522": {
+  "path": "data/menu/co/co_s07.gim",
+  "width": 56,
+  "height": 14,
+  "text": "Alt. Fire",
+  "copies": 1
+ },
+ "1524": {
+  "path": "data/menu/co/co_s09.gim",
+  "width": 56,
+  "height": 14,
+  "text": "Camera",
+  "copies": 1
+ },
+ "1778": {
+  "path": "data/menu/mission/br_w00.gim",
+  "width": 78,
+  "height": 20,
+  "text": "Objectives",
+  "copies": 1
+ },
+ "1790": {
+  "path": "data/menu/mission/mi_p02.gim",
+  "width": 28,
+  "height": 14,
+  "text": "ARM",
+  "copies": 1
+ },
+ "1791": {
+  "path": "data/menu/mission/mi_p03.gim",
+  "width": 28,
+  "height": 14,
+  "text": "MOB",
+  "copies": 1
+ },
+ "1792": {
+  "path": "data/menu/mission/mi_p04.gim",
+  "width": 28,
+  "height": 14,
+  "text": "THR",
+  "copies": 1
+ },
+ "1793": {
+  "path": "data/menu/mission/mi_p05.gim",
+  "width": 28,
+  "height": 14,
+  "text": "Type",
+  "copies": 1
+ },
+ "1794": {
+  "path": "data/menu/mission/mi_p06.gim",
+  "width": 28,
+  "height": 14,
+  "text": "RNG",
+  "copies": 1
+ },
+ "1795": {
+  "path": "data/menu/mission/mi_p07.gim",
+  "width": 28,
+  "height": 14,
+  "text": "MEL",
+  "copies": 1
+ },
+ "1796": {
+  "path": "data/menu/mission/mi_p08.gim",
+  "width": 28,
+  "height": 14,
+  "text": "DEF",
+  "copies": 1
+ },
+ "1797": {
+  "path": "data/menu/mission/mi_p09.gim",
+  "width": 28,
+  "height": 14,
+  "text": "SEN",
+  "copies": 1
+ },
+ "1819": {
+  "path": "data/menu/mission/mi_t12.gim",
+  "width": 70,
+  "height": 10,
+  "text": "Select Gender",
+  "copies": 1
+ },
+ "1838": {
+  "path": "data/menu/mission/class/cf_m00.gim",
+  "width": 94,
+  "height": 30,
+  "text": "Corporal",
+  "copies": 1
+ },
+ "1839": {
+  "path": "data/menu/mission/class/cf_m01.gim",
+  "width": 94,
+  "height": 30,
+  "text": "Sergeant",
+  "copies": 1
+ },
+ "1840": {
+  "path": "data/menu/mission/class/cf_m02.gim",
+  "width": 94,
+  "height": 30,
+  "text": "Master Sgt.",
+  "copies": 1
+ },
+ "1841": {
+  "path": "data/menu/mission/class/cf_m03.gim",
+  "width": 94,
+  "height": 30,
+  "text": "Ensign",
+  "copies": 1
+ },
+ "1842": {
+  "path": "data/menu/mission/class/cf_m04.gim",
+  "width": 94,
+  "height": 30,
+  "text": "Lieutenant",
+  "copies": 1
+ },
+ "1843": {
+  "path": "data/menu/mission/class/cf_m05.gim",
+  "width": 94,
+  "height": 30,
+  "text": "Captain",
+  "copies": 1
+ },
+ "1844": {
+  "path": "data/menu/mission/class/cf_m06.gim",
+  "width": 94,
+  "height": 30,
+  "text": "Major",
+  "copies": 1
+ },
+ "1845": {
+  "path": "data/menu/mission/class/cf_m07.gim",
+  "width": 94,
+  "height": 30,
+  "text": "Commander",
+  "copies": 1
+ },
+ "1846": {
+  "path": "data/menu/mission/class/cf_m08.gim",
+  "width": 94,
+  "height": 30,
+  "text": "Colonel",
+  "copies": 1
+ },
+ "1939": {
+  "path": "data/menu/mission/ti/tb_mv_00.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Those Who Seek War",
+  "copies": 1
+ },
+ "1940": {
+  "path": "data/menu/mission/ti/tb_mv_01.gim",
+  "width": 144,
+  "height": 18,
+  "text": "A Cry for Peace",
+  "copies": 1
+ },
+ "1941": {
+  "path": "data/menu/mission/ti/tb_mv_02.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Those Who Shun War",
+  "copies": 1
+ },
+ "1942": {
+  "path": "data/menu/mission/ti/tb_mv_03.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Those Who Fear Peace",
+  "copies": 1
+ },
+ "1943": {
+  "path": "data/menu/mission/ti/tb_mv_04.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Homesick",
+  "copies": 1
+ },
+ "1944": {
+  "path": "data/menu/mission/ti/tb_mv_05.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Across the Battlefield",
+  "copies": 1
+ },
+ "1945": {
+  "path": "data/menu/mission/ti/tb_mv_06.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Task Force Exercise",
+  "copies": 1
+ },
+ "1946": {
+  "path": "data/menu/mission/ti/tb_mv_07.gim",
+  "width": 144,
+  "height": 18,
+  "text": "What Is Real Combat?",
+  "copies": 1
+ },
+ "1947": {
+  "path": "data/menu/mission/ti/tb_mv_08.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Federation Co-op",
+  "copies": 1
+ },
+ "1948": {
+  "path": "data/menu/mission/ti/tb_mv_09.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Zeon Co-op",
+  "copies": 1
+ },
+ "1995": {
+  "path": "data/menu/select/me_help00.gim",
+  "width": 30,
+  "height": 16,
+  "text": "OK",
+  "copies": 1
+ },
+ "1996": {
+  "path": "data/menu/select/me_help01.gim",
+  "width": 26,
+  "height": 16,
+  "text": "Back",
+  "copies": 1
+ },
+ "1997": {
+  "path": "data/menu/select/me_help02.gim",
+  "width": 58,
+  "height": 16,
+  "text": "Switch",
+  "copies": 1
+ },
+ "1998": {
+  "path": "data/menu/select/me_help03.gim",
+  "width": 70,
+  "height": 16,
+  "text": "Delete",
+  "copies": 1
+ },
+ "1999": {
+  "path": "data/menu/select/me_help04.gim",
+  "width": 70,
+  "height": 16,
+  "text": "Move",
+  "copies": 1
+ },
+ "2053": {
+  "path": "data/menu/view/vie_b00.gim",
+  "width": 92,
+  "height": 16,
+  "text": "Gallant Char",
+  "copies": 1
+ },
+ "2054": {
+  "path": "data/menu/view/vie_b01.gim",
+  "width": 120,
+  "height": 16,
+  "text": "Gundam Stands Tall",
+  "copies": 1
+ },
+ "2055": {
+  "path": "data/menu/view/vie_b02.gim",
+  "width": 52,
+  "height": 16,
+  "text": "A Long Sleep",
+  "copies": 1
+ },
+ "2056": {
+  "path": "data/menu/view/vie_b03.gim",
+  "width": 86,
+  "height": 16,
+  "text": "Fear of Battle",
+  "copies": 1
+ },
+ "2057": {
+  "path": "data/menu/view/vie_b04.gim",
+  "width": 96,
+  "height": 16,
+  "text": "Shine in the Storm",
+  "copies": 1
+ },
+ "2058": {
+  "path": "data/menu/view/vie_b05.gim",
+  "width": 58,
+  "height": 16,
+  "text": "The Imaginary Sky",
+  "copies": 1
+ },
+ "2073": {
+  "path": "data/menu/view/vie_m00.gim",
+  "width": 132,
+  "height": 16,
+  "text": "Opening Movie",
+  "copies": 1
+ },
+ "2074": {
+  "path": "data/menu/view/vie_m01.gim",
+  "width": 174,
+  "height": 16,
+  "text": "Federation Ending",
+  "copies": 1
+ },
+ "2075": {
+  "path": "data/menu/view/vie_m02.gim",
+  "width": 182,
+  "height": 16,
+  "text": "Zeon Ending",
+  "copies": 1
+ },
+ "2090": {
+  "path": "data/menu/vs/vs_enter.gim",
+  "width": 104,
+  "height": 32,
+  "text": "Join Battle",
+  "copies": 1
+ },
+ "2105": {
+  "path": "data/menu/vs/vs_m00.gim",
+  "width": 108,
+  "height": 40,
+  "text": "Setup",
+  "copies": 1
+ },
+ "2109": {
+  "path": "data/menu/vs/vs_m04.gim",
+  "width": 32,
+  "height": 80,
+  "text": "Map/Limit/Time/Sky/Sight",
+  "copies": 2
+ },
+ "2111": {
+  "path": "data/menu/vs/vs_m06.gim",
+  "width": 32,
+  "height": 30,
+  "text": "Mode/Rules",
+  "copies": 1
+ },
+ "2113": {
+  "path": "data/menu/vs/vs_m08.gim",
+  "width": 32,
+  "height": 80,
+  "text": "Mode/Rules/Map/Limit/Bal.",
+  "copies": 1
+ },
+ "2118": {
+  "path": "data/menu/vs/vs_s00.gim",
+  "width": 100,
+  "height": 40,
+  "text": "Open",
+  "copies": 1
+ },
+ "2127": {
+  "path": "data/menu/vs/vs_s09.gim",
+  "width": 108,
+  "height": 40,
+  "text": "Ready",
+  "copies": 1
+ },
+ "2130": {
+  "path": "data/menu/vs/vs_s12.gim",
+  "width": 88,
+  "height": 32,
+  "text": "No Field",
+  "copies": 1
+ },
+ "2142": {
+  "path": "data/menu/vs/vs_s24.gim",
+  "width": 90,
+  "height": 12,
+  "text": "Sortie Setup",
+  "copies": 1
+ },
+ "2149": {
+  "path": "data/menu/vs/map/vs_font.gim",
+  "width": 110,
+  "height": 10,
+  "text": "m",
+  "copies": 1
+ },
+ "2150": {
+  "path": "data/menu/vs/map/vs_n00.gim",
+  "width": 64,
+  "height": 10,
+  "text": "MS Battle",
+  "copies": 1
+ },
+ "2151": {
+  "path": "data/menu/vs/map/vs_n01.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Destroy Target",
+  "copies": 1
+ },
+ "2152": {
+  "path": "data/menu/vs/map/vs_n02.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Co-op Mission",
+  "copies": 1
+ },
+ "2153": {
+  "path": "data/menu/vs/map/vs_n10.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Destroyer",
+  "copies": 1
+ },
+ "2154": {
+  "path": "data/menu/vs/map/vs_n11.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Survivor",
+  "copies": 1
+ },
+ "2157": {
+  "path": "data/menu/vs/map/vs_n14.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Dopp",
+  "copies": 1
+ },
+ "2158": {
+  "path": "data/menu/vs/map/vs_n20.gim",
+  "width": 64,
+  "height": 10,
+  "text": "City",
+  "copies": 1
+ },
+ "2159": {
+  "path": "data/menu/vs/map/vs_n21.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Canyon",
+  "copies": 1
+ },
+ "2160": {
+  "path": "data/menu/vs/map/vs_n22.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Desert",
+  "copies": 1
+ },
+ "2161": {
+  "path": "data/menu/vs/map/vs_n23.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Mountain Base",
+  "copies": 1
+ },
+ "2162": {
+  "path": "data/menu/vs/map/vs_n24.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Port",
+  "copies": 1
+ },
+ "2163": {
+  "path": "data/menu/vs/map/vs_n25.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Islands",
+  "copies": 1
+ },
+ "2164": {
+  "path": "data/menu/vs/map/vs_n26.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Jungle",
+  "copies": 1
+ },
+ "2165": {
+  "path": "data/menu/vs/map/vs_n27.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Underground",
+  "copies": 1
+ },
+ "2166": {
+  "path": "data/menu/vs/map/vs_n28.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Random",
+  "copies": 1
+ },
+ "2167": {
+  "path": "data/menu/vs/map/vs_n30.gim",
+  "width": 64,
+  "height": 10,
+  "text": "3 min",
+  "copies": 1
+ },
+ "2168": {
+  "path": "data/menu/vs/map/vs_n31.gim",
+  "width": 64,
+  "height": 10,
+  "text": "5 min",
+  "copies": 1
+ },
+ "2169": {
+  "path": "data/menu/vs/map/vs_n32.gim",
+  "width": 64,
+  "height": 10,
+  "text": "10 min",
+  "copies": 1
+ },
+ "2170": {
+  "path": "data/menu/vs/map/vs_n40.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Day",
+  "copies": 1
+ },
+ "2171": {
+  "path": "data/menu/vs/map/vs_n41.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Dusk",
+  "copies": 1
+ },
+ "2172": {
+  "path": "data/menu/vs/map/vs_n42.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Night",
+  "copies": 1
+ },
+ "2173": {
+  "path": "data/menu/vs/map/vs_n43.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Random",
+  "copies": 1
+ },
+ "2174": {
+  "path": "data/menu/vs/map/vs_n50.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Clear",
+  "copies": 1
+ },
+ "2175": {
+  "path": "data/menu/vs/map/vs_n51.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Cloudy",
+  "copies": 1
+ },
+ "2176": {
+  "path": "data/menu/vs/map/vs_n52.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Rain",
+  "copies": 1
+ },
+ "2177": {
+  "path": "data/menu/vs/map/vs_n53.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Random",
+  "copies": 1
+ },
+ "2178": {
+  "path": "data/menu/vs/map/vs_n60.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Clear",
+  "copies": 1
+ },
+ "2179": {
+  "path": "data/menu/vs/map/vs_n61.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Fog",
+  "copies": 1
+ },
+ "2180": {
+  "path": "data/menu/vs/map/vs_n62.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Sandstorm",
+  "copies": 1
+ },
+ "2181": {
+  "path": "data/menu/vs/map/vs_n63.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Random",
+  "copies": 1
+ },
+ "2182": {
+  "path": "data/menu/vs/map/vs_n70.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Destroyer",
+  "copies": 1
+ },
+ "2183": {
+  "path": "data/menu/vs/map/vs_n71.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Survivor",
+  "copies": 1
+ },
+ "2188": {
+  "path": "data/menu/vs/map/vs_n76.gim",
+  "width": 26,
+  "height": 14,
+  "text": "Normal",
+  "copies": 2
+ },
+ "2189": {
+  "path": "data/menu/vs/map/vs_n77.gim",
+  "width": 24,
+  "height": 14,
+  "text": "Hover",
+  "copies": 2
+ },
+ "2190": {
+  "path": "data/menu/vs/map/vs_n78.gim",
+  "width": 24,
+  "height": 14,
+  "text": "Aquatic",
+  "copies": 2
+ },
+ "2192": {
+  "path": "data/menu/vs/map/vs_n80.gim",
+  "width": 24,
+  "height": 14,
+  "text": "NT Only",
+  "copies": 1
+ },
+ "2193": {
+  "path": "data/menu/vs/map/vs_n81.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Clear",
+  "copies": 1
+ },
+ "2194": {
+  "path": "data/menu/vs/map/vs_n82.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Cloudy",
+  "copies": 1
+ },
+ "2195": {
+  "path": "data/menu/vs/map/vs_n83.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Rain",
+  "copies": 1
+ },
+ "2196": {
+  "path": "data/menu/vs/map/vs_n84.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Dusk",
+  "copies": 1
+ },
+ "2197": {
+  "path": "data/menu/vs/map/vs_n85.gim",
+  "width": 64,
+  "height": 10,
+  "text": "Night",
+  "copies": 1
+ },
+ "2246": {
+  "path": "data/menu/vs/pilot/npe_amr.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Amuro Ray",
+  "copies": 2
+ },
+ "2247": {
+  "path": "data/menu/vs/pilot/npe_crs.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Christina Mackenzie",
+  "copies": 2
+ },
+ "2248": {
+  "path": "data/menu/vs/pilot/npe_eig.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Agar",
+  "copies": 2
+ },
+ "2249": {
+  "path": "data/menu/vs/pilot/npe_hyt.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Hayato Kobayashi",
+  "copies": 2
+ },
+ "2250": {
+  "path": "data/menu/vs/pilot/npe_kai.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Kai Shiden",
+  "copies": 2
+ },
+ "2251": {
+  "path": "data/menu/vs/pilot/npe_mat.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Matt Healy",
+  "copies": 2
+ },
+ "2252": {
+  "path": "data/menu/vs/pilot/npe_sro.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Shiro Amada",
+  "copies": 2
+ },
+ "2253": {
+  "path": "data/menu/vs/pilot/npe_yuu.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Yu Kajima",
+  "copies": 2
+ },
+ "2254": {
+  "path": "data/menu/vs/pilot/npz_ain.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Aina Sahalin",
+  "copies": 2
+ },
+ "2255": {
+  "path": "data/menu/vs/pilot/npz_bnd.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Bernard Wiseman",
+  "copies": 2
+ },
+ "2256": {
+  "path": "data/menu/vs/pilot/npz_chr.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Char Aznable",
+  "copies": 2
+ },
+ "2257": {
+  "path": "data/menu/vs/pilot/npz_gia.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Gaia",
+  "copies": 2
+ },
+ "2258": {
+  "path": "data/menu/vs/pilot/npz_ken.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Ken Bederstadt",
+  "copies": 2
+ },
+ "2259": {
+  "path": "data/menu/vs/pilot/npz_nmb.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Nimbus Schterzen",
+  "copies": 2
+ },
+ "2260": {
+  "path": "data/menu/vs/pilot/npz_nrs.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Norris Packard",
+  "copies": 2
+ },
+ "2261": {
+  "path": "data/menu/vs/pilot/npz_rnb.gim",
+  "width": 74,
+  "height": 10,
+  "text": "Ramba Ral",
+  "copies": 2
+ },
+ "2016": {
+  "path": "data/menu/select/me_sexu.gim",
+  "width": 76,
+  "height": 22,
+  "text": "Gender",
+  "copies": 1
+ },
+ "3200": {
+  "path": "data/script/fesrat/ex_02.gim",
+  "width": 442,
+  "height": 162,
+  "text": "EXAM ACTIVE",
+  "copies": 1
+ },
+ "3300": {
+  "path": "data/script/fesrat/sen_00.gim",
+  "width": 276,
+  "height": 110,
+  "text": "OUT OF BOUNDS",
+  "copies": 1
+ },
+ "6376": {
+  "path": "data/testrat/op01.gim",
+  "width": 480,
+  "height": 272,
+  "text": "Produced by/U.C. 0079. Side 3, the space colony farthest from Earth...",
+  "copies": 0
+ },
+ "6379": {
+  "path": "data/testrat/op04.gim",
+  "width": 480,
+  "height": 272,
+  "text": "Directional buttons/Move in that direction.",
+  "copies": 0
+ },
+ "6382": {
+  "path": "data/testrat/op07.gim",
+  "width": 480,
+  "height": 272,
+  "text": "This is Christina Mackenzie, pilot of the NT-1./I'm on my way to back you up./Message from Christina Mackenzie",
+  "copies": 0
+ },
+ "1587": {
+  "path": "data/menu/load/ti/tm_me_00.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Duty Above All",
+  "copies": 0
+ },
+ "1588": {
+  "path": "data/menu/load/ti/tm_me_01.gim",
+  "width": 384,
+  "height": 74,
+  "text": "An Officer's Plot",
+  "copies": 0
+ },
+ "1589": {
+  "path": "data/menu/load/ti/tm_me_02.gim",
+  "width": 384,
+  "height": 74,
+  "text": "A Knight's Pride",
+  "copies": 0
+ },
+ "1590": {
+  "path": "data/menu/load/ti/tm_me_10.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Enemy Advance",
+  "copies": 0
+ },
+ "1591": {
+  "path": "data/menu/load/ti/tm_me_11.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Lost in the Canyon",
+  "copies": 0
+ },
+ "1592": {
+  "path": "data/menu/load/ti/tm_me_12.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Top Secret MS Project",
+  "copies": 0
+ },
+ "1593": {
+  "path": "data/menu/load/ti/tm_me_13.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Shadows in the Dust",
+  "copies": 0
+ },
+ "1594": {
+  "path": "data/menu/load/ti/tm_me_20.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Under Cover of Night",
+  "copies": 0
+ },
+ "1595": {
+  "path": "data/menu/load/ti/tm_me_21.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Over the Ridge",
+  "copies": 0
+ },
+ "1596": {
+  "path": "data/menu/load/ti/tm_me_22.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Ramba Ral Attacks",
+  "copies": 0
+ },
+ "1597": {
+  "path": "data/menu/load/ti/tm_me_23.gim",
+  "width": 384,
+  "height": 74,
+  "text": "A Newtype's Power",
+  "copies": 0
+ },
+ "1598": {
+  "path": "data/menu/load/ti/tm_me_30.gim",
+  "width": 384,
+  "height": 74,
+  "text": "A Warrior's Worth",
+  "copies": 0
+ },
+ "1599": {
+  "path": "data/menu/load/ti/tm_me_31.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Odessa Day",
+  "copies": 0
+ },
+ "1600": {
+  "path": "data/menu/load/ti/tm_me_32.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Triple Dom Attack!",
+  "copies": 0
+ },
+ "1601": {
+  "path": "data/menu/load/ti/tm_me_33.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Winds of War",
+  "copies": 0
+ },
+ "1602": {
+  "path": "data/menu/load/ti/tm_me_40.gim",
+  "width": 384,
+  "height": 74,
+  "text": "A Ticking Trap",
+  "copies": 0
+ },
+ "1603": {
+  "path": "data/menu/load/ti/tm_me_41.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Top Secret MS Project",
+  "copies": 0
+ },
+ "1604": {
+  "path": "data/menu/load/ti/tm_me_42.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Raid on the Base",
+  "copies": 0
+ },
+ "1605": {
+  "path": "data/menu/load/ti/tm_me_43.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Raid on Belfast",
+  "copies": 0
+ },
+ "1606": {
+  "path": "data/menu/load/ti/tm_me_50.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Assassins from the Sea",
+  "copies": 0
+ },
+ "1607": {
+  "path": "data/menu/load/ti/tm_me_51.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Escort Big Tray",
+  "copies": 0
+ },
+ "1608": {
+  "path": "data/menu/load/ti/tm_me_60.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Storm over Jaburo",
+  "copies": 0
+ },
+ "1609": {
+  "path": "data/menu/load/ti/tm_me_61.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Break the Siege",
+  "copies": 0
+ },
+ "1610": {
+  "path": "data/menu/load/ti/tm_me_62.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Jungle Encounter",
+  "copies": 0
+ },
+ "1611": {
+  "path": "data/menu/load/ti/tm_me_63.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Death from Above",
+  "copies": 0
+ },
+ "1612": {
+  "path": "data/menu/load/ti/tm_me_64.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Military Exercise",
+  "copies": 0
+ },
+ "1613": {
+  "path": "data/menu/load/ti/tm_me_65.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Reclaim the Earth",
+  "copies": 0
+ },
+ "1614": {
+  "path": "data/menu/load/ti/tm_me_70.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Battle for Jaburo",
+  "copies": 0
+ },
+ "1615": {
+  "path": "data/menu/load/ti/tm_me_71.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Endless Defense",
+  "copies": 0
+ },
+ "1616": {
+  "path": "data/menu/load/ti/tm_me_72.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Fallen at Jaburo",
+  "copies": 0
+ },
+ "1617": {
+  "path": "data/menu/load/ti/tm_me_73.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Top Secret MS Project",
+  "copies": 0
+ },
+ "1618": {
+  "path": "data/menu/load/ti/tm_mt_00.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Reclaim the Earth",
+  "copies": 0
+ },
+ "1619": {
+  "path": "data/menu/load/ti/tm_mt_01.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Glory to Zeon",
+  "copies": 0
+ },
+ "1620": {
+  "path": "data/menu/load/ti/tm_mt_10.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Reclaim the Earth",
+  "copies": 0
+ },
+ "1621": {
+  "path": "data/menu/load/ti/tm_mt_11.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Glory to Zeon",
+  "copies": 0
+ },
+ "1622": {
+  "path": "data/menu/load/ti/tm_mt_20.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Reclaim the Earth",
+  "copies": 0
+ },
+ "1623": {
+  "path": "data/menu/load/ti/tm_mt_21.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Glory to Zeon",
+  "copies": 0
+ },
+ "1624": {
+  "path": "data/menu/load/ti/tm_mt_30.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Reclaim the Earth",
+  "copies": 0
+ },
+ "1625": {
+  "path": "data/menu/load/ti/tm_mt_31.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Glory to Zeon",
+  "copies": 0
+ },
+ "1626": {
+  "path": "data/menu/load/ti/tm_mt_40.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Reclaim the Earth",
+  "copies": 0
+ },
+ "1627": {
+  "path": "data/menu/load/ti/tm_mt_41.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Glory to Zeon",
+  "copies": 0
+ },
+ "1628": {
+  "path": "data/menu/load/ti/tm_mt_50.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Reclaim the Earth",
+  "copies": 0
+ },
+ "1629": {
+  "path": "data/menu/load/ti/tm_mt_51.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Glory to Zeon",
+  "copies": 0
+ },
+ "1630": {
+  "path": "data/menu/load/ti/tm_mt_60.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Reclaim the Earth",
+  "copies": 0
+ },
+ "1631": {
+  "path": "data/menu/load/ti/tm_mt_61.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Glory to Zeon",
+  "copies": 0
+ },
+ "1632": {
+  "path": "data/menu/load/ti/tm_mt_70.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Reclaim the Earth",
+  "copies": 0
+ },
+ "1633": {
+  "path": "data/menu/load/ti/tm_mt_71.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Glory to Zeon",
+  "copies": 0
+ },
+ "1634": {
+  "path": "data/menu/load/ti/tm_mv_00.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Duel in the Ruins",
+  "copies": 0
+ },
+ "1635": {
+  "path": "data/menu/load/ti/tm_mv_10.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Lord of the Cliffs",
+  "copies": 0
+ },
+ "1636": {
+  "path": "data/menu/load/ti/tm_mv_20.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Desert Duel",
+  "copies": 0
+ },
+ "1637": {
+  "path": "data/menu/load/ti/tm_mv_30.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Warriors of Odessa",
+  "copies": 0
+ },
+ "1638": {
+  "path": "data/menu/load/ti/tm_mv_40.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Ruler of the Seas",
+  "copies": 0
+ },
+ "1639": {
+  "path": "data/menu/load/ti/tm_mv_50.gim",
+  "width": 384,
+  "height": 74,
+  "text": "War on the Beach",
+  "copies": 0
+ },
+ "1640": {
+  "path": "data/menu/load/ti/tm_mv_60.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Jungle Survival",
+  "copies": 0
+ },
+ "1641": {
+  "path": "data/menu/load/ti/tm_mv_70.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Into the Abyss",
+  "copies": 0
+ },
+ "1642": {
+  "path": "data/menu/load/ti/tm_mz_00.gim",
+  "width": 384,
+  "height": 74,
+  "text": "High Noon",
+  "copies": 0
+ },
+ "1643": {
+  "path": "data/menu/load/ti/tm_mz_01.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Enter the Ace",
+  "copies": 0
+ },
+ "1644": {
+  "path": "data/menu/load/ti/tm_mz_02.gim",
+  "width": 384,
+  "height": 74,
+  "text": "The Blue Reaper",
+  "copies": 0
+ },
+ "1645": {
+  "path": "data/menu/load/ti/tm_mz_03.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Red-Shouldered Knight",
+  "copies": 0
+ },
+ "1646": {
+  "path": "data/menu/load/ti/tm_mz_04.gim",
+  "width": 384,
+  "height": 74,
+  "text": "The Front Line",
+  "copies": 0
+ },
+ "1647": {
+  "path": "data/menu/load/ti/tm_mz_10.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Lost in the Canyon",
+  "copies": 0
+ },
+ "1648": {
+  "path": "data/menu/load/ti/tm_mz_11.gim",
+  "width": 384,
+  "height": 74,
+  "text": "The Valley Front",
+  "copies": 0
+ },
+ "1649": {
+  "path": "data/menu/load/ti/tm_mz_12.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Wasteland Raiders",
+  "copies": 0
+ },
+ "1650": {
+  "path": "data/menu/load/ti/tm_mz_20.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Battle on the Sands",
+  "copies": 0
+ },
+ "1651": {
+  "path": "data/menu/load/ti/tm_mz_21.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Blade Unleashed",
+  "copies": 0
+ },
+ "1652": {
+  "path": "data/menu/load/ti/tm_mz_22.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Burning Sands",
+  "copies": 0
+ },
+ "1653": {
+  "path": "data/menu/load/ti/tm_mz_23.gim",
+  "width": 384,
+  "height": 74,
+  "text": "The Blue Giant",
+  "copies": 0
+ },
+ "1654": {
+  "path": "data/menu/load/ti/tm_mz_24.gim",
+  "width": 384,
+  "height": 74,
+  "text": "The Black Tri-Stars",
+  "copies": 0
+ },
+ "1655": {
+  "path": "data/menu/load/ti/tm_mz_30.gim",
+  "width": 384,
+  "height": 74,
+  "text": "A Lonely Battlefield",
+  "copies": 0
+ },
+ "1656": {
+  "path": "data/menu/load/ti/tm_mz_31.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Odessa Under Fire",
+  "copies": 0
+ },
+ "1657": {
+  "path": "data/menu/load/ti/tm_mz_32.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Wolves at Sunset",
+  "copies": 0
+ },
+ "1658": {
+  "path": "data/menu/load/ti/tm_mz_33.gim",
+  "width": 384,
+  "height": 74,
+  "text": "A World in Flames",
+  "copies": 0
+ },
+ "1659": {
+  "path": "data/menu/load/ti/tm_mz_34.gim",
+  "width": 384,
+  "height": 74,
+  "text": "The Red Comet",
+  "copies": 0
+ },
+ "1660": {
+  "path": "data/menu/load/ti/tm_mz_40.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Base Defense",
+  "copies": 0
+ },
+ "1661": {
+  "path": "data/menu/load/ti/tm_mz_41.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Raid on Belfast",
+  "copies": 0
+ },
+ "1662": {
+  "path": "data/menu/load/ti/tm_mz_42.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Atlantic Watch",
+  "copies": 0
+ },
+ "1663": {
+  "path": "data/menu/load/ti/tm_mz_43.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Glory to Zeon",
+  "copies": 0
+ },
+ "1664": {
+  "path": "data/menu/load/ti/tm_mz_50.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Into the Shallows",
+  "copies": 0
+ },
+ "1665": {
+  "path": "data/menu/load/ti/tm_mz_51.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Wings of Steel",
+  "copies": 0
+ },
+ "1666": {
+  "path": "data/menu/load/ti/tm_mz_60.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Invade Jaburo",
+  "copies": 0
+ },
+ "1667": {
+  "path": "data/menu/load/ti/tm_mz_61.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Diversion",
+  "copies": 0
+ },
+ "1668": {
+  "path": "data/menu/load/ti/tm_mz_62.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Who Do We Fight For?",
+  "copies": 0
+ },
+ "1669": {
+  "path": "data/menu/load/ti/tm_mz_70.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Mystery Mobile Suit",
+  "copies": 0
+ },
+ "1670": {
+  "path": "data/menu/load/ti/tm_mz_71.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Steal the Intel",
+  "copies": 0
+ },
+ "1671": {
+  "path": "data/menu/load/ti/tm_mz_72.gim",
+  "width": 384,
+  "height": 74,
+  "text": "A Glimmer of Hope",
+  "copies": 0
+ },
+ "1672": {
+  "path": "data/menu/load/ti/tm_mz_73.gim",
+  "width": 384,
+  "height": 74,
+  "text": "Dirge and Triumph",
+  "copies": 0
+ },
+ "1908": {
+  "path": "data/menu/mission/ti/tb_me_00.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Duty Above All",
+  "copies": 1
+ },
+ "1909": {
+  "path": "data/menu/mission/ti/tb_me_01.gim",
+  "width": 144,
+  "height": 18,
+  "text": "An Officer's Plot",
+  "copies": 1
+ },
+ "1910": {
+  "path": "data/menu/mission/ti/tb_me_02.gim",
+  "width": 144,
+  "height": 18,
+  "text": "A Knight's Pride",
+  "copies": 1
+ },
+ "1911": {
+  "path": "data/menu/mission/ti/tb_me_10.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Enemy Advance",
+  "copies": 1
+ },
+ "1912": {
+  "path": "data/menu/mission/ti/tb_me_11.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Lost in the Canyon",
+  "copies": 1
+ },
+ "1913": {
+  "path": "data/menu/mission/ti/tb_me_12.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Top Secret MS Project",
+  "copies": 1
+ },
+ "1914": {
+  "path": "data/menu/mission/ti/tb_me_13.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Shadows in the Dust",
+  "copies": 1
+ },
+ "1915": {
+  "path": "data/menu/mission/ti/tb_me_20.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Under Cover of Night",
+  "copies": 1
+ },
+ "1916": {
+  "path": "data/menu/mission/ti/tb_me_21.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Over the Ridge",
+  "copies": 1
+ },
+ "1917": {
+  "path": "data/menu/mission/ti/tb_me_22.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Ramba Ral Attacks",
+  "copies": 1
+ },
+ "1918": {
+  "path": "data/menu/mission/ti/tb_me_23.gim",
+  "width": 144,
+  "height": 18,
+  "text": "A Newtype's Power",
+  "copies": 1
+ },
+ "1919": {
+  "path": "data/menu/mission/ti/tb_me_30.gim",
+  "width": 144,
+  "height": 18,
+  "text": "A Warrior's Worth",
+  "copies": 1
+ },
+ "1920": {
+  "path": "data/menu/mission/ti/tb_me_31.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Odessa Day",
+  "copies": 1
+ },
+ "1921": {
+  "path": "data/menu/mission/ti/tb_me_32.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Triple Dom Attack!",
+  "copies": 1
+ },
+ "1922": {
+  "path": "data/menu/mission/ti/tb_me_33.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Winds of War",
+  "copies": 1
+ },
+ "1923": {
+  "path": "data/menu/mission/ti/tb_me_40.gim",
+  "width": 144,
+  "height": 18,
+  "text": "A Ticking Trap",
+  "copies": 1
+ },
+ "1924": {
+  "path": "data/menu/mission/ti/tb_me_41.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Top Secret MS Project",
+  "copies": 1
+ },
+ "1925": {
+  "path": "data/menu/mission/ti/tb_me_42.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Raid on the Base",
+  "copies": 1
+ },
+ "1926": {
+  "path": "data/menu/mission/ti/tb_me_43.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Raid on Belfast",
+  "copies": 1
+ },
+ "1927": {
+  "path": "data/menu/mission/ti/tb_me_50.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Assassins from the Sea",
+  "copies": 1
+ },
+ "1928": {
+  "path": "data/menu/mission/ti/tb_me_51.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Escort Big Tray",
+  "copies": 1
+ },
+ "1929": {
+  "path": "data/menu/mission/ti/tb_me_60.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Storm over Jaburo",
+  "copies": 1
+ },
+ "1930": {
+  "path": "data/menu/mission/ti/tb_me_61.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Break the Siege",
+  "copies": 1
+ },
+ "1931": {
+  "path": "data/menu/mission/ti/tb_me_62.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Jungle Encounter",
+  "copies": 1
+ },
+ "1932": {
+  "path": "data/menu/mission/ti/tb_me_63.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Death from Above",
+  "copies": 1
+ },
+ "1933": {
+  "path": "data/menu/mission/ti/tb_me_64.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Military Exercise",
+  "copies": 1
+ },
+ "1934": {
+  "path": "data/menu/mission/ti/tb_me_65.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Reclaim the Earth",
+  "copies": 1
+ },
+ "1935": {
+  "path": "data/menu/mission/ti/tb_me_70.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Battle for Jaburo",
+  "copies": 1
+ },
+ "1936": {
+  "path": "data/menu/mission/ti/tb_me_71.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Endless Defense",
+  "copies": 1
+ },
+ "1937": {
+  "path": "data/menu/mission/ti/tb_me_72.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Fallen at Jaburo",
+  "copies": 1
+ },
+ "1938": {
+  "path": "data/menu/mission/ti/tb_me_73.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Top Secret MS Project",
+  "copies": 1
+ },
+ "1949": {
+  "path": "data/menu/mission/ti/tb_mz_00.gim",
+  "width": 144,
+  "height": 18,
+  "text": "High Noon",
+  "copies": 1
+ },
+ "1950": {
+  "path": "data/menu/mission/ti/tb_mz_01.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Enter the Ace",
+  "copies": 1
+ },
+ "1951": {
+  "path": "data/menu/mission/ti/tb_mz_02.gim",
+  "width": 144,
+  "height": 18,
+  "text": "The Blue Reaper",
+  "copies": 1
+ },
+ "1952": {
+  "path": "data/menu/mission/ti/tb_mz_03.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Red-Shouldered Knight",
+  "copies": 1
+ },
+ "1953": {
+  "path": "data/menu/mission/ti/tb_mz_04.gim",
+  "width": 144,
+  "height": 18,
+  "text": "The Front Line",
+  "copies": 1
+ },
+ "1954": {
+  "path": "data/menu/mission/ti/tb_mz_10.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Lost in the Canyon",
+  "copies": 1
+ },
+ "1955": {
+  "path": "data/menu/mission/ti/tb_mz_11.gim",
+  "width": 144,
+  "height": 18,
+  "text": "The Valley Front",
+  "copies": 1
+ },
+ "1956": {
+  "path": "data/menu/mission/ti/tb_mz_12.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Wasteland Raiders",
+  "copies": 1
+ },
+ "1957": {
+  "path": "data/menu/mission/ti/tb_mz_20.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Battle on the Sands",
+  "copies": 1
+ },
+ "1958": {
+  "path": "data/menu/mission/ti/tb_mz_21.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Blade Unleashed",
+  "copies": 1
+ },
+ "1959": {
+  "path": "data/menu/mission/ti/tb_mz_22.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Burning Sands",
+  "copies": 1
+ },
+ "1960": {
+  "path": "data/menu/mission/ti/tb_mz_23.gim",
+  "width": 144,
+  "height": 18,
+  "text": "The Blue Giant",
+  "copies": 1
+ },
+ "1961": {
+  "path": "data/menu/mission/ti/tb_mz_24.gim",
+  "width": 144,
+  "height": 18,
+  "text": "The Black Tri-Stars",
+  "copies": 1
+ },
+ "1962": {
+  "path": "data/menu/mission/ti/tb_mz_30.gim",
+  "width": 144,
+  "height": 18,
+  "text": "A Lonely Battlefield",
+  "copies": 1
+ },
+ "1963": {
+  "path": "data/menu/mission/ti/tb_mz_31.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Odessa Under Fire",
+  "copies": 1
+ },
+ "1964": {
+  "path": "data/menu/mission/ti/tb_mz_32.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Wolves at Sunset",
+  "copies": 1
+ },
+ "1965": {
+  "path": "data/menu/mission/ti/tb_mz_33.gim",
+  "width": 144,
+  "height": 18,
+  "text": "A World in Flames",
+  "copies": 1
+ },
+ "1966": {
+  "path": "data/menu/mission/ti/tb_mz_34.gim",
+  "width": 144,
+  "height": 18,
+  "text": "The Red Comet",
+  "copies": 1
+ },
+ "1967": {
+  "path": "data/menu/mission/ti/tb_mz_40.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Base Defense",
+  "copies": 1
+ },
+ "1968": {
+  "path": "data/menu/mission/ti/tb_mz_41.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Raid on Belfast",
+  "copies": 1
+ },
+ "1969": {
+  "path": "data/menu/mission/ti/tb_mz_42.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Atlantic Watch",
+  "copies": 1
+ },
+ "1970": {
+  "path": "data/menu/mission/ti/tb_mz_43.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Glory to Zeon",
+  "copies": 1
+ },
+ "1971": {
+  "path": "data/menu/mission/ti/tb_mz_50.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Into the Shallows",
+  "copies": 1
+ },
+ "1972": {
+  "path": "data/menu/mission/ti/tb_mz_51.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Wings of Steel",
+  "copies": 1
+ },
+ "1973": {
+  "path": "data/menu/mission/ti/tb_mz_60.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Invade Jaburo",
+  "copies": 1
+ },
+ "1974": {
+  "path": "data/menu/mission/ti/tb_mz_61.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Diversion",
+  "copies": 1
+ },
+ "1975": {
+  "path": "data/menu/mission/ti/tb_mz_62.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Who Do We Fight For?",
+  "copies": 1
+ },
+ "1976": {
+  "path": "data/menu/mission/ti/tb_mz_70.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Mystery Mobile Suit",
+  "copies": 1
+ },
+ "1977": {
+  "path": "data/menu/mission/ti/tb_mz_71.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Steal the Intel",
+  "copies": 1
+ },
+ "1978": {
+  "path": "data/menu/mission/ti/tb_mz_72.gim",
+  "width": 144,
+  "height": 18,
+  "text": "A Glimmer of Hope",
+  "copies": 1
+ },
+ "1979": {
+  "path": "data/menu/mission/ti/tb_mz_73.gim",
+  "width": 144,
+  "height": 18,
+  "text": "Dirge and Triumph",
+  "copies": 1
+ }
+}

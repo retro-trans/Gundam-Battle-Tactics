@@ -1,0 +1,1374 @@
+{
+ "version": "0.1.3",
+ "references": {
+  "0079": "https://en.wikipedia.org/wiki/List_of_Mobile_Suit_Gundam_characters",
+  "08": "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam%3A_The_08th_MS_Team",
+  "0080": "https://anipike.asie.pl/arch/1999/14/eeeb44e96dae50b62f1f6edbb7ff57/gundam.anime.net/chara/gundam0080.html",
+  "lost": "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam%3A_Lost_War_Chronicles",
+  "side": "https://aquablue.tuzikaze.com/gundam/gundamcharaspelling04.htm",
+  "blue": "https://akurasu.net/wiki/Gundam_Battle_Universe/Pilot_Database",
+  "front": "https://red-shoulders.blogspot.com/2014/07/gundam-side-stories-translation-guide_2347.html"
+ },
+ "policy": "Use English name order. Use ranks in place of honorifics when rank is explicit. Use MS and MA in narrow objectives. Null means unverified or no specific guidance. Voice notes are editorial guidance.",
+ "terms": [
+  {
+   "id": "0C1D80",
+   "ja": "伍長",
+   "en": "Corporal",
+   "category": "rank"
+  },
+  {
+   "id": "0C1D94",
+   "ja": "軍曹",
+   "en": "Sergeant",
+   "category": "rank"
+  },
+  {
+   "id": "0C1DA8",
+   "ja": "曹長",
+   "en": "Master Sergeant",
+   "category": "rank"
+  },
+  {
+   "id": "0C1DC0",
+   "ja": "少尉",
+   "en": "Ensign",
+   "category": "rank"
+  },
+  {
+   "id": "0C1DD0",
+   "ja": "中尉",
+   "en": "Lieutenant",
+   "category": "rank"
+  },
+  {
+   "id": "0C1DEC",
+   "ja": "大尉",
+   "en": "Captain",
+   "category": "rank"
+  },
+  {
+   "id": "0C1DFC",
+   "ja": "少佐",
+   "en": "Major",
+   "category": "rank"
+  },
+  {
+   "id": "0C1E0C",
+   "ja": "中佐",
+   "en": "Commander",
+   "category": "rank"
+  },
+  {
+   "id": "0C1E20",
+   "ja": "大佐",
+   "en": "Colonel",
+   "category": "rank"
+  },
+  {
+   "id": "0C1E30",
+   "ja": "アリススプリングス",
+   "en": "Alice Springs",
+   "category": "location"
+  },
+  {
+   "id": "0C1E44",
+   "ja": "オデッサ",
+   "en": "Odessa",
+   "category": "location"
+  },
+  {
+   "id": "0C1E50",
+   "ja": "カラクム砂漠",
+   "en": "Karakum Desert",
+   "category": "location"
+  },
+  {
+   "id": "0C1E60",
+   "ja": "キャリフォルニア",
+   "en": "California",
+   "category": "location"
+  },
+  {
+   "id": "0C1E74",
+   "ja": "キルギスタン",
+   "en": "Kyrgyzstan",
+   "category": "location"
+  },
+  {
+   "id": "0C1E84",
+   "ja": "グレートキャニオン",
+   "en": "Grand Canyon",
+   "category": "location"
+  },
+  {
+   "id": "0C1E98",
+   "ja": "ゴビ砂漠",
+   "en": "Gobi Desert",
+   "category": "location"
+  },
+  {
+   "id": "0C1EA4",
+   "ja": "サンホセ",
+   "en": "San Jose",
+   "category": "location"
+  },
+  {
+   "id": "0C1EB0",
+   "ja": "ジャブロー地下基地",
+   "en": "Jaburo Underground Base",
+   "category": "location"
+  },
+  {
+   "id": "0C1EC4",
+   "ja": "シンガポール",
+   "en": "Singapore",
+   "category": "location"
+  },
+  {
+   "id": "0C1ED4",
+   "ja": "セブ島",
+   "en": "Cebu Island",
+   "category": "location"
+  },
+  {
+   "id": "0C1EDC",
+   "ja": "タクラマカン砂漠",
+   "en": "Taklamakan Desert",
+   "category": "location"
+  },
+  {
+   "id": "0C1EF0",
+   "ja": "テキサス",
+   "en": "Texas",
+   "category": "location"
+  },
+  {
+   "id": "0C1EFC",
+   "ja": "ニューヤーク",
+   "en": "New Yark",
+   "category": "location"
+  },
+  {
+   "id": "0C1F0C",
+   "ja": "ハバナ",
+   "en": "Havana",
+   "category": "location"
+  },
+  {
+   "id": "0C1F14",
+   "ja": "バンコク",
+   "en": "Bangkok",
+   "category": "location"
+  },
+  {
+   "id": "0C1F20",
+   "ja": "フロリダ",
+   "en": "Florida",
+   "category": "location"
+  },
+  {
+   "id": "0C1F2C",
+   "ja": "ベルファスト",
+   "en": "Belfast",
+   "category": "location"
+  },
+  {
+   "id": "0C1F3C",
+   "ja": "ラサ",
+   "en": "Lhasa",
+   "category": "location"
+  },
+  {
+   "id": "0C1F44",
+   "ja": "リスボン",
+   "en": "Lisbon",
+   "category": "location"
+  },
+  {
+   "id": "0C1F50",
+   "ja": "リトアニア",
+   "en": "Lithuania",
+   "category": "location"
+  },
+  {
+   "id": "0C1F5C",
+   "ja": "リビア砂漠",
+   "en": "Libyan Desert",
+   "category": "location"
+  },
+  {
+   "id": "0C1F68",
+   "ja": "香港",
+   "en": "Hong Kong",
+   "category": "location"
+  },
+  {
+   "id": "0C1F70",
+   "ja": "重慶",
+   "en": "Chongqing",
+   "category": "location"
+  },
+  {
+   "id": "0C1F78",
+   "ja": "上海",
+   "en": "Shanghai",
+   "category": "location"
+  },
+  {
+   "id": "0C1F80",
+   "ja": "東南アジア密林地帯",
+   "en": "SE Asian Jungle",
+   "category": "location"
+  },
+  {
+   "id": "0C1F94",
+   "ja": "南米密林地帯",
+   "en": "S. American Jungle",
+   "category": "location"
+  },
+  {
+   "id": "0C1FA4",
+   "ja": "ガンダム",
+   "en": "Gundam",
+   "category": "unit"
+  },
+  {
+   "id": "0C1FC8",
+   "ja": "プロトタイプガンダム",
+   "en": "Prototype Gundam",
+   "category": "unit"
+  },
+  {
+   "id": "0C2000",
+   "ja": "MC仕様ガンダム",
+   "en": "Gundam MC",
+   "category": "unit"
+  },
+  {
+   "id": "0C2024",
+   "ja": "G-3ガンダム",
+   "en": "G-3 Gundam",
+   "category": "unit"
+  },
+  {
+   "id": "0C204C",
+   "ja": "ガンキャノン",
+   "en": "Guncannon",
+   "category": "unit"
+  },
+  {
+   "id": "0C2078",
+   "ja": "ガンタンク",
+   "en": "Guntank",
+   "category": "unit"
+  },
+  {
+   "id": "0C209C",
+   "ja": "ジム",
+   "en": "GM",
+   "category": "unit"
+  },
+  {
+   "id": "0C20B8",
+   "ja": "ジム（WD隊）",
+   "en": "GM (White Dingo)",
+   "category": "unit"
+  },
+  {
+   "id": "0C20D8",
+   "ja": "陸戦型ジム",
+   "en": "GM Ground Type",
+   "category": "unit"
+  },
+  {
+   "id": "0C2100",
+   "ja": "陸戦型ガンダム",
+   "en": "Gundam Ground Type",
+   "category": "unit"
+  },
+  {
+   "id": "0C2130",
+   "ja": "陸戦型ガンダム（ジム頭）",
+   "en": "Ground Gundam (GM Head)",
+   "category": "unit"
+  },
+  {
+   "id": "0C2164",
+   "ja": "ガンダムEZ-8",
+   "en": "Gundam Ez8",
+   "category": "unit"
+  },
+  {
+   "id": "0C2198",
+   "ja": "ジムスナイパーⅡ",
+   "en": "GM Sniper II",
+   "category": "unit"
+  },
+  {
+   "id": "0C21CC",
+   "ja": "ジムスナイパーⅡ（WD隊）",
+   "en": "GM Sniper II (WD)",
+   "category": "unit"
+  },
+  {
+   "id": "0C2200",
+   "ja": "アレックス",
+   "en": "Alex",
+   "category": "unit"
+  },
+  {
+   "id": "0C2228",
+   "ja": "ブルーディスティニー１号機",
+   "en": "Blue Destiny Unit 1",
+   "category": "unit"
+  },
+  {
+   "id": "0C2268",
+   "ja": "ブルーディスティニー３号機",
+   "en": "Blue Destiny Unit 3",
+   "category": "unit"
+  },
+  {
+   "id": "0C22A8",
+   "ja": "ガンダム６号機",
+   "en": "Gundam Unit 6",
+   "category": "unit"
+  },
+  {
+   "id": "0C22D0",
+   "ja": "ザクⅡ",
+   "en": "Zaku II",
+   "category": "unit"
+  },
+  {
+   "id": "0C22F8",
+   "ja": "ザクⅡS型",
+   "en": "Zaku II Type S",
+   "category": "unit"
+  },
+  {
+   "id": "0C2324",
+   "ja": "ザクⅡS型(シャア専用)",
+   "en": "Char's Zaku II S",
+   "category": "unit"
+  },
+  {
+   "id": "0C2358",
+   "ja": "ザクⅡ改",
+   "en": "Zaku II Kai",
+   "category": "unit"
+  },
+  {
+   "id": "0C2380",
+   "ja": "ザクⅠ",
+   "en": "Zaku I",
+   "category": "unit"
+  },
+  {
+   "id": "0C23A8",
+   "ja": "ザクⅠ(ランバ・ラル専用）",
+   "en": "Ral's Zaku I",
+   "category": "unit"
+  },
+  {
+   "id": "0C23E0",
+   "ja": "ザクⅠ(黒い三連星専用）",
+   "en": "Black Tri-Stars' Zaku I",
+   "category": "unit"
+  },
+  {
+   "id": "0C2414",
+   "ja": "グフ",
+   "en": "Gouf",
+   "category": "unit"
+  },
+  {
+   "id": "0C243C",
+   "ja": "グフカスタム",
+   "en": "Gouf Custom",
+   "category": "unit"
+  },
+  {
+   "id": "0C246C",
+   "ja": "ドム",
+   "en": "Dom",
+   "category": "unit"
+  },
+  {
+   "id": "0C2488",
+   "ja": "ズゴック",
+   "en": "Z'Gok",
+   "category": "unit"
+  },
+  {
+   "id": "0C24AC",
+   "ja": "ズゴックS型",
+   "en": "Z'Gok Type S",
+   "category": "unit"
+  },
+  {
+   "id": "0C24D8",
+   "ja": "アッガイ",
+   "en": "Acguy",
+   "category": "unit"
+  },
+  {
+   "id": "0C24FC",
+   "ja": "ハイゴッグ",
+   "en": "Hygogg",
+   "category": "unit"
+  },
+  {
+   "id": "0C2520",
+   "ja": "ゲルググ",
+   "en": "Gelgoog",
+   "category": "unit"
+  },
+  {
+   "id": "0C2544",
+   "ja": "ゲルググS型",
+   "en": "Gelgoog Type S",
+   "category": "unit"
+  },
+  {
+   "id": "0C2570",
+   "ja": "ゲルググS型（シャア専用）",
+   "en": "Char's Gelgoog S",
+   "category": "unit"
+  },
+  {
+   "id": "0C25A8",
+   "ja": "ケンプファー",
+   "en": "Kampfer",
+   "category": "unit"
+  },
+  {
+   "id": "0C25D0",
+   "ja": "ブルーディスティニー２号機",
+   "en": "Blue Destiny Unit 2",
+   "category": "unit"
+  },
+  {
+   "id": "0C2600",
+   "ja": "イフリート改",
+   "en": "Efreet Custom",
+   "category": "unit"
+  },
+  {
+   "id": "0C2634",
+   "ja": "61式戦車",
+   "en": "Type 61 Tank",
+   "category": "unit"
+  },
+  {
+   "id": "0C2654",
+   "ja": "ビッグ・トレー級陸戦艇",
+   "en": "Big Tray Landship",
+   "category": "unit"
+  },
+  {
+   "id": "0C2680",
+   "ja": "砲台",
+   "en": "Gun Battery",
+   "category": "unit"
+  },
+  {
+   "id": "0C2698",
+   "ja": "ミサイル砲台",
+   "en": "Missile Battery",
+   "category": "unit"
+  },
+  {
+   "id": "0C26C0",
+   "ja": "フライ・マンタ",
+   "en": "Fly Manta",
+   "category": "unit"
+  },
+  {
+   "id": "0C26E4",
+   "ja": "コア・ファイター",
+   "en": "Core Fighter",
+   "category": "unit"
+  },
+  {
+   "id": "0C2710",
+   "ja": "ミデア",
+   "en": "Medea",
+   "category": "unit"
+  },
+  {
+   "id": "0C2728",
+   "ja": "ホワイトベース",
+   "en": "White Base",
+   "category": "unit"
+  },
+  {
+   "id": "0C274C",
+   "ja": "ビッグトレー前部カノン砲",
+   "en": "Big Tray Bow Cannon",
+   "category": "unit"
+  },
+  {
+   "id": "0C2780",
+   "ja": "ビッグトレー砲塔（横）",
+   "en": "Big Tray Side Turret",
+   "category": "unit"
+  },
+  {
+   "id": "0C27AC",
+   "ja": "ビッグトレー砲塔（後）",
+   "en": "Big Tray Aft Turret",
+   "category": "unit"
+  },
+  {
+   "id": "0C27D8",
+   "ja": "ホワイトベース主砲",
+   "en": "White Base Main Gun",
+   "category": "unit"
+  },
+  {
+   "id": "0C2804",
+   "ja": "ホワイトベースメガ粒子砲",
+   "en": "White Base Mega Particle Cannon",
+   "category": "unit"
+  },
+  {
+   "id": "0C2838",
+   "ja": "ホワイトベース対空機銃",
+   "en": "White Base AA Gun",
+   "category": "unit"
+  },
+  {
+   "id": "0C2864",
+   "ja": "地雷",
+   "en": "Land Mine",
+   "category": "unit"
+  },
+  {
+   "id": "0C287C",
+   "ja": "機雷",
+   "en": "Naval Mine",
+   "category": "unit"
+  },
+  {
+   "id": "0C288C",
+   "ja": "時限爆弾",
+   "en": "Time Bomb",
+   "category": "unit"
+  },
+  {
+   "id": "0C28AC",
+   "ja": "コンテナ",
+   "en": "Container",
+   "category": "unit"
+  },
+  {
+   "id": "0C28CC",
+   "ja": "扉（ジャブロー入り口）",
+   "en": "Jaburo Gate",
+   "category": "unit"
+  },
+  {
+   "id": "0C28F8",
+   "ja": "扉（ジャブロー入り口壊れ）",
+   "en": "Jaburo Gate (Ruined)",
+   "category": "unit"
+  },
+  {
+   "id": "0C291C",
+   "ja": "スイッチ（秘密通路入り口スイッチ）",
+   "en": "Secret Passage Switch",
+   "category": "unit"
+  },
+  {
+   "id": "0C2950",
+   "ja": "扉（地下施設防護壁）",
+   "en": "Underground Blast Door",
+   "category": "unit"
+  },
+  {
+   "id": "0C2980",
+   "ja": "基地施設（建物）",
+   "en": "Base Building",
+   "category": "unit"
+  },
+  {
+   "id": "0C29A4",
+   "ja": "基地施設（建物壊れ）",
+   "en": "Base Building (Ruined)",
+   "category": "unit"
+  },
+  {
+   "id": "0C29C4",
+   "ja": "格納庫（ハンガー）",
+   "en": "Hangar",
+   "category": "unit"
+  },
+  {
+   "id": "0C29E8",
+   "ja": "格納庫（ハンガー壊れ）",
+   "en": "Hangar (Ruined)",
+   "category": "unit"
+  },
+  {
+   "id": "0C2A08",
+   "ja": "ガンタンク（はりぼて）",
+   "en": "Dummy Guntank",
+   "category": "unit"
+  },
+  {
+   "id": "0C2A28",
+   "ja": "マゼラ・アタック",
+   "en": "Magella Attack",
+   "category": "unit"
+  },
+  {
+   "id": "0C2A54",
+   "ja": "ギャロップ",
+   "en": "Gallop",
+   "category": "unit"
+  },
+  {
+   "id": "0C2A80",
+   "ja": "マゼラ・トップ",
+   "en": "Magella Top",
+   "category": "unit"
+  },
+  {
+   "id": "0C2AA4",
+   "ja": "ドップ",
+   "en": "Dopp",
+   "category": "unit"
+  },
+  {
+   "id": "0C2ABC",
+   "ja": "ガルマ専用ドップ",
+   "en": "Garma's Dopp",
+   "category": "unit"
+  },
+  {
+   "id": "0C2AE0",
+   "ja": "ガウ級攻撃空母",
+   "en": "Gaw Attack Carrier",
+   "category": "unit"
+  },
+  {
+   "id": "0C2B08",
+   "ja": "アプサラスⅡ",
+   "en": "Apsaras II",
+   "category": "unit"
+  },
+  {
+   "id": "0C2B2C",
+   "ja": "ギャロップ機銃",
+   "en": "Gallop Machine Gun",
+   "category": "unit"
+  },
+  {
+   "id": "0C2B44",
+   "ja": "ギャロップ砲塔",
+   "en": "Gallop Turret",
+   "category": "unit"
+  },
+  {
+   "id": "0C2B84",
+   "ja": "基地（建物）",
+   "en": "Base",
+   "category": "unit"
+  },
+  {
+   "id": "0C2B9C",
+   "ja": "基地（建物壊れ）",
+   "en": "Base (Ruined)",
+   "category": "unit"
+  },
+  {
+   "id": "0C2BB8",
+   "ja": "アッグ",
+   "en": "Agg",
+   "category": "unit"
+  },
+  {
+   "id": "0C2BCC",
+   "ja": "ビームライフル",
+   "en": "Beam Rifle",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2C3C",
+   "ja": "ボップ・ミサイル",
+   "en": "Bop Missile",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2C5C",
+   "ja": "ビーム・スプレーガン",
+   "en": "Beam Spray Gun",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2C90",
+   "ja": "100mmマシンガン",
+   "en": "100mm Machine Gun",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2CD8",
+   "ja": "狙撃用ライフル",
+   "en": "Sniper Rifle",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2D18",
+   "ja": "ハイパー・バズーカ",
+   "en": "Hyper Bazooka",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2D48",
+   "ja": "ミサイル・ランチャー",
+   "en": "Missile Launcher",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2D80",
+   "ja": "180mm大型砲",
+   "en": "180mm Cannon",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2DC8",
+   "ja": "陸ガンスペシャル",
+   "en": "Ground Gundam Special",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2DE8",
+   "ja": "ビーム･サーベル",
+   "en": "Beam Saber",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2EAC",
+   "ja": "格闘技",
+   "en": "Melee",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2EBC",
+   "ja": "体当たり",
+   "en": "Ram",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2ED4",
+   "ja": "頭部バルカン",
+   "en": "Head Vulcans",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2EF0",
+   "ja": "240mmキャノン砲",
+   "en": "240mm Cannon",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2F0C",
+   "ja": "120mm低反動キャノン砲",
+   "en": "120mm Low-Recoil Cannon",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2F30",
+   "ja": "ハンド・グレネイド",
+   "en": "Hand Grenade",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2F60",
+   "ja": "胸部照明弾",
+   "en": "Chest Flare",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2F80",
+   "ja": "胸部ミサイル",
+   "en": "Chest Missiles",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2FA0",
+   "ja": "300mm低反動キャノン",
+   "en": "300mm Low-Recoil Cannon",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2FC0",
+   "ja": "ガンダム・ハンマー",
+   "en": "Gundam Hammer",
+   "category": "weapon"
+  },
+  {
+   "id": "0C2FF0",
+   "ja": "腕部ガトリング・ガン",
+   "en": "Arm Gatling Gun",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3014",
+   "ja": "ザク・マシンガン",
+   "en": "Zaku Machine Gun",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3048",
+   "ja": "MMP-80マシンガン",
+   "en": "MMP-80 Machine Gun",
+   "category": "weapon"
+  },
+  {
+   "id": "0C307C",
+   "ja": "５連装フィンガーバルカン",
+   "en": "5-Barrel Finger Vulcan",
+   "category": "weapon"
+  },
+  {
+   "id": "0C30AC",
+   "ja": "ガトリング・シールド",
+   "en": "Gatling Shield",
+   "category": "weapon"
+  },
+  {
+   "id": "0C30D4",
+   "ja": "ジャイアント・バズ",
+   "en": "Giant Bazooka",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3104",
+   "ja": "メガ粒子砲",
+   "en": "Mega Particle Cannon",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3134",
+   "ja": "ショットガン",
+   "en": "Shotgun",
+   "category": "weapon"
+  },
+  {
+   "id": "0C315C",
+   "ja": "２連装グレネイド",
+   "en": "Twin Grenade Launcher",
+   "category": "weapon"
+  },
+  {
+   "id": "0C317C",
+   "ja": "ザク・バズーカ",
+   "en": "Zaku Bazooka",
+   "category": "weapon"
+  },
+  {
+   "id": "0C31A8",
+   "ja": "マゼラトップ砲",
+   "en": "Magella Top Cannon",
+   "category": "weapon"
+  },
+  {
+   "id": "0C31D4",
+   "ja": "ヒート・ホーク",
+   "en": "Heat Hawk",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3214",
+   "ja": "ヒート・サーベル",
+   "en": "Heat Saber",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3264",
+   "ja": "アイアンネイル",
+   "en": "Iron Nail",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3280",
+   "ja": "ビーム・ナギナタ",
+   "en": "Beam Naginata",
+   "category": "weapon"
+  },
+  {
+   "id": "0C32B0",
+   "ja": "ビーム・サーベル",
+   "en": "Beam Saber",
+   "category": "weapon"
+  },
+  {
+   "id": "0C32D0",
+   "ja": "クラッカー",
+   "en": "Cracker",
+   "category": "weapon"
+  },
+  {
+   "id": "0C32FC",
+   "ja": "ヒート・ロッド",
+   "en": "Heat Rod",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3324",
+   "ja": "拡散ビーム砲",
+   "en": "Scattering Beam Cannon",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3344",
+   "ja": "６連装ミサイル砲",
+   "en": "6-Tube Missile Gun",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3364",
+   "ja": "６連装ミサイル・ランチャー",
+   "en": "6-Tube Missile Launcher",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3380",
+   "ja": "魚雷",
+   "en": "Torpedo",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3390",
+   "ja": "チェーン・マイン",
+   "en": "Chain Mine",
+   "category": "weapon"
+  },
+  {
+   "id": "0C33BC",
+   "ja": "脚部ミサイル・ポッド",
+   "en": "Leg Missile Pod",
+   "category": "weapon"
+  },
+  {
+   "id": "0C33EC",
+   "ja": "シュツルム・ファウスト",
+   "en": "Sturm Faust",
+   "category": "weapon"
+  },
+  {
+   "id": "0C3410",
+   "ja": "ハンドミサイル",
+   "en": "Hand Missiles",
+   "category": "weapon"
+  },
+  {
+   "id": "0D1AB4",
+   "ja": "連邦軍",
+   "en": "Federation",
+   "category": "faction"
+  },
+  {
+   "id": "0D1ABC",
+   "ja": "ジオン軍",
+   "en": "Zeon",
+   "category": "faction"
+  },
+  {
+   "id": "0D4690",
+   "ja": "アムロ・レイ",
+   "en": "Amuro Ray",
+   "category": "pilot",
+   "reference": "0079",
+   "gender": "M",
+   "role": "Gundam pilot, White Base",
+   "voiceNote": "reserved and technically gifted",
+   "nickname": null
+  },
+  {
+   "id": "0D4710",
+   "ja": "カイ・シデン",
+   "en": "Kai Shiden",
+   "category": "pilot",
+   "reference": "0079",
+   "gender": "M",
+   "role": "Guncannon pilot",
+   "voiceNote": "wry and skeptical",
+   "nickname": null
+  },
+  {
+   "id": "0D4790",
+   "ja": "ハヤト・コバヤシ",
+   "en": "Hayato Kobayashi",
+   "category": "pilot",
+   "reference": "0079",
+   "gender": "M",
+   "role": "Guntank pilot",
+   "voiceNote": "earnest and competitive",
+   "nickname": null
+  },
+  {
+   "id": "0D4810",
+   "ja": "シロー・アマダ",
+   "en": "Shiro Amada",
+   "category": "pilot",
+   "reference": "08",
+   "gender": "M",
+   "role": "08th MS Team leader",
+   "voiceNote": "idealistic",
+   "nickname": null
+  },
+  {
+   "id": "0D4890",
+   "ja": "クリスチーナ・マッケンジー",
+   "en": "Christina Mackenzie",
+   "category": "pilot",
+   "reference": "0080",
+   "gender": "F",
+   "role": "Alex test pilot",
+   "voiceNote": "professional",
+   "nickname": "Chris"
+  },
+  {
+   "id": "0D4910",
+   "ja": "マット・ヒーリィ",
+   "en": "Matt Healy",
+   "category": "pilot",
+   "reference": "lost",
+   "gender": "M",
+   "role": "Federation team leader",
+   "voiceNote": "reluctant to kill",
+   "nickname": null
+  },
+  {
+   "id": "0D4990",
+   "ja": "エイガー",
+   "en": "Agar",
+   "category": "pilot",
+   "reference": "front",
+   "gender": "M",
+   "role": "Mudrock pilot",
+   "voiceNote": "determined",
+   "nickname": null
+  },
+  {
+   "id": "0D4A10",
+   "ja": "ユウ・カジマ",
+   "en": "Yu Kajima",
+   "category": "pilot",
+   "reference": "blue",
+   "gender": "M",
+   "role": "Blue Destiny test pilot",
+   "voiceNote": "reserved",
+   "nickname": null
+  },
+  {
+   "id": "0D4A90",
+   "ja": "シャア・アズナブル",
+   "en": "Char Aznable",
+   "category": "pilot",
+   "reference": "0079",
+   "gender": "M",
+   "role": "Zeon ace",
+   "voiceNote": "calculating",
+   "nickname": "Red Comet"
+  },
+  {
+   "id": "0D4B10",
+   "ja": "ランバ・ラル",
+   "en": "Ramba Ral",
+   "category": "pilot",
+   "reference": "0079",
+   "gender": "M",
+   "role": "Gouf pilot and commander",
+   "voiceNote": "honorable",
+   "nickname": "Blue Giant"
+  },
+  {
+   "id": "0D4B90",
+   "ja": "ガイア",
+   "en": "Gaia",
+   "category": "pilot",
+   "reference": "0079",
+   "gender": "M",
+   "role": "Black Tri-Stars leader",
+   "voiceNote": null,
+   "nickname": null
+  },
+  {
+   "id": "0D4C10",
+   "ja": "アイナ・サハリン",
+   "en": "Aina Sahalin",
+   "category": "pilot",
+   "reference": "08",
+   "gender": "F",
+   "role": "Apsaras test pilot",
+   "voiceNote": "compassionate",
+   "nickname": null
+  },
+  {
+   "id": "0D4C90",
+   "ja": "バーナード・ワイズマン",
+   "en": "Bernard Wiseman",
+   "category": "pilot",
+   "reference": "0080",
+   "gender": "M",
+   "role": "Cyclops Team pilot",
+   "voiceNote": "resourceful",
+   "nickname": "Bernie"
+  },
+  {
+   "id": "0D4D10",
+   "ja": "ノリス・パッカード",
+   "en": "Norris Packard",
+   "category": "pilot",
+   "reference": "08",
+   "gender": "M",
+   "role": "Zeon officer and Gouf Custom pilot",
+   "voiceNote": "loyal",
+   "nickname": null
+  },
+  {
+   "id": "0D4D90",
+   "ja": "ケン・ビーダーシュタット",
+   "en": "Ken Bederstadt",
+   "category": "pilot",
+   "reference": "lost",
+   "gender": "M",
+   "role": "Zeon squad leader",
+   "voiceNote": "protective",
+   "nickname": null
+  },
+  {
+   "id": "0D4E10",
+   "ja": "ニムバス・シュターゼン",
+   "en": "Nimbus Schterzen",
+   "category": "pilot",
+   "reference": "blue",
+   "gender": "M",
+   "role": "Zeon EXAM pilot",
+   "voiceNote": "proud",
+   "nickname": null
+  },
+  {
+   "id": "0D4F10",
+   "ja": "れんぽうパイロット♀",
+   "en": "Federation Pilot F",
+   "category": "pilot"
+  },
+  {
+   "id": "0D4F90",
+   "ja": "ジオンパイロット♂",
+   "en": "Zeon Pilot M",
+   "category": "pilot"
+  },
+  {
+   "id": "0D5010",
+   "ja": "ジオンパイロット♀",
+   "en": "Zeon Pilot F",
+   "category": "pilot"
+  },
+  {
+   "id": "0D5090",
+   "ja": "新米兵士",
+   "en": "Rookie",
+   "category": "pilot"
+  },
+  {
+   "id": "0D5110",
+   "ja": "ベテラン兵士",
+   "en": "Veteran",
+   "category": "pilot"
+  },
+  {
+   "id": "0D5190",
+   "ja": "エース",
+   "en": "Ace",
+   "category": "pilot"
+  },
+  {
+   "id": "0D5210",
+   "ja": "カレン",
+   "en": "Karen",
+   "category": "pilot",
+   "reference": "08",
+   "gender": "F",
+   "role": "08th MS Team veteran",
+   "voiceNote": "blunt",
+   "nickname": null
+  },
+  {
+   "id": "0D5290",
+   "ja": "サンダース",
+   "en": "Sanders",
+   "category": "pilot",
+   "reference": "08",
+   "gender": "M",
+   "role": "08th MS Team pilot",
+   "voiceNote": "stoic",
+   "nickname": null
+  },
+  {
+   "id": "0D5310",
+   "ja": "アニッシュ",
+   "en": "Anish",
+   "category": "pilot",
+   "reference": "side",
+   "gender": "M",
+   "role": "Federation team pilot",
+   "voiceNote": null,
+   "nickname": null
+  },
+  {
+   "id": "0D5390",
+   "ja": "ラリー",
+   "en": "Larry",
+   "category": "pilot",
+   "reference": "side",
+   "gender": "M",
+   "role": "Federation team pilot",
+   "voiceNote": null,
+   "nickname": null
+  },
+  {
+   "id": "0D5410",
+   "ja": "オルテガ",
+   "en": "Ortega",
+   "category": "pilot",
+   "reference": "0079",
+   "gender": "M",
+   "role": "Black Tri-Stars pilot",
+   "voiceNote": null,
+   "nickname": null
+  },
+  {
+   "id": "0D5490",
+   "ja": "マッシュ",
+   "en": "Mash",
+   "category": "pilot",
+   "reference": "0079",
+   "gender": "M",
+   "role": "Black Tri-Stars pilot",
+   "voiceNote": null,
+   "nickname": null
+  },
+  {
+   "id": "0D5510",
+   "ja": "ニッキ",
+   "en": "Nicki",
+   "category": "pilot",
+   "reference": "side",
+   "gender": "M",
+   "role": "Midnight Fenrir pilot",
+   "voiceNote": null,
+   "nickname": null
+  },
+  {
+   "id": "0D5590",
+   "ja": "シャルロッテ",
+   "en": "Charlotte",
+   "category": "pilot",
+   "reference": "side",
+   "gender": "F",
+   "role": "Midnight Fenrir pilot",
+   "voiceNote": null,
+   "nickname": null
+  },
+  {
+   "id": "0D5610",
+   "ja": "ジェイク",
+   "en": "Jake",
+   "category": "pilot",
+   "reference": "side",
+   "gender": "M",
+   "role": "Zeon pilot",
+   "voiceNote": null,
+   "nickname": null
+  },
+  {
+   "id": "0D5690",
+   "ja": "ガースキー",
+   "en": "Garsky",
+   "category": "pilot",
+   "reference": "side",
+   "gender": "M",
+   "role": "Zeon pilot",
+   "voiceNote": null,
+   "nickname": null
+  },
+  {
+   "ja": "モビルスーツ",
+   "en": "mobile suit / MS",
+   "category": "common"
+  },
+  {
+   "ja": "モビルアーマー",
+   "en": "mobile armor / MA",
+   "category": "common"
+  },
+  {
+   "ja": "木馬",
+   "en": "Trojan Horse",
+   "category": "common"
+  },
+  {
+   "ja": "ジャブロー",
+   "en": "Jaburo",
+   "category": "common"
+  },
+  {
+   "ja": "地球連邦軍",
+   "en": "Earth Federation Forces",
+   "category": "common"
+  },
+  {
+   "ja": "ジオン公国",
+   "en": "Principality of Zeon",
+   "category": "common"
+  },
+  {
+   "ja": "黒い三連星",
+   "en": "Black Tri-Stars",
+   "category": "common"
+  },
+  {
+   "ja": "ミッション",
+   "en": "mission",
+   "category": "common"
+  },
+  {
+   "ja": "格闘",
+   "en": "Melee",
+   "category": "common"
+  },
+  {
+   "ja": "セーブ",
+   "en": "Save",
+   "category": "common"
+  },
+  {
+   "ja": "ロード",
+   "en": "Load",
+   "category": "common"
+  },
+  {
+   "ja": "射撃",
+   "en": "Fire",
+   "category": "common"
+  },
+  {
+   "ja": "出撃",
+   "en": "Launch",
+   "category": "common"
+  },
+  {
+   "ja": "軍港",
+   "en": "Port",
+   "category": "map",
+   "context": "Military port. Match the original Field: Port graphic on the Singapore briefing. PIDX 2162."
+  }
+ ]
+}

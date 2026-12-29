@@ -1,0 +1,2278 @@
+{
+ "0C9CFC": {
+  "sha": "e88dbc2ee1f9f3eea55ccd4323490f28893731c9722559cb59efcd509f8da8e1",
+  "en": "2D Off"
+ },
+ "0C1D80": {
+  "sha": "6767f5db5141ff7e375060763a136b9130dfb61b5d382af3284615d1d19193d0",
+  "en": "Corporal"
+ },
+ "0C1D94": {
+  "sha": "b041d09db4c72d50cb0dd2815af9ea2f991163948150ca86d08b080ef5950370",
+  "en": "Sergeant"
+ },
+ "0C1DA8": {
+  "sha": "d5a93da649dffea8a9fb904a3be9f80419a056755a6c16b334abc47b140389ac",
+  "en": "Master Sergeant"
+ },
+ "0C1DC0": {
+  "sha": "ea712b0585a8812930f39e265d623de22fa4001d860cb225f613e625e739fa62",
+  "en": "Ensign"
+ },
+ "0C1DD0": {
+  "sha": "b42c3de23490068ca6374800511dfce187752f92f8303b968c7ca0dbb0441165",
+  "en": "Lieutenant"
+ },
+ "0C1DEC": {
+  "sha": "0bb9fe7bec67425effac4e46c89dd71a2d2d08bac1688e754b3995fcfa93178b",
+  "en": "Captain"
+ },
+ "0C1DFC": {
+  "sha": "c0740a6c9054ff801b7906c0a37f7263377a21213d4795e15f91a02fff60bec7",
+  "en": "Major"
+ },
+ "0C1E0C": {
+  "sha": "a6dc51643b29f75e7f0cb108b6aefe37e8f2594e390dbf3edad123180c77848c",
+  "en": "Commander"
+ },
+ "0C1E20": {
+  "sha": "f64e0d7f4f5229d1307ec7fff6845e123f8b5deccb28f30a8b831bfaa23a7ca1",
+  "en": "Colonel"
+ },
+ "0C1E30": {
+  "sha": "9140e8770e8725dbaf3b63b974265fc396478a3846fceda1ee9abb37b8bc24cb",
+  "en": "Alice Springs"
+ },
+ "0C1E44": {
+  "sha": "3700432ff54d4dd2288fea4f4592d2325af277ce42d0b3ac5242f25d22a8e1c4",
+  "en": "Odessa"
+ },
+ "0C1E50": {
+  "sha": "e5abc3504f2e01accda14114d163d3c3ed9a159a1ce94d18e3ef4acfeace3f02",
+  "en": "Karakum Desert"
+ },
+ "0C1E60": {
+  "sha": "fecb90092bfb05a40a9061d549ce8f71188c4e5558e15a34367e2a9393ca0483",
+  "en": "California"
+ },
+ "0C1E74": {
+  "sha": "ab64c2df01e0727e61f2a3c5cf7979352d1818ecbd1f23fe7660043a8f858e56",
+  "en": "Kyrgyzstan"
+ },
+ "0C1E84": {
+  "sha": "6e99f9d2cd588a483627fad1d599c5e7b80a54e71e1b2077815ea314c314dcd3",
+  "en": "Grand Canyon"
+ },
+ "0C1E98": {
+  "sha": "3b2cf324f11f10a14b34844116c7de0818bee03e6b783c161a2512fc48674c7b",
+  "en": "Gobi Desert"
+ },
+ "0C1EA4": {
+  "sha": "dd163185e47fdf50b5fff08551ad861dbb25b8ffc69f9c17777775908436d21c",
+  "en": "San Jose"
+ },
+ "0C1EB0": {
+  "sha": "d6bcada6552207d0926ba0913013e79532901fa7fc933241980f769baa5e70ad",
+  "en": "Jaburo Underground Base"
+ },
+ "0C1EC4": {
+  "sha": "f95a1e6b8428a9ac35f6054dd535c6d1e82efaac91e8db2ea02a91409a1c577f",
+  "en": "Singapore"
+ },
+ "0C1ED4": {
+  "sha": "3748e368c4555178cc50446e550827f301b5ad4c99f7c3d1e7f91632fca74fe5",
+  "en": "Cebu Island"
+ },
+ "0C1EDC": {
+  "sha": "3191d0224eb9e181ade1e9b6130a0f66935b92e241b326c208075bf1320027e8",
+  "en": "Taklamakan Desert"
+ },
+ "0C1EF0": {
+  "sha": "dde629b1ac7831d5f7da9a7e258d50c000d198a7acf0291f6f9f83f09ea37a70",
+  "en": "Texas"
+ },
+ "0C1EFC": {
+  "sha": "b35551e26da5d0e53d27d895a3c9a64c0f40e3904b4c7fb9bc118ed37563ad06",
+  "en": "New Yark"
+ },
+ "0C1F0C": {
+  "sha": "3b8422219f010e0d416dce8126db0a1e4a29c472c2262304093af29724b5bd6e",
+  "en": "Havana"
+ },
+ "0C1F14": {
+  "sha": "b88f593c1164b64239233fab45318296ece07d1896defff3e139b6468e1f7fad",
+  "en": "Bangkok"
+ },
+ "0C1F20": {
+  "sha": "7a329e69f1d45583bec2bc6e9e3a4186d01db816d96efb3730384d1b1e590c7c",
+  "en": "Florida"
+ },
+ "0C1F2C": {
+  "sha": "70d48ee2255192f388a2cc50c5a58f55b6f9b1a97762326ef6d3b664a5dfeb43",
+  "en": "Belfast"
+ },
+ "0C1F3C": {
+  "sha": "a383a337a38c1bb0f4b829b91f08dc12829c4ca72c9b3fce9fb89a7dd56d6fd8",
+  "en": "Lhasa"
+ },
+ "0C1F44": {
+  "sha": "a419b4b078d2622b3ceade2f9b2d105cfd1358a58503429d94f7e625985fba88",
+  "en": "Lisbon"
+ },
+ "0C1F50": {
+  "sha": "8d152f2c998bea0d68d537caaadff5ccf0584ef9c14a907161bb385320174048",
+  "en": "Lithuania"
+ },
+ "0C1F5C": {
+  "sha": "0f8ee347b92dce1befb56538b782e3a9a26478ed64f46229ceffba3f173c41d4",
+  "en": "Libyan Desert"
+ },
+ "0C1F68": {
+  "sha": "e9dae6f899a91f24b9acd5deac416c923052f3ab884366b33dda1c52b999f46c",
+  "en": "Hong Kong"
+ },
+ "0C1F70": {
+  "sha": "8042bf339e1ca14a0b7077f35e9fc5939745fae0858535de601c3543a30d2398",
+  "en": "Chongqing"
+ },
+ "0C1F78": {
+  "sha": "5722c8dfc40b73379e40e920523aa06810f9629754df86e856f11683652c173b",
+  "en": "Shanghai"
+ },
+ "0C1F80": {
+  "sha": "b6c9def741e6ca7ce99ff60c80292fa40f6e93258f261dcae725ae43c284690d",
+  "en": "SE Asian Jungle"
+ },
+ "0C1F94": {
+  "sha": "8a4da3230d8906a4b1fad37d17225b1b51f30b2fde452e30cfbb2afa0f524225",
+  "en": "S. American Jungle"
+ },
+ "0C1FA4": {
+  "sha": "e3e1d1ce3ce2938ba74a2ae3bd17ee1b7d82c079edc01caa3a282c38dfa2b6d3",
+  "en": "Gundam"
+ },
+ "0C1FC8": {
+  "sha": "4fc44ef8334e5f44c19bcc956a72edc9b5b962f8c59542ae0acc33587fdfc6ac",
+  "en": "Prototype Gundam"
+ },
+ "0C2000": {
+  "sha": "8bf9050ffba5673986dbe15ce88cac1ad979a6eb292d7dcb2251dc8835cf3827",
+  "en": "Gundam MC"
+ },
+ "0C2024": {
+  "sha": "04404f0d1ddca635e7ffd0db16dc6c59ad09d1e1d591d6c3504e0df33921218d",
+  "en": "G-3 Gundam"
+ },
+ "0C204C": {
+  "sha": "cad8cae7f2433f7b348ecd5429bd89ee50cb1d07d2200914eec54e6eb7d2e378",
+  "en": "Guncannon"
+ },
+ "0C2078": {
+  "sha": "4bf1e99adfd6026253fe7cef015f59e6dfd62dd6435bcdaf281b2ab18ef79097",
+  "en": "Guntank"
+ },
+ "0C209C": {
+  "sha": "ec8e52003193a2df44372823cd955e6e7784f60da948168d42c9cefe7ca1433e",
+  "en": "GM"
+ },
+ "0C20B8": {
+  "sha": "e7b5f4d65a8c320c9b60c5b29ac46c0bdf963d82b7b62547f312e32a900a0602",
+  "en": "GM (White Dingo)"
+ },
+ "0C20D8": {
+  "sha": "18d1753f0873b083def24b96f01fee511de282460a0978d119df659cea018d23",
+  "en": "GM Ground Type"
+ },
+ "0C2100": {
+  "sha": "132727225a353b61b7f160927233dc72c88337f2938fcc7e48855f1dcdd6f128",
+  "en": "Gundam Ground Type"
+ },
+ "0C2130": {
+  "sha": "a871d775f99af57c644a012b12bf08e51a8fcff6c81c796a1d0cd62a3183b0f0",
+  "en": "Ground Gundam (GM Head)"
+ },
+ "0C2164": {
+  "sha": "f4a49cc737f4f9905b4b057000cbb365d09f9adf5713e8367182210d9e4576ca",
+  "en": "Gundam Ez8"
+ },
+ "0C2198": {
+  "sha": "3831602374e2f037457908deb180b60e54d8fde9987a23a6b39d62ae08e6acab",
+  "en": "GM Sniper II"
+ },
+ "0C21CC": {
+  "sha": "268e6ead723aeefb2dcf1e3d97a50e8b4905158a72505c5cd0198374cdbf28ea",
+  "en": "GM Sniper II (WD)"
+ },
+ "0C2200": {
+  "sha": "88582bd6f7517fe4341e167cbbcd1a2079552b2ba5940ca41adb7f5b99ad56ab",
+  "en": "Alex"
+ },
+ "0C2228": {
+  "sha": "967fc46183d1cd6be04714164d7919b4c77068dcfb08b0e081f13ae27c5b5eee",
+  "en": "Blue Destiny Unit 1"
+ },
+ "0C2268": {
+  "sha": "4eab1dba412d8be430f480c4713832568fa620912dfb097a0ee7db199623e6a9",
+  "en": "Blue Destiny Unit 3"
+ },
+ "0C22A8": {
+  "sha": "0c2d4970295ea3acc42f8109430ce271ecb109e4522abd4d91ff305c59cec8b1",
+  "en": "Gundam Unit 6"
+ },
+ "0C22D0": {
+  "sha": "d33e23469f9b80cb1542c8400fafadd831bbd949c47ab508a0d58f00d5ff7af9",
+  "en": "Zaku II"
+ },
+ "0C22F8": {
+  "sha": "0bdd5ef4402d7b443d6b25cf7136ae17ba202526963fff066a4e74643d8ccf74",
+  "en": "Zaku II Type S"
+ },
+ "0C2324": {
+  "sha": "787b19f8f154f3c803b7718c530d56b11b2c309d26398d4b95ad20254fe155da",
+  "en": "Char's Zaku II S"
+ },
+ "0C2358": {
+  "sha": "fda652733a62ca23577b690cf96ac5043cd245dacae5858fbb1adefb0d43b343",
+  "en": "Zaku II Kai"
+ },
+ "0C2380": {
+  "sha": "78dbdad1788449ca5ed1dcaa65d974f7080eae6c76c0e230430527500ada0202",
+  "en": "Zaku I"
+ },
+ "0C23A8": {
+  "sha": "3be533e1b775adadd23f84d06367aca54e82cea003d81d35b9cd85cb65888b37",
+  "en": "Ral's Zaku I"
+ },
+ "0C23E0": {
+  "sha": "e391be5e0dd8e0a51ff889266cf40cdff4de638e953ccbfe2ead214ead00f24c",
+  "en": "Black Tri-Stars' Zaku I"
+ },
+ "0C2414": {
+  "sha": "f9e4e3e9f52beeb4a38925c9e67cb3a729b85b27b51a5f327e06a75e8232399e",
+  "en": "Gouf"
+ },
+ "0C243C": {
+  "sha": "8a56f05b8e6e454c4d0560aba3d33819838f445fddf6534b2f833d58a4689db2",
+  "en": "Gouf Custom"
+ },
+ "0C246C": {
+  "sha": "29f1ee847dd1d969320cc08e19cb509184d7c3fbf7e8af2e2e848309aa9c8b58",
+  "en": "Dom"
+ },
+ "0C2488": {
+  "sha": "f589f93e01af2daec2b637c4e14123b6f476a4323eafb634aa81f5744d055597",
+  "en": "Z'Gok"
+ },
+ "0C24AC": {
+  "sha": "c949f1eb1bb7df5ea91bd347c10eda6dc1e078e5f2e40726ca4fc87a4e3017ef",
+  "en": "Z'Gok Type S"
+ },
+ "0C24D8": {
+  "sha": "2995d4a23eff8b5e5d16caa6e0942b6f7ad0fc2d403430f3a490ac3bfaa7fcab",
+  "en": "Acguy"
+ },
+ "0C24FC": {
+  "sha": "8c125362affe29162c4631e2226d45bb287711383b5122edc9e1aad54877b3c3",
+  "en": "Hygogg"
+ },
+ "0C2520": {
+  "sha": "d52f1056c84f257a557aab6e169b77b8ad6122b6151fb53f04287e047094e16c",
+  "en": "Gelgoog"
+ },
+ "0C2544": {
+  "sha": "350405570eab3709dd09d2a3813344cde69f7a3958496593557e5788983fc92b",
+  "en": "Gelgoog Type S"
+ },
+ "0C2570": {
+  "sha": "1daa91d7271629ffbc649c418e86df370ab94f299e729dfc83e0be03f8a65584",
+  "en": "Char's Gelgoog S"
+ },
+ "0C25A8": {
+  "sha": "b93a5a386f0e8168f48314c7bff609bb58bc6d38c58be99008146e144e9b6458",
+  "en": "Kampfer"
+ },
+ "0C25D0": {
+  "sha": "1c8d207fba66140e3e5628cd46d1d9a77b1bff97ee6762d64adb6c093a172f5c",
+  "en": "Blue Destiny Unit 2"
+ },
+ "0C2600": {
+  "sha": "d8ccc7a7219f77b5e936f76716f8a1527115a8b4bb22e8be7b777117ad454219",
+  "en": "Efreet Custom"
+ },
+ "0C2634": {
+  "sha": "fbe0e8d24b1d901985a42293b4b23dc2e6351fd8ee4ccb1c672bbe7c1100b14c",
+  "en": "Type 61 Tank"
+ },
+ "0C2654": {
+  "sha": "4c0c4fe6a7aad3ed981de2affa02da55383d6eba39229c08b4f45de5b829858b",
+  "en": "Big Tray Landship"
+ },
+ "0C2680": {
+  "sha": "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+  "en": "Gun Battery"
+ },
+ "0C2698": {
+  "sha": "926f3ed2d905682df0f2441eba9048fa5bbdd01c6de6e1569a9e48849a56d10e",
+  "en": "Missile Battery"
+ },
+ "0C26C0": {
+  "sha": "d4f09f811175532d32e64291bda378687e3e28e1d2aac3244d032941bd57390d",
+  "en": "Fly Manta"
+ },
+ "0C26E4": {
+  "sha": "d4c09b52ca8e466a7e385091baf7b4dc571f8feefef0780046b51d48d0f19a4c",
+  "en": "Core Fighter"
+ },
+ "0C2710": {
+  "sha": "2002ea102e86d9f698b612fcc97b96f384be09d0ebabc280a85e9c4fdfc08653",
+  "en": "Medea"
+ },
+ "0C2728": {
+  "sha": "7fb657f3b50b031f21ce44d547d1fc42d18ea0352cf6fab96c8ee707afd26ef5",
+  "en": "White Base"
+ },
+ "0C274C": {
+  "sha": "6122f36ceed20388ac52d2732828a5fb3c88cade74a9202065feb205f4bfaefd",
+  "en": "Big Tray Bow Cannon"
+ },
+ "0C2780": {
+  "sha": "2915ff48ca0cfa303177243036fbbff25dd3f457b87a667890215a7df38c0160",
+  "en": "Big Tray Side Turret"
+ },
+ "0C27AC": {
+  "sha": "e4baba386956ee81231032ac9a0a5d5767b0a894a4084f8c74805d9662ce6fa2",
+  "en": "Big Tray Aft Turret"
+ },
+ "0C27D8": {
+  "sha": "8d9a9aa46ad1d27700234fdafff660121f81b542d3b5e13d4b2a556bb579dbbd",
+  "en": "White Base Main Gun"
+ },
+ "0C2804": {
+  "sha": "d2d087b39d5f389a3b39caf82dae6b37c984e4419e17a764ef4dfd175a8483da",
+  "en": "White Base Mega Particle Cannon"
+ },
+ "0C2838": {
+  "sha": "2aaac687d9be168002375301f0d3b7370902b35031dc83605d52d55322a35aba",
+  "en": "White Base AA Gun"
+ },
+ "0C2864": {
+  "sha": "c8d303c2f50448667ff35d428fcd8abba58608fef2f34055fbede1d2f5cfe0da",
+  "en": "Land Mine"
+ },
+ "0C287C": {
+  "sha": "23f11c2053b242800f11420605125e8202680cbd6309e2e1e9081d59f27faa45",
+  "en": "Naval Mine"
+ },
+ "0C288C": {
+  "sha": "5490f6d17c4631d944ed3a9177fc3256c6f493484748c85490d6cf9c53ad8162",
+  "en": "Time Bomb"
+ },
+ "0C28AC": {
+  "sha": "86a58f6efd2445a9d35165a9667e71ab168e2963d98d1004bfa2691c7366279b",
+  "en": "Container"
+ },
+ "0C28CC": {
+  "sha": "1453119dc6e6175b3d398d1f30ad80ca7351943ac3ae39ce7c4d313e734c004f",
+  "en": "Jaburo Gate"
+ },
+ "0C28F8": {
+  "sha": "bbffe31ba7d1c328128b10260838edf8d5c4fdfcfaa5075b8a7b595d448d7cde",
+  "en": "Jaburo Gate (Ruined)"
+ },
+ "0C291C": {
+  "sha": "4e1e4b257f6df950f4527a0f7dc264af799aae31c7af5428916d6a6a25c2d691",
+  "en": "Secret Passage Switch"
+ },
+ "0C2950": {
+  "sha": "9a6460b12d3dd346ba1cd7e3daf8a213c03af589e5cf245750c33b5778dffefa",
+  "en": "Underground Blast Door"
+ },
+ "0C2980": {
+  "sha": "e8122060951f7eeebc7ab4ed07749d54a32556992f45edaa9a8eefc715c21484",
+  "en": "Base Building"
+ },
+ "0C29A4": {
+  "sha": "72bac2786760504b005a85b8e86851a31cd59566b63e31b0b0cfe94a131649be",
+  "en": "Base Building (Ruined)"
+ },
+ "0C29C4": {
+  "sha": "0f6358f60b8a1415e73ba3c7ebbe205d12f3c07e8c8123b722518be8916bb250",
+  "en": "Hangar"
+ },
+ "0C29E8": {
+  "sha": "ee4838b94d3c817463d37c70788d90a829dd4f4608bd7b045bbfb17899d37d87",
+  "en": "Hangar (Ruined)"
+ },
+ "0C2A08": {
+  "sha": "639c6550a87d2d4df9174763b48797650a992bdf3375a3b1445af73159289968",
+  "en": "Dummy Guntank"
+ },
+ "0C2A28": {
+  "sha": "923f19499cc907371f9bb3ff38640241d065e1c2a744127c2b3debfeac772eed",
+  "en": "Magella Attack"
+ },
+ "0C2A54": {
+  "sha": "f71cd1d4814dcc49ca311cf8b2098105bc6767e294990627142aef79c6462ac2",
+  "en": "Gallop"
+ },
+ "0C2A80": {
+  "sha": "2355ceadef765092f21674937398cce61ff412682bf12869e6673478e31c0f93",
+  "en": "Magella Top"
+ },
+ "0C2AA4": {
+  "sha": "fe66952dd0b9809097a879b175cee696ca3f7ad531af81eb9ef0e4b2f68a5625",
+  "en": "Dopp"
+ },
+ "0C2ABC": {
+  "sha": "6c910e5afc35e07cb75d92392c4697311136347f91f597945d48580bfb0acb25",
+  "en": "Garma's Dopp"
+ },
+ "0C2AE0": {
+  "sha": "5e287bd6fde51c5fee9f8ba7b434b9765d916d41eb59d3535a535bb3ea88dec9",
+  "en": "Gaw Attack Carrier"
+ },
+ "0C2B08": {
+  "sha": "aea81ebd574aafb68f5a0e954a566cb53810db7cee267c0337e86c841bdd87aa",
+  "en": "Apsaras II"
+ },
+ "0C2B2C": {
+  "sha": "74a99d38dfc1ff40e07445c390aa9f5cfd32461b8a0e2c070b79fb952a2af6e8",
+  "en": "Gallop Machine Gun"
+ },
+ "0C2B44": {
+  "sha": "b00f7289738c046789d972f162aac5f3e1eeac678c00f5047cc5f84a11e3294f",
+  "en": "Gallop Turret"
+ },
+ "0C2B84": {
+  "sha": "6599f5b0db7a0d711a525d9aa10c31e63aa0360709d9b41fd40a1a92f0960ac5",
+  "en": "Base"
+ },
+ "0C2B9C": {
+  "sha": "94e40de6cf9c4258712b3c4e1f89e4d086c3b232115d2dafee05cf9743a72a22",
+  "en": "Base (Ruined)"
+ },
+ "0C2BB8": {
+  "sha": "50d18e75acf4b3da4a91b5557e636b59f76f10e837dbef42c03cda3ea4fb1e7f",
+  "en": "Agg"
+ },
+ "0C2BCC": {
+  "sha": "77a98a8d640e4867cb85c0d9ebdc6ceb51c2618c12d384878d466f8e0621c7d8",
+  "en": "Beam Rifle"
+ },
+ "0C2C3C": {
+  "sha": "93b81422c83aaeb1da2f646f6abea69ea116a52a553fb595e43947262015bd9f",
+  "en": "Bop Missile"
+ },
+ "0C2C5C": {
+  "sha": "274f1e9951025de0074964b9cab7333184d6cb287eb1186bd467e47c328143eb",
+  "en": "Beam Spray Gun"
+ },
+ "0C2C90": {
+  "sha": "82c1f78ced0b967fe0a01d3e174faafb00dbd7b14740da22b2bea29029b04eb7",
+  "en": "100mm Machine Gun"
+ },
+ "0C2CD8": {
+  "sha": "8bdecf0cb3f71755821715dc233dd17d5b6eff57119fa246a5b20725604ded2c",
+  "en": "Sniper Rifle"
+ },
+ "0C2D18": {
+  "sha": "e11c8590889ee1c88ff51be04951147d4462d514b15f18d3850f6797724a3683",
+  "en": "Hyper Bazooka"
+ },
+ "0C2D48": {
+  "sha": "ace977a676a862432b98e263845bef266e1c843fdc3a6c6a3897d69e3b62d8d2",
+  "en": "Missile Launcher"
+ },
+ "0C2D80": {
+  "sha": "374d0a474aa0ebe16feca24286ae0488f0118fcf5b9f7be6dbca06923c82b3e4",
+  "en": "180mm Cannon"
+ },
+ "0C2DC8": {
+  "sha": "e38436579e8fa2110b910130a90bc9edaa9748dc79ac83e9f9180ce72f693970",
+  "en": "Ground Gundam Special"
+ },
+ "0C2DE8": {
+  "sha": "f0bbcf1c756f44d160b04ee5489738f5639a798d408f508db8f7f2ced0c864e2",
+  "en": "Beam Saber"
+ },
+ "0C2EAC": {
+  "sha": "c240fd8a4a925066d210b039fe4ed189704fd3ee022c396067519a5421008111",
+  "en": "Melee"
+ },
+ "0C2EBC": {
+  "sha": "e331c87a708eddb981214fd2e4a11cc41db79b73f95653b8de2df974d233bd8f",
+  "en": "Ram"
+ },
+ "0C2ED4": {
+  "sha": "2fb53e201f333358e8c1f592b5f99b91a86c7e579c6d3feab0ce0d45884d383a",
+  "en": "Head Vulcans"
+ },
+ "0C2EF0": {
+  "sha": "c2fc652005631b35c2b6dfee2c07fd711c3b1ea1ead3ffe17eb609ae67fbfe84",
+  "en": "240mm Cannon"
+ },
+ "0C2F0C": {
+  "sha": "dcc2b906bdb3e8e6f7908b48639eabf9d2416e764f9587d2425718677b22a923",
+  "en": "120mm Low-Recoil Cannon"
+ },
+ "0C2F30": {
+  "sha": "b9765a09afdbfae024f0480f392998e18f4f982d208e0db711f52345c61a0b60",
+  "en": "Hand Grenade"
+ },
+ "0C2F60": {
+  "sha": "4d2a58f538cb7fda759b71fb9aa4a8c0ec35bb2978e47e691a0d4f1ffba1588d",
+  "en": "Chest Flare"
+ },
+ "0C2F80": {
+  "sha": "13df3525085a738bbfd1d1eeb326261ebb362c7fec4e623a0ac94329f6556510",
+  "en": "Chest Missiles"
+ },
+ "0C2FA0": {
+  "sha": "1f5bdc33f3b41d0490fd81aadac6900a283a692f64b7ccdd0ab385913c8b9fe3",
+  "en": "300mm Low-Recoil Cannon"
+ },
+ "0C2FC0": {
+  "sha": "5e935fb985dd085ad56e4135a753f586c5eff4a05c1989b765c2fcc02b1b0f48",
+  "en": "Gundam Hammer"
+ },
+ "0C2FF0": {
+  "sha": "46c665bdf4a8f9b685253dbffa67ac589779a6f036f4a119371ef222a79e210f",
+  "en": "Arm Gatling Gun"
+ },
+ "0C3014": {
+  "sha": "83ca1dd2155be986c2606b0ff0e0f6f9004f313cc2a519d3ca952f3a5c9b5dc6",
+  "en": "Zaku Machine Gun"
+ },
+ "0C3048": {
+  "sha": "6f70e4aa8c6d8cea564208307ec708d893619a08126602a54862f8ac49b7b1a8",
+  "en": "MMP-80 Machine Gun"
+ },
+ "0C307C": {
+  "sha": "fee5f292bacde475ab916ee8db6b25869f084aa05607de58efc13796e14bc406",
+  "en": "5-Barrel Finger Vulcan"
+ },
+ "0C30AC": {
+  "sha": "214ecc2ce2059562f4867681569fd0b14859a29075253b88b53652098043e89c",
+  "en": "Gatling Shield"
+ },
+ "0C30D4": {
+  "sha": "68b2a66a223c63b174c75d199bc573f0a407f9895696437279cfe26c7de169f4",
+  "en": "Giant Bazooka"
+ },
+ "0C3104": {
+  "sha": "74fc9c9293486fc9db6d789a0a2d8bb56479ee1dfdde05f8ce9274e94a4d4cf9",
+  "en": "Mega Particle Cannon"
+ },
+ "0C3134": {
+  "sha": "3b065a479c475542fd22f988d3c2277ca2289d45242ae4670c3449b29787a361",
+  "en": "Shotgun"
+ },
+ "0C315C": {
+  "sha": "55af77995292a3fecfbd1de54b2da342a04bc4ce5941ef50420d77ecf5510693",
+  "en": "Twin Grenade Launcher"
+ },
+ "0C317C": {
+  "sha": "9a1fc57297d30e21dc21f21c934c698b5e28ff31ece0e984d2b19665f361576b",
+  "en": "Zaku Bazooka"
+ },
+ "0C31A8": {
+  "sha": "674dbf75f96b9e101013e3892932d05f1c31fd7223be7866c193120853fd00d1",
+  "en": "Magella Top Cannon"
+ },
+ "0C31D4": {
+  "sha": "b1a57c43fb86a3607358aeb3e44ded7806d6542dcec76c5fe5feac6511f9efae",
+  "en": "Heat Hawk"
+ },
+ "0C3214": {
+  "sha": "ec38da3c57bbbe9b0b7a0ed85ad9559c9bbd1748ded80163c2daf995d5cd60f5",
+  "en": "Heat Saber"
+ },
+ "0C3264": {
+  "sha": "9fe18fd321f76b82ef6676564b479b4389e3d5e4aee680d3848fb7ca85c5fc48",
+  "en": "Iron Nail"
+ },
+ "0C3280": {
+  "sha": "0b353037fef240a2545698d8f69fc1c72534fcf5f3026ef87b23754d2b28296a",
+  "en": "Beam Naginata"
+ },
+ "0C32B0": {
+  "sha": "d8088f1876af7cd14f8041e3d0f988e187648b9e7ada882f0ecbaadbd5a867c5",
+  "en": "Beam Saber"
+ },
+ "0C32D0": {
+  "sha": "f54b4acca33099cb6fe3cc8b0bd20c8899f9c69074cf55f2a6bb6092a93d89cc",
+  "en": "Cracker"
+ },
+ "0C32FC": {
+  "sha": "d7d8c79a769f229521efa76407c8f2f8ea5b836cc1a8a5b413289d6f4218e463",
+  "en": "Heat Rod"
+ },
+ "0C3324": {
+  "sha": "fa4c14f9dcd2e0a779b4a0b8884714907efeda1503bf1542608bbd58be3215f1",
+  "en": "Scattering Beam Cannon"
+ },
+ "0C3344": {
+  "sha": "527443cdef1524ecb9c18c31f33e19e16ef3aa64c5eacaef52c540d8eb0f67f6",
+  "en": "6-Tube Missile Gun"
+ },
+ "0C3364": {
+  "sha": "99443236d0cbc262c93840e7106a1b3338b1bee8d2fa5f32fae97d27659d12ad",
+  "en": "6-Tube Missile Launcher"
+ },
+ "0C3380": {
+  "sha": "db4686cc6add25f9c1be14a3082bb1a1039b465457aab9296c325d12fff35934",
+  "en": "Torpedo"
+ },
+ "0C3390": {
+  "sha": "35658c6d6e5ef8b17fda01b8f1598261f1f6af23260e7b3f96663d44b0003a4c",
+  "en": "Chain Mine"
+ },
+ "0C33BC": {
+  "sha": "8b5e477397f936a0aeadd737d9458bc1f9f6e73bf037e32b8e25ded262c3f58b",
+  "en": "Leg Missile Pod"
+ },
+ "0C33EC": {
+  "sha": "18b096342d886d708b51cf93819459f05df58017ca246394077c7dc94195d40b",
+  "en": "Sturm Faust"
+ },
+ "0C3410": {
+  "sha": "e02db991d4225cfdcc001c32f31e973b2f5bedc60b75aa0e890a04083c256623",
+  "en": "Hand Missiles"
+ },
+ "0C352C": {
+  "sha": "62dcdd8cadc1e96a40cfd5a9570b3990d9eaefef762d214464b31131c54de355",
+  "en": "Enemy Advance"
+ },
+ "0C3560": {
+  "sha": "3bbb03d90713bca6fec6c404e704452237c27c63ab124ff3a88a7b5b641e3d52",
+  "en": "Destroy all Zeon MS."
+ },
+ "0C3580": {
+  "sha": "cef2a03cfa57fb435ec6ce494fb4e9c8b5a6a96bbd3c5ae18edb86b848712d26",
+  "en": "An enemy platoon is advancing.\nAmbush it at the intercept point."
+ },
+ "0C35C0": {
+  "sha": "be432f1e8ea40727903965258572b96d389b9d117bb7a48bd446d13dd9dada7e",
+  "en": "Jungle Encounter"
+ },
+ "0C35E8": {
+  "sha": "c19c86c10512cd44a761ee17132c6bccd6a432812c4bdad1712b4894d015f140",
+  "en": "Clear the enemy mines.\nDestroy the enemy MS."
+ },
+ "0C361C": {
+  "sha": "ee7dde68c6077851380130aac3443a107a1bed520ada2deeb9722d87b3e9f0fa",
+  "en": "MS spotted near the base.\nDestroy the enemy suits."
+ },
+ "0C3654": {
+  "sha": "e5ecb520e35bf6916f37dfd043b4666b056e5b5483d175514802bbd321c34e0e",
+  "en": "A Ticking Trap"
+ },
+ "0C367C": {
+  "sha": "6b0114f46768260c4fa04ecca300e2275a8932beee9e8e146d5fdaf973f99bcd",
+  "en": "Collect every time bomb on base.\nFinish before time runs out."
+ },
+ "0C36BC": {
+  "sha": "6013993094541ba0b7307cfde4d2adda72995d64ceca2d1f5fdc2f60bc98ae80",
+  "en": "Saboteurs planted bombs on base.\nCollect them all before they blow."
+ },
+ "0C36F8": {
+  "sha": "14058c833b8fab6c153f592a106ba98200acfd325fa87bbf0d6bbb0a747f23ea",
+  "en": "Duty Above All"
+ },
+ "0C3728": {
+  "sha": "904f5f1ffc040110bac078be3cd051867421e588ba328ed61d582a91ba3ae0b3",
+  "en": "Protect the Guntanks.\nDestroy all enemy MS in time."
+ },
+ "0C376C": {
+  "sha": "0d23f0e12dc55cd08b870d92e01a762c007f16d05d90e98cb5cae8f757365e60",
+  "en": "Cover the Guntanks in the city.\nWipe out the enemy task force."
+ },
+ "0C37AC": {
+  "sha": "9d9a2427081334d836d465a3173610c62986a593f02161053a863c542fadf324",
+  "en": "Lost in the Canyon"
+ },
+ "0C37E0": {
+  "sha": "1da997e8c002e5f85c9b71b91a7b666e8411a9347592a703427f945c59ea28f3",
+  "en": "Recover all classified cargo."
+ },
+ "0C3804": {
+  "sha": "bb127235869426709bef1eda48d199de58c77a07d718f27e9d37ce20c7b7c873",
+  "en": "A transport crashed in the buffer\nzone. Recover all classified cargo."
+ },
+ "0C384C": {
+  "sha": "ebe402bbdcdfdfd9c4da5f80123772afa65bdd4c25aa762990b2da5a540850be",
+  "en": "Raid on the Base"
+ },
+ "0C3878": {
+  "sha": "aa42312b378a3c1406a649907a6006c7ce6dbb46cf6e46cfb6bd6b4f80fbaa5d",
+  "en": "Destroy every Zeon MS.\nFinish within the time limit."
+ },
+ "0C38B8": {
+  "sha": "6486a6a36d5c843b32090dc518d388de0a03025ed274832cbefeeaa353270af6",
+  "en": "Seize the port. Land alone and\nwipe out the platoon quickly."
+ },
+ "0C38FC": {
+  "sha": "6a6947e4b44111e1326d25c606635b55a11cac469fe79abb15f77b5cd453b553",
+  "en": "Death from Above"
+ },
+ "0C3924": {
+  "sha": "6150adce882bc819a383c35e171710b3d0746434446d170369b1de8681de9ce3",
+  "en": "Repel the enemy MS force."
+ },
+ "0C3944": {
+  "sha": "48592f3c2abb210dd939df292c2ffc753a8de4d02f0ff97d49f2df00060b799a",
+  "en": "Enemy MS are nearing the base.\nDrive them back."
+ },
+ "0C3988": {
+  "sha": "50d061bf452a6db5cc36b50258b27d0cfe0d3305f9c191f78e773021e7c1a706",
+  "en": "Military Exercise"
+ },
+ "0C39B0": {
+  "sha": "e52b012facef4fab06947b151971ead012d5c408048f387874fec359c859dd28",
+  "en": "Defeat the Ez8."
+ },
+ "0C39C4": {
+  "sha": "bf962b255847d3c9c4dc5114410604419ff934282939665506773c28c10cc422",
+  "en": "Jungle combat exercise.\nSpar with the Gundam Ez8."
+ },
+ "0C3A04": {
+  "sha": "82eaa1e2a73415f6c0310db1596b9244dce1d10b3dc5362a4fc7f2b2b2c48292",
+  "en": "Ramba Ral Attacks"
+ },
+ "0C3A34": {
+  "sha": "391cb527df6dc41287c96e9753ee42ad5b9a182bb9b55a7bcf1fde6e2e75a40a",
+  "en": "Wipe out the enemy MS force.\nProtect White Base."
+ },
+ "0C3A6C": {
+  "sha": "a09949c2a9294bf16970b7dbc6e36e5272efa6f3bc7b280d1aadca7fb9dacdfc",
+  "en": "Enemy landing reported on Earth.\nDefend White Base."
+ },
+ "0C3AB4": {
+  "sha": "6137245eae2b91044205c629db1ad442c450079e52e9edd7539bcbb8b593a411",
+  "en": "Under Cover of Night"
+ },
+ "0C3AD0": {
+  "sha": "f9b4a8b3d672dc48715c835a2edb265b8ba64b9988d491c5402f0d3821aeb57e",
+  "en": "Destroy the new enemy MS."
+ },
+ "0C3AF0": {
+  "sha": "b05b9cf2bc85d57a5d461871d598bf21f61aa267b35bfb7859996f9e20b463c3",
+  "en": "Intel suggests a new MS is in use.\nRaid its field test and destroy it."
+ },
+ "0C3B34": {
+  "sha": "3102ae5acca199943b35dd008880726c0c980881495a4eb15d2ae2ee67e0f56b",
+  "en": "Winds of War"
+ },
+ "0C3B5C": {
+  "sha": "e05424ca45d1215694bba3e44bba27a56c9ebf81521b758bc45bcd5ed312c847",
+  "en": "Repel the enemy MS force.\nProtect Big Tray."
+ },
+ "0C3B98": {
+  "sha": "8405fa06f62e3fa663c7fd1cbc91d175b3c9ab889dd6b0e544598de20925ee28",
+  "en": "Raiders are nearing the base.\nGuard Big Tray at anchor."
+ },
+ "0C3BDC": {
+  "sha": "75e62704912aecff689208c7efdc14c892158dfcbcbda7bc9d3985949ee5b199",
+  "en": "Raid on Belfast"
+ },
+ "0C3C08": {
+  "sha": "c66c6c780ddac90169026e66d14b2c509869cf05d6da2e22c52436e028bdfed0",
+  "en": "Destroy all Zeon MS.\nProtect White Base."
+ },
+ "0C3C4C": {
+  "sha": "600a65d7bf05f5722635ae23a9bab84834cf1f8605b551809654502070dac4af",
+  "en": "Enemy MS struck by surprise.\nGuard White Base during repairs."
+ },
+ "0C3C90": {
+  "sha": "9eaf705c733810d719338a16a1610436e87eacac183d7aef8e18fbe4fc8eac49",
+  "en": "Assassins from the Sea"
+ },
+ "0C3CBC": {
+  "sha": "89725619aaaa95d8681b2d648c062a323522554728969976b58ece906083023e",
+  "en": "Submerged foes in patrol waters.\nIntercept them in nearby shallows."
+ },
+ "0C3CFC": {
+  "sha": "72ce14afee5bfc236d9c5c18205418b00a9980186b7e0ad66d36718d739810f1",
+  "en": "An Officer's Plot"
+ },
+ "0C3D28": {
+  "sha": "7b818dc3c88eb23cfa48a1b38b71652eda7575f1b519912d30a0b6e9288bf512",
+  "en": "Shoot down the advancing Gaw."
+ },
+ "0C3D4C": {
+  "sha": "0c31960d117a73b51384772881244ad3d106ce8387ee0fe30d823c97c2347024",
+  "en": "A carrier and MS are advancing.\nIntercept them in the old town."
+ },
+ "0C3D8C": {
+  "sha": "c8306509beca4c03461cfb8f450b6073794265fafe3d8912ffac1b9cc60f387b",
+  "en": "A Newtype's Power"
+ },
+ "0C3DB4": {
+  "sha": "64dd84b175c22d56f1ed404913120ee381ac92e8443e3876bd48ab9df4c66122",
+  "en": "Defeat the Gundam."
+ },
+ "0C3DC8": {
+  "sha": "daead96534a28d748c6181a96b0a01dfff40c20d1027e33915869870f7b8d66f",
+  "en": "Collect Gundam combat data.\nSpar with the RX-78-2 Gundam."
+ },
+ "0C3E00": {
+  "sha": "773bfe25941fc4c038c5af937a9a9eb39369582992c279afbe5a6a7e8c6d8568",
+  "en": "Shadows in the Dust"
+ },
+ "0C3E2C": {
+  "sha": "1633b44e0e0c494c85a45343ee3cd3674eb04b4feeb0538fa4df69b387cfd30d",
+  "en": "Down the Gaw before it leaves."
+ },
+ "0C3E50": {
+  "sha": "8670c1d2da342ca9efb3eb9b3bb3c450250ab6c10b1701603335499fb750e290",
+  "en": "Ambush the MS carrier. Down it\nbefore it enters enemy airspace."
+ },
+ "0C3E98": {
+  "sha": "dc7fe8d5bf2324595cdc538717c267ad316c04ab91994a799f4f60102560992e",
+  "en": "A Knight's Pride"
+ },
+ "0C3EC4": {
+  "sha": "b3a6534e4e833f154a3144eef053f0c4eb8f08456cde47d9da7777da3cf768ad",
+  "en": "Destroy all Zeon MS.\nDown the blue MS closing fast."
+ },
+ "0C3F04": {
+  "sha": "996f423b570daab3f106b4ec93b4e44ef46bcad3dc4b125d942de8d5acc85f78",
+  "en": "Air patrol reports a blue MS\ninbound. Scramble to intercept."
+ },
+ "0C3F44": {
+  "sha": "255690622332b3a2337120d6f4b7c1c804c20bf2f8e0cedf54508c7a7916f63e",
+  "en": "Escort Big Tray"
+ },
+ "0C3F7C": {
+  "sha": "fada78d96260ea450bdab052dd74137eec642a3cb764aa5f89d3c1437caacf66",
+  "en": "Keep Big Tray safe.\nEscort it out of the combat zone."
+ },
+ "0C3FC0": {
+  "sha": "634951cd4e38eadb71d0fd0989c376ed29ca666cfc10c901845b0fc855e89a87",
+  "en": "Get ahead of Big Tray and clear\nthe mines along its route."
+ },
+ "0C4008": {
+  "sha": "d1d480cbf36c05b1cecee2f4ee3306a1a262f01fa11a2480ff5710d3c2d30d32",
+  "en": "Storm over Jaburo"
+ },
+ "0C4034": {
+  "sha": "bbd7e447eb92e6a07c1bd4ba0888c2251c58be64f8915eab8ca3b9bf59b15f87",
+  "en": "Repel the enemy MS force.\nGuard the entrance to Jaburo."
+ },
+ "0C406C": {
+  "sha": "8700bd5b5acf6698076807c7e7e66c23532b1c29061d53663f131c38110e8c06",
+  "en": "They found a tunnel entrance.\nStop the invasion of Jaburo."
+ },
+ "0C40B0": {
+  "sha": "b80fe0f99ad2f41c4305193171d694131d39b517dffcf42b86240fe364906f83",
+  "en": "Top Secret MS Project"
+ },
+ "0C40E4": {
+  "sha": "974da31f121f02d4f9bbeae58e429deb76c16c1b26d549d3078562bd06129368",
+  "en": "Defeat Blue Destiny Unit 3."
+ },
+ "0C40FC": {
+  "sha": "1e8014aa922ea50342caab6aa7d7b6a691c771182d8d5395c9b63cfe67f0298a",
+  "en": "Test a top secret prototype MS.\nSpar with Blue Destiny."
+ },
+ "0C4140": {
+  "sha": "fbd90944ccd75f2bffbc3c5616cd257d5542d259bdb3b8bf114cbf366210a2fe",
+  "en": "Break the Siege"
+ },
+ "0C4168": {
+  "sha": "585b644690d6adcf89dacd063d49b96a709816b093cf5da0acaec02cd7dc4bb3",
+  "en": "Repel the enemy MS force.\nEscort the Medea to safety."
+ },
+ "0C41A8": {
+  "sha": "a2305142393b7c1c7ff90986f85210e069c2b8405725945145827cae4c8af341",
+  "en": "Enemies surround the base.\nHelp the Medea transport escape."
+ },
+ "0C41E8": {
+  "sha": "1d818a00ac7476422a7518f0c7e77ecb108e88125d4d9fd6d6667c9c3ec7cd59",
+  "en": "Battle for Jaburo"
+ },
+ "0C4218": {
+  "sha": "77b5c20b345446197220a6cb0fde9d7f73bd8cfa0cd350631e6f03b82c3ff083",
+  "en": "Enemy MS breached the tunnels.\nProtect the base facilities."
+ },
+ "0C4274": {
+  "sha": "6cf6209d0ad01124343d8fb6b213706346e0fdf64bcbc8b4800771882a9c6a2e",
+  "en": "Defeat the Alex."
+ },
+ "0C428C": {
+  "sha": "2365dbd8a46d6d272ab4e12f8e9ce28f229ccb1d638d71b721007c2c00457ea3",
+  "en": "Test a top secret prototype MS.\nSpar with the Gundam NT-1."
+ },
+ "0C42CC": {
+  "sha": "6ebee3f1f569a86644387457d8c9b2d088f11f9f0ce217230f72e42aa877a92f",
+  "en": "Endless Defense"
+ },
+ "0C42F4": {
+  "sha": "5ea091b6b65f9568bd0eafbdea7f9135e5f9d92c778e9201d2629efd9187c757",
+  "en": "Repel the enemy MS force.\nDefend the hangar."
+ },
+ "0C4330": {
+  "sha": "5beab668ae01f90209ce5f01c653347aa89b2b1994ad95ac376f376ce10549aa",
+  "en": "Our defense unit is under attack.\nProtect its MS hangar."
+ },
+ "0C4374": {
+  "sha": "346584ca216bf0191b8cda079372181c1b6861f1a0c40469aadef520b56984a6",
+  "en": "Fallen at Jaburo"
+ },
+ "0C43A4": {
+  "sha": "76710e98e10f2d43b6b9d7288eb3eb2172990f72e55d45330b249fda4410fe83",
+  "en": "Repel the enemy MS force.\nProtect White Base."
+ },
+ "0C43E4": {
+  "sha": "679364284cf32bfb6a203887854bd2a79458a5cd0acf11f1c33f20d4f9b94a6a",
+  "en": "A detachment is closing in on\nthe service bay. Repel its MS."
+ },
+ "0C4444": {
+  "sha": "e499bb7e28275d8a5fc610dcecc9757dd974d849a66df691f27a5b7fba0dc910",
+  "en": "Defeat the Mudrock."
+ },
+ "0C445C": {
+  "sha": "40c53e866874a82c5eb65d09ff3ed52cb2d37cdf26bb2118e1d9effa7ffd3773",
+  "en": "Test a top secret prototype MS.\nSpar with Gundam Unit 6."
+ },
+ "0C449C": {
+  "sha": "058d8a0b5d9002d11616f5832cd0fc1f1c62f146781468b5612d5d6f6efb8ede",
+  "en": "Over the Ridge"
+ },
+ "0C44BC": {
+  "sha": "2e349cda2168f26f1e5e1871c3207f2de9adf0d13e176ad3f75815583fa56eb8",
+  "en": "Guard the allied MS\nuntil the transport arrives."
+ },
+ "0C44E0": {
+  "sha": "bafedb850a95d93c3b3bf9c0c10f8ffa6754f47b396ddad26bdb74fca0aec6ca",
+  "en": "Our scout MS is being pursued.\nGuard it until pickup arrives."
+ },
+ "0C4524": {
+  "sha": "4269a13491c9bd6dc2bc8ee7d8d4b9a194528999b8f75b6a70a3c4830a096693",
+  "en": "Triple Dom Attack!"
+ },
+ "0C4554": {
+  "sha": "6f637fb4e1e6532efeaaa4b64c8664061e52d0ba70445cb3fed309d0c54f613f",
+  "en": "Black Tri-Stars landing reported.\nGuard White Base during repairs."
+ },
+ "0C4598": {
+  "sha": "5e566005e3405242a7817ab626b784eb7c33cad2ee57f68577fafe2c6a58d2d1",
+  "en": "A Warrior's Worth"
+ },
+ "0C45C0": {
+  "sha": "1f338874839eba69c13a70943be956119b5813013fd9cd37f54df3aa46f9b277",
+  "en": "Destroy the shuttle in time."
+ },
+ "0C45E0": {
+  "sha": "8de6589f15d615485662971f8c5ca0ad16ba915224b0774e6b54a2213d9baee9",
+  "en": "Their main force plans to return\nto space. Stop the HLV launch."
+ },
+ "0C4624": {
+  "sha": "4c3896268aa57c7cb98a6ee61777297ca94ee5c35c77bd6f560f598b27ea2037",
+  "en": "Odessa Day"
+ },
+ "0C4648": {
+  "sha": "39110623a865237ae6311181fc719227273fb8e40eb3593eaa6aeb4293824729",
+  "en": "Wipe out all troops left on base."
+ },
+ "0C4664": {
+  "sha": "e324171b69101485325850af68f0de5affd0593914e26e6bb7f6b06461afa823",
+  "en": "Final phase of Operation Odessa.\nDestroy their MS. Take the base."
+ },
+ "0C46A8": {
+  "sha": "9ecfc85cae7f234959b6f6102c0ef77bb5f3cf3551a0909e03459c926cc2bbde",
+  "en": "The Front Line"
+ },
+ "0C46C4": {
+  "sha": "d84366a8b8041c2ca2fe3121d983460d781c6111140e101c3c92b716514ccae2",
+  "en": "Destroy all Type 61 tanks.\nDestroy all Federation MS."
+ },
+ "0C4704": {
+  "sha": "9a9c06fa74c87daa3487754a423aeec3ed80edbfe809c8bb3492676d2b8c8d3f",
+  "en": "Wipe out the tanks at the front\nand the roving enemy MS platoon."
+ },
+ "0C4740": {
+  "sha": "e216d83cf1c1283445eeaf65ae4adfcd5d1cab7f608ec6bdee4518e21c8b9a15",
+  "en": "Base Defense"
+ },
+ "0C4768": {
+  "sha": "6a0a900e9da44c285d0b2a018379e44e2f5283a89971718e3e1d25f0acd75371",
+  "en": "Destroy all Federation MS.\nFinish within the time limit."
+ },
+ "0C47A8": {
+  "sha": "27f472ab51e6b39f4320ac4b396f86ffe641ac0d96850759bb8e382f979e1f46",
+  "en": "Raiders slipped through our lines.\nIntercept them with your wingman."
+ },
+ "0C47EC": {
+  "sha": "93eae3ca71380e3a3c444f95450745855d9d14f957e010ed1144f1dbeb02ec24",
+  "en": "Battle on the Sands"
+ },
+ "0C4810": {
+  "sha": "2baa022b9fbd403af89d60910f049a1beac7b5afd76935e73af0e3418576e360",
+  "en": "Repel the enemy MS force.\nProtect the Gallop."
+ },
+ "0C484C": {
+  "sha": "a32963a33c427935f269e049c576925bd4d9c19d8e87befafc648be87adedb7a",
+  "en": "Escort the Gallop carrying mined\nore to the supply depot."
+ },
+ "0C4890": {
+  "sha": "25f5ddab12885c6c882cd3848195836cc7d14b0e977e1631fedb1218bf071256",
+  "en": "Into the Shallows"
+ },
+ "0C48B8": {
+  "sha": "099194f7b300ebcc2c2e449cd6b9d3037fda605b2caa5df9d7883b328cb75508",
+  "en": "Destroy all Federation MS."
+ },
+ "0C48D8": {
+  "sha": "9375a8ca254459f536a3d0d54bbaf098d093c2dd91c036a3406f67b1f1cb0573",
+  "en": "Scouts ahead of the sub carrier\nspotted hostiles. Launch now!"
+ },
+ "0C491C": {
+  "sha": "8d0e1ff7d36f51f2ee24bbff1bec7bab0ac783d992fe8eb8d35a78d593642b07",
+  "en": "The Blue Giant"
+ },
+ "0C4944": {
+  "sha": "82c001b3889fd8421098bca3dcb88c9d195a9e8e6abb4c6ebee5f99a27724f3b",
+  "en": "Defeat the Gouf."
+ },
+ "0C4954": {
+  "sha": "fde174d9cf01bdc579b1e453c3bdef2f44f2a10929f0361f4372306cdc6638c5",
+  "en": "Desert combat exercise.\nSpar with the Gouf."
+ },
+ "0C4984": {
+  "sha": "adefa3d1cbb2f65faf95875a4b8bcfda094f4c0811f3e07d22b63801ecf86ac3",
+  "en": "Diversion"
+ },
+ "0C49A8": {
+  "sha": "b68108c561ab13d0862002485cec5212a3d7cb356f3c1bc3c05ce84477e39e49",
+  "en": "Destroy all guns near the base."
+ },
+ "0C49C8": {
+  "sha": "87716942243c9b6b6e0f06e47735cb009b9af711e0a0b4d7a605dd88edb70d4c",
+  "en": "Help seize the field base.\nDestroy all guns around it."
+ },
+ "0C4A08": {
+  "sha": "361e1e83c4d1552a5827f6fca9da895e03df52fa5e721006f33818fe1fd25d06",
+  "en": "Burning Sands"
+ },
+ "0C4A2C": {
+  "sha": "8f60e43d55897cd69682f676e5177a4abc9abdb537b9147b4f83ef753f3f91e7",
+  "en": "Guard the prototype MA.\nRepel the enemy MS force."
+ },
+ "0C4A68": {
+  "sha": "99dd6fcd0a4f981f187fbe33b1746b7d99dceb9fbd8f905374939ff0a2482813",
+  "en": "Guard the prototype mobile armor\nduring trials at the firing range."
+ },
+ "0C4AAC": {
+  "sha": "51682ad30bfefc1a10e76626b46d05422e82b3625aa81e04547c3cdfef70f868",
+  "en": "High Noon"
+ },
+ "0C4AD8": {
+  "sha": "13aadbb73e877c604e5a24c2513d2d52e3a5fcae7335cddfba8cc656d9e1ab4b",
+  "en": "Destroy all Guntanks in time."
+ },
+ "0C4AFC": {
+  "sha": "67b5cb38c7ec77e608b019a28a88e0f81e0cedc8317c944acfbbd31ed88dd907",
+  "en": "Evade enemy ground fire in town.\nDestroy every Guntank."
+ },
+ "0C4B44": {
+  "sha": "66e297f9b1b1d7106aabc2318800711391801b256dd2652a8b2b8d333591f070",
+  "en": "Enter the Ace"
+ },
+ "0C4B68": {
+  "sha": "832ea48586a4f945136b0a57661f3ca20be09cee2dc28c0713f2941fdadaf206",
+  "en": "Defeat the Gouf Custom."
+ },
+ "0C4B80": {
+  "sha": "6c17de80b0a44312b4eabf68531ee59029a7eddce2a6a386b973eb0ed152a8a7",
+  "en": "Urban combat exercise.\nSpar with the Gouf Custom."
+ },
+ "0C4BC4": {
+  "sha": "b06def75ed9711f7374e4af933579e2194733c74ec744d74acf6019db5120080",
+  "en": "Recover all scattered supplies."
+ },
+ "0C4BE8": {
+  "sha": "6ce0270d8a9a8228193a543a97eef78f23cf1f562af02612a15aea2fe5505d9a",
+  "en": "A transport was shot down.\nRecover all cargo at the site."
+ },
+ "0C4C30": {
+  "sha": "fa7109eb85af028b3c9d6ae9e6faf021b4dc4d8eed82429fad2ae3e3802818e6",
+  "en": "Blade Unleashed"
+ },
+ "0C4C58": {
+  "sha": "0add16e1db2b63fb01a18a333805d9f0af8df60610fa06cd18022f7da672b683",
+  "en": "Destroy the Federation landship."
+ },
+ "0C4C74": {
+  "sha": "7a526f73fc46feb5da28655859ba4b0a1bf76eecf04b80be8a62f404783bb53f",
+  "en": "Our depot is under siege.\nAmbush and destroy Big Tray."
+ },
+ "0C4CB0": {
+  "sha": "2c795d2f20c5effe56ee94ec72162ae3f4fbc6b2493dc4e5989e48ee394003ca",
+  "en": "Who Do We Fight For?"
+ },
+ "0C4CE0": {
+  "sha": "2f3dca874d89f24a5aebac39a21b27452f440725d99db6a08871e598343ab857",
+  "en": "Destroy the new Federation MS."
+ },
+ "0C4D04": {
+  "sha": "cc233e8566a45d5150e0a17594791ebfdef0a4e15d379ddc481ea3bb95c76b71",
+  "en": "A new MS arrived at the service\nbase. Find it and destroy it."
+ },
+ "0C4D44": {
+  "sha": "e3fd72e21ead9c67f99c02cce00e3fd999b05ae3088d536ed94bf3d8580ad1a8",
+  "en": "Atlantic Watch"
+ },
+ "0C4D74": {
+  "sha": "6073031567ee91e7d6d6dc6108cf414e9e84626ee94d3f6a89c1dcae7f71e884",
+  "en": "Destroy all Federation MS."
+ },
+ "0C4D94": {
+  "sha": "84116ecd9acde40397052548a1bb468303f13d234eab5489af435e757761e4e8",
+  "en": "Secure the Atlantic sea lanes.\nEliminate the naval base raiders."
+ },
+ "0C4DD8": {
+  "sha": "853f21180258df2e828f10d8a083a140c7c5c34fd4eec647fbc0be0398123ae3",
+  "en": "The Black Tri-Stars"
+ },
+ "0C4E00": {
+  "sha": "e02b8736eb904599dce9616f12d9ad23b885afb7e202ad3cd7230462f9e9c4b9",
+  "en": "Defeat the Dom."
+ },
+ "0C4E10": {
+  "sha": "72184102bf1095308f883f2c309ab7f34d320d9c1ea78a07da65cea0fac35a93",
+  "en": "Test heavy MS mobility in gravity.\nSpar with the Dom."
+ },
+ "0C4E44": {
+  "sha": "8100252f3335b163a1e9cc68ec34c440078f0e1b381bb27641db279a45a9b694",
+  "en": "Wolves at Sunset"
+ },
+ "0C4E68": {
+  "sha": "f966a691f7bf854105fcdb1753ecd53e8a6a97ec149c1378153696034acfe824",
+  "en": "Repel the enemy MS force.\nProtect the shuttle."
+ },
+ "0C4EA0": {
+  "sha": "ef695e828d2fbe7fc9f45130e2f9153f1137854d993ad496f20fd985f0589dd3",
+  "en": "Help our troops return to space.\nProtect the HLV shuttle."
+ },
+ "0C4EE0": {
+  "sha": "035aed22b718bc8d56984e4c7a7e01112714d61290a9b7aa0260044c1006bd2b",
+  "en": "Odessa Under Fire"
+ },
+ "0C4F10": {
+  "sha": "b43520aa447f1aa2ece026a2c52005bd956cb711e177c3ea99c01b8e59eadc15",
+  "en": "Shoot down the enemy transport."
+ },
+ "0C4F28": {
+  "sha": "d5bef2ad7beacc8e1fca5492e4dac03a4cb3983f5c9918d0242fcbec47f7302f",
+  "en": "Guard the mine. Destroy the MS.\nShoot down the inbound transport."
+ },
+ "0C4F70": {
+  "sha": "1742359ede65969eaae88d15c6539f2f4957c2518208c401525100034bc2e50c",
+  "en": "A World in Flames"
+ },
+ "0C4F98": {
+  "sha": "8d3134cc94944e35763868a96dd5870311b6c6443e1a69c0566cdbfe065a3273",
+  "en": "Destroy the Federation landship."
+ },
+ "0C4FB0": {
+  "sha": "ece31e170535534a29b8d196460c385709c736b9fc236afcfbfdfbca0e3c84c5",
+  "en": "A landship may hold secret cargo.\nRaid the base and destroy it."
+ },
+ "0C4FF4": {
+  "sha": "205a348ed697f3b827a2973fd83b6cea375fd265b140f4481e3945657c172f3c",
+  "en": "A Lonely Battlefield"
+ },
+ "0C5014": {
+  "sha": "443bc0cd70778f6240f191c5809d1443963a8e3597b60122749156b95e010361",
+  "en": "Repel the enemy MS force.\nGuard the carrier until takeoff."
+ },
+ "0C5050": {
+  "sha": "86e1a7df730d21bf7274c78f00a82ca914fb00d771f3db8d5fe56954ca4615af",
+  "en": "Help our troops flee the mine.\nCover the Gaw as it takes off."
+ },
+ "0C5094": {
+  "sha": "a1a85a13bbc4aa9f0e73830c63d85dcac550211a2c838d79dcf00120547af513",
+  "en": "Destroy White Base mid-repair."
+ },
+ "0C50B8": {
+  "sha": "5890ad1792e9c478317ddee6bdb0f4c7a9a61d47297afe748cc4829b4c1ac51c",
+  "en": "Raid the port by sea. Destroy\nthe Trojan Horse during repairs."
+ },
+ "0C50F8": {
+  "sha": "45f196da38949c459c172c70b9f46d8dc1b93f7e63686367144d92d517f94ae8",
+  "en": "The Blue Reaper"
+ },
+ "0C5120": {
+  "sha": "7006654e27e71514a237ed94630e400279b19eb0f8a26a48aee007135a74d82f",
+  "en": "Destroy all Federation MS.\nDown the EXAM-equipped suit."
+ },
+ "0C5164": {
+  "sha": "71c903a42adf8f32fd92656f516c3015110f66dd27e64f408b09a723f56cabb8",
+  "en": "Lure the new EXAM suit into\nthe old town and destroy it."
+ },
+ "0C51A8": {
+  "sha": "2984416eaf365c289b6c6571f8d3aefabbd144c33af0b2b394991fccbfae6f42",
+  "en": "The Red Comet"
+ },
+ "0C51CC": {
+  "sha": "c5cc5cca4a4934884f9269d5ed354159af3eddc8ef9044cc494ac3fd1983c790",
+  "en": "Defeat the Gelgoog."
+ },
+ "0C51E0": {
+  "sha": "db7b740e1f18de8732a932ebec6bfadc74d30cbb950d26eb63fc7062617bb31a",
+  "en": "Tune the new MS and test it under\ngravity. Spar with the Gelgoog."
+ },
+ "0C5218": {
+  "sha": "74766178a512c47bd1bc53fb713ffa9307c851ea7d51b07ca0f6f615debb6de1",
+  "en": "Wasteland Raiders"
+ },
+ "0C5244": {
+  "sha": "3506552fa8698a072cce3f9c6b78c8765367355fa0554e266a8e66ea420bdaa0",
+  "en": "Destroy all Federation weapons.\nProtect the Gaw attack carrier."
+ },
+ "0C5288": {
+  "sha": "65c969136c281791883838d216ef1886f5627e6e317792e44616d00e7d80d9ca",
+  "en": "Launch with the Gaw. Wipe out the\nTrojan Horse force in the canyon."
+ },
+ "0C52C8": {
+  "sha": "5fbc86955fcf605646474f536f10f4d59629c602c13db69bb7ab88e54d2a1163",
+  "en": "The Valley Front"
+ },
+ "0C52F8": {
+  "sha": "7cd18a06afbb3fb6546e6c5dd227e81976f56d928e28e0338cba386ac02a01b3",
+  "en": "Destroy White Base at anchor.\nDefeat Amuro's Gundam."
+ },
+ "0C5338": {
+  "sha": "408f9e4bfcbf30998f28df20a840794c479761fe779408f56bae65a017f5b5d4",
+  "en": "Reports place the Trojan Horse in\nthe valley. Launch now and sink it."
+ },
+ "0C537C": {
+  "sha": "636fd0ee786179e175bce901ebcc020fce8a7fe8e1f49e9c894d40489be07db4",
+  "en": "Red-Shouldered Knight"
+ },
+ "0C53AC": {
+  "sha": "47a2e3f33ad89f9d090afc5bf8a794f28fc3be0b250daaea2105ff24abb8a7b0",
+  "en": "Defeat Blue Destiny Unit 2."
+ },
+ "0C53C4": {
+  "sha": "00a86d93c7a930b43a86f4624eaa7729a56213914c885ec8f881585ab8360e0a",
+  "en": "Test the captured Federation MS.\nSpar with Blue Destiny."
+ },
+ "0C5408": {
+  "sha": "89d722cbbb49ee5d732d2b033696856e83db5953f52c145494e37505e09d627d",
+  "en": "Wings of Steel"
+ },
+ "0C5430": {
+  "sha": "81dd65fa0b662934c2dafd1bb61a4053d672df9b498b6895f76693a68cb75e31",
+  "en": "Protect the Gaw attack carrier."
+ },
+ "0C5454": {
+  "sha": "7f0beb1124d2c0fbfe40bbba656385f481785841c732833832c8f54251f51bb5",
+  "en": "Shield the carrier from MS and\nground fire. Escort it out safely."
+ },
+ "0C5498": {
+  "sha": "a2a555b6d74ee5566a0bee947cf9b88cb41bccb05358262ab1ff1d8a31c55b26",
+  "en": "Invade Jaburo"
+ },
+ "0C54C4": {
+  "sha": "aa5871bed5894579defbf248e2ea242873470d912ec99a8632fd27d4801679b3",
+  "en": "Wipe out the entrance guards.\nSecure access to the tunnels."
+ },
+ "0C5500": {
+  "sha": "f2097124837a165ab92ec1ad272554dde3dcf21aefe331b50e10b4a770a202d8",
+  "en": "We found a way into Jaburo.\nClear the guards. Secure a route."
+ },
+ "0C5548": {
+  "sha": "483ae0d5e7b84ecd4a2615507d7edbde891d23a962674771bc73b643d892ce57",
+  "en": "Steal the Intel"
+ },
+ "0C5574": {
+  "sha": "8effe93a856be99313b45a45840bb52549e9208b3dd2fd39753b67286eecae01",
+  "en": "Find the bulkhead switch.\nLock on and approach to open it."
+ },
+ "0C55B0": {
+  "sha": "3dc69588d48284562006c82a250ca6bd579d8122816d281a91a056a6830b16d5",
+  "en": "An MS research lab may be nearby.\nOpen the bulkhead leading to it."
+ },
+ "0C55EC": {
+  "sha": "1de0072e1fbdfd917d57e0528aeb6b525298997f554d2b7973717e8a4077032f",
+  "en": "Mystery Mobile Suit"
+ },
+ "0C5618": {
+  "sha": "99adf0481977dc5f3087af92cce32a6409c2c7b570d49183abde8d0546cb662b",
+  "en": "Destroy the prototype MS."
+ },
+ "0C5638": {
+  "sha": "b9d6fa36d6aa4bcf343a8b548d156584f729b657383d4440b037cd8cfccd09e8",
+  "en": "A prototype is inside the lab.\nFind it and destroy it."
+ },
+ "0C5678": {
+  "sha": "2cbcbd19d1028b9b2b2032b70a56235655ca7dd5604dbd67c3e1fb295150d92a",
+  "en": "A Glimmer of Hope"
+ },
+ "0C56A0": {
+  "sha": "0cbd144df0473f8cd8bd751f63f8c53b9b7da6de11297fef4f2f989daadac0e0",
+  "en": "Wipe out the enemy MS force."
+ },
+ "0C56C0": {
+  "sha": "09b083f71345d7b03194fea71479b3b46247d2b34d42764f6227f311bafc83f2",
+  "en": "Our troops are struggling. Destroy\nthe enemy MS and storm the base."
+ },
+ "0C5704": {
+  "sha": "f980e2fef902097fa062d9f3ebf672cba4717a7b9cded01b03d6a9607a3f2d12",
+  "en": "Dirge and Triumph"
+ },
+ "0C5730": {
+  "sha": "15644e4112ce4feba07d69b4bfe2e721d38f5468c7e2707407a610b7f02d5f53",
+  "en": "Storm the base.\nWipe out the MS guarding it."
+ },
+ "0C5764": {
+  "sha": "e7411e5f73f9e21b7ec74401e014a53814904882e46bff7451f758978515c419",
+  "en": "Final push into Jaburo. Wipe out\ntheir MS and seize the base."
+ },
+ "0C57A4": {
+  "sha": "3b51644acd630b21035761aa56353e88e32783c767c5999ed68039d5c2395574",
+  "en": "Reclaim the Earth"
+ },
+ "0C57CC": {
+  "sha": "94efff9ec5169e49ca5098987f778bee758156ba217a0f5c9d8479fe3c5ffdda",
+  "en": "Destroy every Zeon MS."
+ },
+ "0C57EC": {
+  "sha": "58d4164ac9f89315143f968a3dc483f7cbabf4784a5c2741fce34c27fe6f2ba4",
+  "en": "Destroy every wave of Zeon MS.\nGood luck out there."
+ },
+ "0C5824": {
+  "sha": "758ff07d9f81056a97a1aaab2b15657ba2b7b467003da9c500b47070ba714814",
+  "en": "Glory to Zeon"
+ },
+ "0C5848": {
+  "sha": "3450626e10309b1b90e12cc2b4d29744f18c8f63530c477764e45d6b12a47067",
+  "en": "Destroy wave after wave of\nFederation MS. Sieg Zeon!"
+ },
+ "0C5884": {
+  "sha": "bf5e05bf383f757c2086cfdbc6757cb291b07c796bf88449924078b7b734424a",
+  "en": "Duel in the Ruins"
+ },
+ "0C58A4": {
+  "sha": "907df46f636ebe028fe561cc773cc08610a229ad6b0bdc3e0ef203f39cbd583d",
+  "en": "-"
+ },
+ "0C58A8": {
+  "sha": "8b94846d5a852bc591aff89ee3b4caf0560c827b5d3ccebb7255c215abab480a",
+  "en": "Lord of the Cliffs"
+ },
+ "0C58CC": {
+  "sha": "0ce136b41ae3d1eaf66187523ebb54147d52132874cccdb6c0f133d19a66189d",
+  "en": "Desert Duel"
+ },
+ "0C58F0": {
+  "sha": "2c782ec89776f8a46c75f8f04953c8726ab8822c509ffd33326d03f2ab1416cd",
+  "en": "Warriors of Odessa"
+ },
+ "0C5918": {
+  "sha": "7df180af3e57dd19564d8fc7f0ae1fb3385f8a7468873ebb71c008c479cd2589",
+  "en": "Ruler of the Seas"
+ },
+ "0C593C": {
+  "sha": "03028226bb674e42022baddab72847ec0a71678b98eb57b53e6bb93ba3846823",
+  "en": "War on the Beach"
+ },
+ "0C5960": {
+  "sha": "7c889f50886a769cba02966543c8f822a6299ef8a6e819c4cea7630266d84388",
+  "en": "Jungle Survival"
+ },
+ "0C599C": {
+  "sha": "e9db8a6f75c75c5d9ecc9a38967835d6b81d7d832c49c19142af76c7a4bca8ea",
+  "en": "Into the Abyss"
+ },
+ "0C861C": {
+  "sha": "122e0a7e3a7d5f4df3a4401490b2a26de009c80b32204857a366e2af16b390e9",
+  "en": "Sync error"
+ },
+ "0C8644": {
+  "sha": "357a0b0dab8c1d329826195804b4f516f6c44d31c4d323f267e6a6841e60cbd6",
+  "en": "Awaiting connection."
+ },
+ "0C9D08": {
+  "sha": "b1ef17b77780cf1d0c20743ade196ac2678be0daa1427907f09559b104471ddd",
+  "en": "Background Off"
+ },
+ "0C9D14": {
+  "sha": "ef896188df999f8750137c59c47c5a3324a2c1296e28ad1ca59ca7a0cb5fce47",
+  "en": "SP Off"
+ },
+ "0C9D20": {
+  "sha": "b35551e26da5d0e53d27d895a3c9a64c0f40e3904b4c7fb9bc118ed37563ad06",
+  "en": "New Yark"
+ },
+ "0C9D30": {
+  "sha": "6e99f9d2cd588a483627fad1d599c5e7b80a54e71e1b2077815ea314c314dcd3",
+  "en": "Grand Canyon"
+ },
+ "0C9D44": {
+  "sha": "90850d30742d0cd268a120261fd6e8e8e2b2ed65e7b0ef2a4c777dcd5123e7d1",
+  "en": "Desert"
+ },
+ "0C9D4C": {
+  "sha": "3700432ff54d4dd2288fea4f4592d2325af277ce42d0b3ac5242f25d22a8e1c4",
+  "en": "Odessa"
+ },
+ "0C9D58": {
+  "sha": "70d48ee2255192f388a2cc50c5a58f55b6f9b1a97762326ef6d3b664a5dfeb43",
+  "en": "Belfast"
+ },
+ "0C9D68": {
+  "sha": "71bf6433c62107b0a67393bda22180cfebf766e6c9d8aa25919d74e22a83f3b1",
+  "en": "Island"
+ },
+ "0C9D6C": {
+  "sha": "f9c40b6318f5cbb5b8c221616b43566b9216fa33525091bc036c2abf170b7d42",
+  "en": "Jaburo Surface"
+ },
+ "0C9D7C": {
+  "sha": "6dfbfecccf3c86e1a7fcf47d057718f8ae775c5a1da5bef8edc5b9c35831b3dc",
+  "en": "Jaburo Tunnels"
+ },
+ "0C9D8C": {
+  "sha": "c3046e69142fc5871f6fa79d5b2ba2017cd441e171995810a819a65416fb93f9",
+  "en": "Off"
+ },
+ "0C9D90": {
+  "sha": "283bdac1d0660e4b2d4b22d0cb5c139f0ce9c6b1226e82fe873c8455136cc523",
+  "en": "Light"
+ },
+ "0C9D98": {
+  "sha": "04c7c47d7d6ab9f09c4b63d3d64dc2c1607cca55fa25eb17c56645b0990f8e8e",
+  "en": "Fog"
+ },
+ "0C9DA0": {
+  "sha": "1a434591f1d319e331fb18e4b483ff3d034a0f47ebe751be0efc2c8fd541934b",
+  "en": "Clear"
+ },
+ "0C9DA4": {
+  "sha": "35335bb9f057bdce30ba457f54e6db4cc20e66fb1bb5cd506d84d3368568e2b8",
+  "en": "Dusk"
+ },
+ "0C9DA8": {
+  "sha": "9d965f9b12cd5c3bd36f0260ae861b02c495e0b460bd1cf773f9be78c453a3ef",
+  "en": "Night"
+ },
+ "0C9DAC": {
+  "sha": "ad48c28957b724ae4ab167c8ac192925082eba85f6ae758406b6e74965321efe",
+  "en": "Rain"
+ },
+ "0C9DB0": {
+  "sha": "db7f9f7fac54f9959c60bd927b214f84dbca2ded1691fb62779228b7c78494ff",
+  "en": "Heat"
+ },
+ "0C9DB8": {
+  "sha": "d413545bab8df254198f01d4afead21d0f41d58fac75b285ad8fbb0736583f81",
+  "en": "Cloudy"
+ },
+ "0C9DBC": {
+  "sha": "0dd7dcf2285d1775c3c58c2bc40f8503b12443f047df4a5e469a25b646823d7a",
+  "en": "Underground"
+ },
+ "0C9DC4": {
+  "sha": "4e47f142b9ff2cfa7fd4260c7a0c101b65751e870cebe61cff564b608b0246d7",
+  "en": "Desert Dusk"
+ },
+ "0C9DD0": {
+  "sha": "c274b49930510c0ac83e629c92e7aa0311caf9ba0663d027089211b2b70f4027",
+  "en": "Pink"
+ },
+ "0C9DF4": {
+  "sha": "03030ab01a1ae3cb5027657cd5d0811ef4c118655d1bf9e441bae27c5eedd5f6",
+  "en": "Test RAT"
+ },
+ "0C9E04": {
+  "sha": "1da8cd78125cbd3b9b9c3e306de0f98480139b86d3d7591815120ec59c4a14fa",
+  "en": "Title RAT"
+ },
+ "0C9E14": {
+  "sha": "eb03e3f648fd834c5f9ace37d20f3aee6d3107eff6fe8ea20d9112b7d30959c4",
+  "en": "Normal"
+ },
+ "0C9E24": {
+  "sha": "9ecedfe1d393588910e7043260ec1c5f9a5f5059060830fcf7b8291c2f005e0b",
+  "en": "Cockpit"
+ },
+ "0C9E34": {
+  "sha": "da03614854d513af4a7d0c3f7f87fb419eccff3f9e603a259611d45deb1c482a",
+  "en": "Rotate"
+ },
+ "0C9E3C": {
+  "sha": "4bbf46de108c257fcf402a5d22b7146fdf7307fa7dac41db692737a5898ffbc0",
+  "en": "Fixed"
+ },
+ "0C9E44": {
+  "sha": "6ed66ee32e52fa1e2d623e7423a51a4aa220cab981511bde246c19ccb4465cb4",
+  "en": "Side"
+ },
+ "0C9E50": {
+  "sha": "77640e5a10a629caf087cbddd9c9324d93b5ab01809a74d06e7a43516b0bef1f",
+  "en": "Duel"
+ },
+ "0C9E5C": {
+  "sha": "957cc3b64c2ada2ab22cbe7e7e74d4282472e19763eb031fc4bcdc9c36edce8e",
+  "en": "Free"
+ },
+ "0C9E68": {
+  "sha": "73722cb1c00e97debac2854be50f23bc988716cfeffb12593e9f46db3603a6ee",
+  "en": "Left Side"
+ },
+ "0C9E7C": {
+  "sha": "052f2e282518f9312e6c429b6a9f785f7b7e756338fd7e50dc50fb953a1eafe5",
+  "en": "Target"
+ },
+ "0C9E8C": {
+  "sha": "c18de6d47c3bd9d08b57a28ffeec1f9fa083145124f308d8a4784d93073dba42",
+  "en": "First Person"
+ },
+ "0C9EA0": {
+  "sha": "620f5b7c5f0ffca8d5e4ee0ab0af23a055dc8db27cee7a3f5bdf945c8b1c79e4",
+  "en": "1"
+ },
+ "0C9EA4": {
+  "sha": "9f7f0bdaac2f6d4008ef40557021e82993573444d3106aa08b478c370eb69865",
+  "en": "2"
+ },
+ "0C9EA8": {
+  "sha": "0f1e067225b5153675a916b9ee77f539228e72900a3ba86db17c16922b13e190",
+  "en": "3"
+ },
+ "0C9EAC": {
+  "sha": "1e0c0857cf1877e07c3180f1ee2c96c524cd0a79e0553e9084d9de1512dad527",
+  "en": "4"
+ },
+ "0C9EBC": {
+  "sha": "b73317a3964795bcb83dc45c6b20cdcbaf00c141f946a68addfacb5afb95ad46",
+  "en": "FX Test 0"
+ },
+ "0C9ED0": {
+  "sha": "94a9bd65ca6b96de96ceb40f59fa6f1f81ad9dfe7fdf950ed348e23e9e2c354b",
+  "en": "FX Test 1"
+ },
+ "0C9EE4": {
+  "sha": "f5caa083377e8afebc792fadfc8cd1f3a71214ad01b0ff68ad01f556b497dae3",
+  "en": "FX Test 2"
+ },
+ "0C9EF8": {
+  "sha": "ab766db9e4b2c0dc41cfb9be15ba34226105048b2672a5ec2dfe3fcb18ed47ba",
+  "en": "FX Test 3"
+ },
+ "0C9F0C": {
+  "sha": "7d4fde281223f40315e076d5f86dfebae14ddd145c16c7f927ff1c66375af127",
+  "en": "Billboard Test 0"
+ },
+ "0C9F20": {
+  "sha": "0ed21fcdfe4a6757060d828e102c6076326be3630f76d27251e44710dba2c01b",
+  "en": "Billboard Test 1"
+ },
+ "0C9F34": {
+  "sha": "986adafb3b27b31f8c591ae369465b2edae719c1398bfbdf0b03e274cc579ea0",
+  "en": "Billboard Test 2"
+ },
+ "0C9F48": {
+  "sha": "8e7ba4575f38baa0394685bfba5629d1ad31ce5b1ac17c1802311ce88cb96fda",
+  "en": "Billboard Test 3"
+ },
+ "0C9F5C": {
+  "sha": "45f1ae33f2a4390fc51604d204ff4485b9a863fe227209fbe16aeef2fd434976",
+  "en": "Debug Bar"
+ },
+ "0C9F6C": {
+  "sha": "1f29e280001181107a14a7ebb77789733b459bdcf6ffbc066329ac1d8e101ac6",
+  "en": "Invincible"
+ },
+ "0C9F74": {
+  "sha": "3be05a31cf7b5c0ad88bdeed27ea6ad102a16e6bf83729b20dbe16ad2e7a5587",
+  "en": "Hide"
+ },
+ "0C9F80": {
+  "sha": "7b8e8ef5498988a8378163b92bf0e19639c6ae0b109fc12db67d23d54891dcf1",
+  "en": "Select Field"
+ },
+ "0C9F94": {
+  "sha": "a2f83f07e2cfe1bad4d76e115b3b8f823543fa181036a2ce0a4c265d51a4ebc8",
+  "en": "Select Weather"
+ },
+ "0C9FA4": {
+  "sha": "2f3ae52103b1b8295a089269e062559d6319051e8a0d983c8b3e8aa218a736b1",
+  "en": "Graphics Test"
+ },
+ "0C9FB8": {
+  "sha": "51a29eefa85f3f3e9523b1bfc1c05d0c9fd532d10a966ecdc6195ee768230e83",
+  "en": "Script Test"
+ },
+ "0C9FCC": {
+  "sha": "8911e24b8a92358350a30506f96c8f1e894be058bc8c62c99c514b1a08353182",
+  "en": "Edit Parameters"
+ },
+ "0C9FE4": {
+  "sha": "5d71652a2f8df5fc55c9ac4b8cc0370faf3814ea7844951a73cfaed2d7a602ca",
+  "en": "Change Camera"
+ },
+ "0C9FF4": {
+  "sha": "871f117909dfaf7dfff9f07c1a88ad00f3c87b6f566fad3ecf52de1427ebfc64",
+  "en": "Camera Speed"
+ },
+ "0CA004": {
+  "sha": "555b5a6c9c81c66400776f163d49549b67093b475f9368f155cc226ea2562f7a",
+  "en": "Force Victory"
+ },
+ "0CAA44": {
+  "sha": "f8ae9124fb32b3e4ccbd3eb2115e314221c10e1ec36d968c25e22c3a9f5c1aca",
+  "en": "Connection timed out."
+ },
+ "0CBF38": {
+  "sha": "0cc4d2ed4adbbe850e9c933eede1846c4a82feb86817574031f312de0d75abdd",
+  "en": "N\nA"
+ },
+ "0CC648": {
+  "sha": "13107da7bc215660845cd456da8da0700c89aca7c34ddb5238284d9d279359c5",
+  "en": "No Memory Stick inserted. To save, insert one with at least "
+ },
+ "0CC6A4": {
+  "sha": "86824a4eeb81d95c23e8cf3324578baf7be997dd70207fa1d91c4b005047881a",
+  "en": " KB free."
+ },
+ "0CC6E0": {
+  "sha": "a5bb20f212afbaf8dde8fc0d1a1dc24b809adabdbd01f6ef6f54d3c9548d411b",
+  "en": "Not enough space on the Memory Stick. To save, free up at least "
+ },
+ "0CC754": {
+  "sha": "50a6ed09d0209b6aa6bcee13f0297d60aefbadc12b9abc3fbf4a83e2a4f5be37",
+  "en": " KB more."
+ },
+ "0CC76C": {
+  "sha": "9ac20fb19cba3d75012beb95f78c4f0539055a382f672437d3d33bddb0104d94",
+  "en": "Save complete."
+ },
+ "0CC790": {
+  "sha": "53be34f1f36fafc9c4ffddedf4a779b615078c747fdd8e6e9a94d876966ed839",
+  "en": "No Memory Stick inserted."
+ },
+ "0CD230": {
+  "sha": "856f992ffe6db06c46383a53297497925282b8fb27553ddd6bb525d8bc5dd84c",
+  "en": "Start a new campaign."
+ },
+ "0CD258": {
+  "sha": "9a0afa0f996d1f89446e22a95039012a3eb6efd455ee758c10b319612704807a",
+  "en": "Resume your campaign."
+ },
+ "0CD288": {
+  "sha": "e85ed844538f2631d6b2a29b012f2e7a7f7ab371dfde69fb763aab8f88191e42",
+  "en": "Battle the CPU."
+ },
+ "0CD2A0": {
+  "sha": "8effe47927c359ef80c9e8d337e9a3cb564b14ed48190f938d58c33a21a57368",
+  "en": "Play a wireless match."
+ },
+ "0CD2BC": {
+  "sha": "07253990194721ff6eff6ec5d4b153357ea8d07d8a4c2c4139113f0af28baecd",
+  "en": "View mobile suits from the game."
+ },
+ "0CD2EC": {
+  "sha": "05d91350f7d9676341f4bd0e443e5e98168fd55eae49df4d473eb3046adbf7da",
+  "en": "View your combat record."
+ },
+ "0CD300": {
+  "sha": "9cbc8bb6bc55755fffde077d9db7a3fa0c36fd80924823241183052acd56ea33",
+  "en": "Play music and movies."
+ },
+ "0CD330": {
+  "sha": "6d256fdf3906344ec89aa16da4467f9fbf7d5e8c775c35f7d345f55477c18372",
+  "en": "Adjust the music volume."
+ },
+ "0CD348": {
+  "sha": "e8c75476187a626b2d613742f92ab8eb48d25a180011670a8598115c817c2598",
+  "en": "Adjust the voice volume."
+ },
+ "0CD364": {
+  "sha": "220b454f36d31465a5a1175811454f491b7df101671440f8ecdbfbd4a03737c9",
+  "en": "Adjust sound effects."
+ },
+ "0CD37C": {
+  "sha": "6881104457fc68bc0a5a84e3e4c76d6dbcf72758d468e9c092a7f85eb510da03",
+  "en": "Change mobile suit controls."
+ },
+ "0CD3B4": {
+  "sha": "d75c8b944718c0ef50670b44df7810233c07cae5c45f97bc64358e03984642a0",
+  "en": "Load pilot data?"
+ },
+ "0CD3D8": {
+  "sha": "7a7fd4260250d9e83974aad8a98d18a6472e86ca8eaeb4eddfc0b194f830a946",
+  "en": "Play Mission Mode."
+ },
+ "0CD3FC": {
+  "sha": "739eabb10d71c433326db15c2112963b88223322a75a8ca5ec42f606fbbd73f9",
+  "en": "Play VS Mode."
+ },
+ "0CD418": {
+  "sha": "23db685e0a7f7765781173ca5ccf950fa181e810bc580664f24f7e2314288177",
+  "en": "Browse the gallery."
+ },
+ "0CD434": {
+  "sha": "2360b4f489cb1c489b3306f9f1b5668c34dd23f7a8d97754b71f24e9d0132dc6",
+  "en": "Change game settings."
+ },
+ "0CD480": {
+  "sha": "82a4a799efed0bb4794a633dbde3f7ec547cb2ad0a5e09de8916a66fbe844b3a",
+  "en": "Failed to load system data.\nTry again?"
+ },
+ "0CDF8C": {
+  "sha": "10abc2d45748c076cd44e8f14bd92894cbcad6c7b4ebfce3c44625cb6579d624",
+  "en": "Choose a player."
+ },
+ "0CDFAC": {
+  "sha": "55aa7d19a2745e2815711df461788e892acad6fde641c316a6c3476fcac9ff4e",
+  "en": "Select a battle mode."
+ },
+ "0CDFCC": {
+  "sha": "7979903c3dedb0d788ae7107ed93e640462d8de24b7ba6ec296a5bba643beb81",
+  "en": "Choose the rules."
+ },
+ "0CDFE8": {
+  "sha": "dfdd55e56ef7cb32f972abb484b082329fdf5815523e46500663991adf457506",
+  "en": "Choose a map."
+ },
+ "0CE004": {
+  "sha": "791bf3c5ecfc8206117141e70dc3c210b247dd295625e47b414e958e94073eea",
+  "en": "Set the time limit."
+ },
+ "0CE024": {
+  "sha": "3f32232abf73e74458ff9fd4a47f86905623a280e9d1c5c0884b72fa9dfeba86",
+  "en": "Set the balance."
+ },
+ "0CE044": {
+  "sha": "353b7b0dbf42ec805c448f9de9b6770d7e274e83a35cd0f26daec2b531eb98da",
+  "en": "Prepare to launch."
+ },
+ "0CE05C": {
+  "sha": "2e5a98ddbcaf3fc40abc9221545aceb054baffb831276acb398e0880532c224b",
+  "en": "Choose a mobile suit."
+ },
+ "0CE080": {
+  "sha": "a1d11ac0a7e40af66c0ddfde693151c9a107f9f785b5faf679ea1e660038cb65",
+  "en": "Choose your weapons."
+ },
+ "0CE0A8": {
+  "sha": "ac49bd7e132c706bec0367b215ef1cac4508b17e3b6f873c5031cf5ef302eeff",
+  "en": "Choose a pilot."
+ },
+ "0CE0C8": {
+  "sha": "b8b45bc3cf5cc655b1d64a45f5b2c340e4aff925747d91864d6bcafbfe5807df",
+  "en": "Set mobile suit strength."
+ },
+ "0CE0F0": {
+  "sha": "06321457e9b9bb4660e8bbb2fb3e1b5cb21af3d8b7671fa5b25daa5dc821ef38",
+  "en": "Choose a team."
+ },
+ "0CE10C": {
+  "sha": "b31906ef95985f2205c755074469330d3bc8b13edce75a67d97bd1eb515fc21a",
+  "en": "Launch."
+ },
+ "0CE11C": {
+  "sha": "4c4a11e7d7692ea8c40107ecb8bb6ab81b20cb3e35044a59af46e0b31d0f6c1e",
+  "en": "Switch to CPU battles."
+ },
+ "0CE19C": {
+  "sha": "56990f8a7c331e447fc12bac65b1c5a39d769d88a2de5891ff666258c680192f",
+  "en": "Co-op missions allow only\ntwo players."
+ },
+ "0CE1D0": {
+  "sha": "5a7dac980aa0d3f48426f04333bbd0868c4b876decd39e6847683b1ff5d8aa13",
+  "en": "Use at least two teams."
+ },
+ "0CE1F4": {
+  "sha": "8c225b22ec186a017925648079f65a072d2f19d6a7c3a6cc3d6c008061942d26",
+  "en": "Too few players for an MS battle."
+ },
+ "0CE21C": {
+  "sha": "6e47cb99d7c7219b1f667dd3a77830856ce810bda0bc8350effcfe2283dd28a7",
+  "en": "Check battle settings."
+ },
+ "0CE268": {
+  "sha": "d4f8076ff07627d5d7fc2a49fc94d419d77970cb55f7a69040f3b30bcd3c1afa",
+  "en": "Create a room and recruit players."
+ },
+ "0CE294": {
+  "sha": "1c84a9186c17f5e41ca503ed3e88a02b429be84f132f02bd47dad3f0219184d0",
+  "en": "Return to the title screen."
+ },
+ "0CE2B0": {
+  "sha": "ebe7f8e070e1557661cd1f8b8c6db87889532753b1cadbcc0c247cd3184622e7",
+  "en": "Waiting for opponents..."
+ },
+ "0CE2CC": {
+  "sha": "a9bccfb461e23729559e467dd310a4a9f714cca4f93e3bf916adf34aa073d506",
+  "en": "Start a wireless match\nwith these players?"
+ },
+ "0CE2FC": {
+  "sha": "2b460bd9dc900854279abbdfb13181974af55ddf995d41bcf28083b0fba416fa",
+  "en": "Stop recruiting opponents?"
+ },
+ "0CE32C": {
+  "sha": "69ddc8d35bce6581020ca4aa13ccbe944e928152172c06a521d43c0278d4b55d",
+  "en": "Return to the title screen?"
+ },
+ "0CE358": {
+  "sha": "db0fae588b21dd852e0537427425009a0301e05582d01e07f880912af2b26f06",
+  "en": "Connection refused."
+ },
+ "0CE370": {
+  "sha": "14c56bd1cd718a63659516c0ac2be3543c53dffda598162c0da1849dfc3c85c9",
+  "en": "Host disconnected."
+ },
+ "0CE38C": {
+  "sha": "ca78ba3212b17cde0a7a693e8d111fa51278c50df856116558ae85b3a7d41f89",
+  "en": "Please wait...\n×: Cancel"
+ },
+ "0CE3C0": {
+  "sha": "bf74ed7051b924a440496e9e1c67591ec8240356beba0fe268f433683b7c72ec",
+  "en": "Please wait...\n"
+ },
+ "0CE3E8": {
+  "sha": "a9453c45eefbeddd032666528455b75f7588cf28efd8d1c488739b73798bd125",
+  "en": "×: Cancel"
+ },
+ "0CE3F8": {
+  "sha": "eafca1b3cc4ac678762599f71f2b76830b0f8fd16f44cb8ac5258d1ae8f00284",
+  "en": "Players (%d/%d)\n"
+ },
+ "0CE410": {
+  "sha": "b3a5e60719604fbc21551c09e92d59ba0e2cc3401ab0775cb2d6842e6a8bf4a3",
+  "en": "Start the battle?"
+ },
+ "0CF064": {
+  "sha": "53b0d883ccc2a91526d6836f0eec2b728430f342aca54852c7ad654246c95144",
+  "en": "%s\nis now available."
+ },
+ "0CF080": {
+  "sha": "61cf049d8b7e9465b1a1950bda5839f750824408bc95f553f807314521a6ae6b",
+  "en": "New mission available."
+ },
+ "0CF0A0": {
+  "sha": "62a6aa3525911e163ae18fb4ef0364b5a1e21aeca389e5d42fa5235942a36036",
+  "en": "%s was promoted\nfrom %s to %s."
+ },
+ "0CF0C4": {
+  "sha": "ef03ec71e5a1b02c24a0d6de558c183587988cf188305b8525dbdf02a227c04a",
+  "en": "%s has\nimproved as a pilot."
+ },
+ "0CF190": {
+  "sha": "2e5a98ddbcaf3fc40abc9221545aceb054baffb831276acb398e0880532c224b",
+  "en": "Choose a mobile suit."
+ },
+ "0CF1B4": {
+  "sha": "a1d11ac0a7e40af66c0ddfde693151c9a107f9f785b5faf679ea1e660038cb65",
+  "en": "Choose your weapons."
+ },
+ "0CF1DC": {
+  "sha": "ac49bd7e132c706bec0367b215ef1cac4508b17e3b6f873c5031cf5ef302eeff",
+  "en": "Choose a pilot."
+ },
+ "0CF1FC": {
+  "sha": "b31906ef95985f2205c755074469330d3bc8b13edce75a67d97bd1eb515fc21a",
+  "en": "Launch."
+ },
+ "0CF21C": {
+  "sha": "b3a5e60719604fbc21551c09e92d59ba0e2cc3401ab0775cb2d6842e6a8bf4a3",
+  "en": "Start the battle?"
+ },
+ "0CF240": {
+  "sha": "e620d477187fb4a8f9a6d96b63287fa8b279f9d62eeb026883becf4eff48ea91",
+  "en": "Choose a mission."
+ },
+ "0CF260": {
+  "sha": "d5bae26fb778effe1ec6af3048404b8a34ca0c3126f932d7aae373a5cc083d3e",
+  "en": "Save your progress."
+ },
+ "0CF284": {
+  "sha": "6235b9b7b207fcb06c402b0300bfb777d5b49fe3a7980d849b8b6c1f800f8f85",
+  "en": "Load pilot data."
+ },
+ "0CF2A8": {
+  "sha": "6881104457fc68bc0a5a84e3e4c76d6dbcf72758d468e9c092a7f85eb510da03",
+  "en": "Change mobile suit controls."
+ },
+ "0CF2DC": {
+  "sha": "9f52038f4ecd73b9192498e957843f5222e2dcd3785fe298ac9f421d43c97870",
+  "en": "Choose a mission."
+ },
+ "0CF300": {
+  "sha": "277e4d987a031a0b9d13d59e02cccd120961537ce9301f8b62673ac8978a503a",
+  "en": "Save or load data."
+ },
+ "0CF320": {
+  "sha": "1c84a9186c17f5e41ca503ed3e88a02b429be84f132f02bd47dad3f0219184d0",
+  "en": "Return to the title screen."
+ },
+ "0CF348": {
+  "sha": "ffa8a7a355999d8e2b9700cd2d0b37720014dd4ca16601f7d94084e11867d7f3",
+  "en": "You will lose unsaved progress.\nReturn to the title screen?"
+ },
+ "0D0814": {
+  "sha": "ea90227544779ca29e5cd238a5956c6401b68f86e5ef19dab850a1f65ce519df",
+  "en": "Retry this mission?"
+ },
+ "0D0840": {
+  "sha": "191e3da77ba293662105c3befaee701e8df049ae26bc63b6ef941c497afa93ad",
+  "en": "Return to mission select?"
+ },
+ "0D0870": {
+  "sha": "ffa8a7a355999d8e2b9700cd2d0b37720014dd4ca16601f7d94084e11867d7f3",
+  "en": "You will lose unsaved progress.\nReturn to the title screen?"
+ },
+ "0D08D4": {
+  "sha": "ea8cbaee86f4eb59637312248bf1dae816daac6c49061a307244cbcbc61658c0",
+  "en": "Resume battle."
+ },
+ "0D08E8": {
+  "sha": "d41439c2e4133224706c21cfdfa00a3e3f83e54b28eee193f39edb5dfcf4d82a",
+  "en": "Restart this mission."
+ },
+ "0D090C": {
+  "sha": "64bb30f015ef7fcbe84eddb02942a6434cfd6ad61b6d07a3cf261af3d2be55cb",
+  "en": "Return to mission select."
+ },
+ "0D092C": {
+  "sha": "1c84a9186c17f5e41ca503ed3e88a02b429be84f132f02bd47dad3f0219184d0",
+  "en": "Return to the title screen."
+ },
+ "0D1260": {
+  "sha": "b9072ba7c8a40a8d84aa04d3ed8f416c4a1b4270571056c4bb3c810bdc6f2ade",
+  "en": "Now able to mass-produce mobile suits,"
+ },
+ "0D1288": {
+  "sha": "848accf9d9663cc78cc7b21c52db18a7614fd733b204b1fe783675a55c4153f5",
+  "en": "the Federation sent reinforcements"
+ },
+ "0D12B0": {
+  "sha": "1d9f24cc1e1b8342b37dc4a50d1cf747d21946a5f4b962ca0659b1a61d59b377",
+  "en": "to Zeon-held regions across Earth."
+ },
+ "0D12D0": {
+  "sha": "8aabd0aa9681f759dee19a1261a82d08ed2da67a6eed24e051fae8d773739e96",
+  "en": "The Federation counteroffensive had begun."
+ },
+ "0D12FC": {
+  "sha": "3cfeec62df72b3c82eb6656de75d309a13f5ba79234ffd501b222d0a4b56a043",
+  "en": "In a task force bound for Australia,"
+ },
+ "0D132C": {
+  "sha": "6a9053b129395ac5a7f3bb719a1b066b86c235118f8a7bde44bb047ae1e5b8d2",
+  "en": "there was one mobile suit pilot."
+ },
+ "0D1358": {
+  "sha": "5b2d39a272a10e2837b49c5772b5c5d207e7ad13c150e6325633767edc264121",
+  "en": "That pilot's name was"
+ },
+ "0D1378": {
+  "sha": "2b087eaa00e38f9da88fbd2140c4895299e17bfc7475229620b942a45d24ac32",
+  "en": "Can this pilot survive the battles ahead?"
+ },
+ "0D13B4": {
+  "sha": "138cef32a0f6ac4938f6d20db66969f7b5c32770f4eb52c5e88dc756050ff02f",
+  "en": "As Zeon extended its grip on Earth,"
+ },
+ "0D13E0": {
+  "sha": "d44c211a7bd9cdd27131f7e2e8f9f94a6498f76b38ed5f3f7b553e0bf1dd8dae",
+  "en": "it sought a swift end to the war."
+ },
+ "0D1400": {
+  "sha": "03c7a49fa22d4815f5c280cd039cc126a902acede91dbe8e4eb79a959f1ed4a9",
+  "en": "Its target was Federation HQ at Jaburo."
+ },
+ "0D142C": {
+  "sha": "f6bbc49553e4d465db7665d07afe03d31059f85869ad064a577dab1a01c95b6b",
+  "en": "The invasion began."
+ },
+ "0D1440": {
+  "sha": "6be46051c3a2cf4b50f6e93f2f40586109bcdf14fda0320676303d3d57ab2183",
+  "en": "At the invasion base in Hong Kong,"
+ },
+ "0D1474": {
+  "sha": "4904457de484d30e96eb9153d241a61c600ca5c7b06d9ff8325c3c7fca5b419f",
+  "en": "Can this pilot survive the ordeal ahead?"
+ },
+ "0D14B0": {
+  "sha": "86191f205ae610c8e38446f314fc1e7d042301a45d296031e5d472cd5e3fc9f0",
+  "en": "Enter a name."
+ },
+ "0D14CC": {
+  "sha": "e573b8ffce9b068be63e7d42a05a9f566a3c7f1bb1c5681c57e3d62bcca77604",
+  "en": "Choose your faction."
+ },
+ "0D14F0": {
+  "sha": "7b1feee10c4018de02f99b76529d179f00e4d3a7995ae9e4e522adaa2bee743c",
+  "en": "Choose your pilot's gender."
+ },
+ "0D1510": {
+  "sha": "55a87f8eca80d18926d705e2d35f94661d7ff177f73d7e7b524380b86792180f",
+  "en": "Enter your pilot's name."
+ },
+ "0D1530": {
+  "sha": "fa267adfb070121b9fe29e09b938cd86203c8cfb0db896102bac60b63813bba2",
+  "en": "Start the game."
+ },
+ "0D1548": {
+  "sha": "1c84a9186c17f5e41ca503ed3e88a02b429be84f132f02bd47dad3f0219184d0",
+  "en": "Return to the title screen."
+ },
+ "0D1578": {
+  "sha": "fe724316db56e879a1bf90a7b7c2e7b3b08d95a0a4a06d277f89c82fa7c28a33",
+  "en": "Start the game?"
+ },
+ "0D15A0": {
+  "sha": "69ddc8d35bce6581020ca4aa13ccbe944e928152172c06a521d43c0278d4b55d",
+  "en": "Return to the title screen?"
+ },
+ "0D17F8": {
+  "sha": "a3e8b569e95b48d12dd6e12522062b65588fa22d7522fdaf71e645af6ea05cee",
+  "en": "Connecting..."
+ },
+ "0D1808": {
+  "sha": "59affcd10d048a6dd79cbfeac0a1a788a6d2b9a79217774fd4653cab066d6ee7",
+  "en": "Player %d left the match.\nWireless battle canceled."
+ },
+ "0D183C": {
+  "sha": "0d87feb65b74901d5e1e6b5c471efaa68ed748d1accfb398346ff661c19b370d",
+  "en": "Too few players."
+ },
+ "0D19E4": {
+  "sha": "8914b8920d3ebe098c62375386d08f1b3def5dfd5ff5ffd2fd72c8caf3cf021b",
+  "en": "Team A"
+ },
+ "0D19F0": {
+  "sha": "e51ba4160364337269796b3cd58e95f3e2037c8635c48bb8b6d84e3f777114e3",
+  "en": "Team B"
+ },
+ "0D19FC": {
+  "sha": "38d1c1b63bf9adcd3c8e8d7efa523844bbdb3579d5ad3d429ab2b1540e5a288d",
+  "en": "Team C"
+ },
+ "0D1A08": {
+  "sha": "62ee82d5bc8b3e34c16bbdc07da73c0e2f0d0d164958bb16390d27cc3c87b653",
+  "en": "Team D"
+ },
+ "0D1AB4": {
+  "sha": "9a0cdba413e88845a2672412235046684e68697b3a2b302680bded243e44974d",
+  "en": "Federation"
+ },
+ "0D1ABC": {
+  "sha": "73e15dd9c70eb38cfc933076a3a151219f848e828deb1b21bdb15f1199ccb361",
+  "en": "Zeon"
+ },
+ "0D1B04": {
+  "sha": "b55e2c7deaf969e5d2ff1b83e997fadcf6974bd3c61320a3ed6cf737e0d0b7cc",
+  "en": "System data load canceled."
+ },
+ "0D1B2C": {
+  "sha": "f90bc0b3c130cf403d46f3d24e3277fa4e5cea7804a870198b3f46c2d50305c0",
+  "en": "Pilot data load canceled.\nTry again?"
+ },
+ "0D1B70": {
+  "sha": "7f3ffe322dc6862210b0473c48d33820993a08f3ec4eb5ca68b0f792fcaa99f8",
+  "en": "Pilot data save canceled.\nTry again?"
+ },
+ "0D1BB4": {
+  "sha": "40fbabb172ce5c135dd0fe6ac89820b8740da19fba2ee3380214ea43aa1cc84e",
+  "en": "System data save canceled.\nTry again?"
+ },
+ "0D1BF4": {
+  "sha": "0b1ec2b1430ff5bfcf0bf760bd640f2b56d4b617475f3a42a262e5bb494ddb4e",
+  "en": "Save complete."
+ },
+ "0D1C88": {
+  "sha": "13107da7bc215660845cd456da8da0700c89aca7c34ddb5238284d9d279359c5",
+  "en": "No Memory Stick inserted. To save, insert one with at least "
+ },
+ "0D1CE4": {
+  "sha": "86824a4eeb81d95c23e8cf3324578baf7be997dd70207fa1d91c4b005047881a",
+  "en": " KB free."
+ },
+ "0D1D20": {
+  "sha": "a5bb20f212afbaf8dde8fc0d1a1dc24b809adabdbd01f6ef6f54d3c9548d411b",
+  "en": "Not enough space on the Memory Stick. To save, free up at least "
+ },
+ "0D1D94": {
+  "sha": "50a6ed09d0209b6aa6bcee13f0297d60aefbadc12b9abc3fbf4a83e2a4f5be37",
+  "en": " KB more."
+ },
+ "0D1DAC": {
+  "sha": "9ac20fb19cba3d75012beb95f78c4f0539055a382f672437d3d33bddb0104d94",
+  "en": "Save complete."
+ },
+ "0D1DD0": {
+  "sha": "53be34f1f36fafc9c4ffddedf4a779b615078c747fdd8e6e9a94d876966ed839",
+  "en": "No Memory Stick inserted."
+ },
+ "0D1ED8": {
+  "sha": "444fea09b29434f0a841f009982ee1bf2780212f280bdd5e5bf032bbb91e219d",
+  "en": "Gundam Battle Tactics"
+ },
+ "0D1F04": {
+  "sha": "cca2e0ca1de68d4620e5eb91019891ccb2c82380f4c244e8c5eb0205c2611c73",
+  "en": "Save Data"
+ },
+ "0D1F18": {
+  "sha": "1cf31874e165d89696c54b83a927afca499fbd2f7b685c8d9ef6e9ef22de9bf6",
+  "en": "System Data"
+ },
+ "0D1F30": {
+  "sha": "bfefd958c68725b0af484e3449c4400c7e788241cff3b2e04020f56e60f4fdcb",
+  "en": "No details available"
+ },
+ "0D1F44": {
+  "sha": "c4cfdc517a27d0cb41581ede431238c5de953cb227b228c04df1c8274fa17574",
+  "en": "New Save Data"
+ },
+ "0D4690": {
+  "sha": "9854dbae902866461f0cf62cae3acc7313f0cd38febbdc881ef54cde2d826421",
+  "en": "Amuro Ray"
+ },
+ "0D4710": {
+  "sha": "208c8ce31db0fc17d345394d29824a951009026fc1fb2f389329d6f265a96794",
+  "en": "Kai Shiden"
+ },
+ "0D4790": {
+  "sha": "42317465e38538bfd07e41b8142a329ea3e08512c71310671ab3164569ab6325",
+  "en": "Hayato Kobayashi"
+ },
+ "0D4810": {
+  "sha": "ef2f241d719a377c74ddc417a84753c5834ef9b4fecd2a4c3576804638b67b61",
+  "en": "Shiro Amada"
+ },
+ "0D4890": {
+  "sha": "355a12419b06c4bc09bb95c0c651340d5635f9601bceafda2d41f00c94d0ec92",
+  "en": "Christina Mackenzie"
+ },
+ "0D4910": {
+  "sha": "85636ed7f7cd2f49664478e4c35305904f12fd4898059b55744bc45f3ebbeead",
+  "en": "Matt Healy"
+ },
+ "0D4990": {
+  "sha": "89c6ff3c03d01f1f5395a85775cdb0b9c4312c9cb2410b857a00f9a0d66664ef",
+  "en": "Agar"
+ },
+ "0D4A10": {
+  "sha": "734a1ce7081408740fde4c0193d5964bde7510b953a4f717c92568abf63b0df9",
+  "en": "Yu Kajima"
+ },
+ "0D4A90": {
+  "sha": "3246a281aa496d4a34e89b71e1e9d654eb2be3258564583c6fe1fa92d5d3e8fd",
+  "en": "Char Aznable"
+ },
+ "0D4B10": {
+  "sha": "e4e51dddd8558a4ab3f8bc80a04d9105e9908968ea6f7f9cec295a3528909600",
+  "en": "Ramba Ral"
+ },
+ "0D4B90": {
+  "sha": "7609e9f05b56a092df391165cbf8a8e0345a1038e07be882c00fbf1cc4348312",
+  "en": "Gaia"
+ },
+ "0D4C10": {
+  "sha": "18a82d311e19913e98218f7958a640e3a435f6aba68d6b607bdf227c801fc3ef",
+  "en": "Aina Sahalin"
+ },
+ "0D4C90": {
+  "sha": "85c18775720fcb4ed6b0afc458d32091746fcc3df10c978b6b887cd2b340f62c",
+  "en": "Bernard Wiseman"
+ },
+ "0D4D10": {
+  "sha": "46bf268dd3698ad28d3e3aef1c45c024dc6a5b1db883622d3882dbf2cbd1179d",
+  "en": "Norris Packard"
+ },
+ "0D4D90": {
+  "sha": "50cf2830337b8bab8710672fa8c94febb324c7eb35818e864724db6d6249c808",
+  "en": "Ken Bederstadt"
+ },
+ "0D4E10": {
+  "sha": "699b7de61c9b2bb25dde733893be3e35ccc3b74a792d06962dea90f0e0c5a29a",
+  "en": "Nimbus Schterzen"
+ },
+ "0D4F10": {
+  "sha": "d86f8288f588c40975be644f7a027d8561f0ddfc4e5b08e3c331552d3bba78df",
+  "en": "Federation Pilot F"
+ },
+ "0D4F90": {
+  "sha": "d62979c4134d08a3cbc8726623a1b12fefb3b3ff62800bcaf187b6a0ba3cd64d",
+  "en": "Zeon Pilot M"
+ },
+ "0D5010": {
+  "sha": "5b92b7591ef6280d4f68705ae1bee1887523e567b1a6df0c2617b622188704e4",
+  "en": "Zeon Pilot F"
+ },
+ "0D5090": {
+  "sha": "75a70e12eb1becd67d18c26951469c90f4fd733daceef184a9ac268218e71b00",
+  "en": "Rookie"
+ },
+ "0D5110": {
+  "sha": "6c3f54df7eb8bda04c3b38493631f975ba0d3a4e253777e4e9d5e0ebbaf5dfbf",
+  "en": "Veteran"
+ },
+ "0D5190": {
+  "sha": "2bb23443a58cfa5c9a7d194a8446bdb461560ec6cb8c706ec657b8ec94a31d47",
+  "en": "Ace"
+ },
+ "0D5210": {
+  "sha": "9e206e135a9fa97a36dced98211e7dd8dc2e4b96ad4b7f504220d3a7882ade7b",
+  "en": "Karen"
+ },
+ "0D5290": {
+  "sha": "836808890709984a3b5a0ff557886123e678879e8a91fc9e207d32f1a2a28e46",
+  "en": "Sanders"
+ },
+ "0D5310": {
+  "sha": "c835ad0d99357a3f6fc27e3b0194ef5ea5bfb9190ff259357f9146e150120692",
+  "en": "Anish"
+ },
+ "0D5390": {
+  "sha": "2627b47c9a20c5d82242185ab15069338c9045a48da8842b9f0d18b7cd0b723b",
+  "en": "Larry"
+ },
+ "0D5410": {
+  "sha": "940dd31b8832ec5a818fdc0b62ad2e32a36c89728c81e194b6f4ff72c2c950ff",
+  "en": "Ortega"
+ },
+ "0D5490": {
+  "sha": "389d559f0767b8f555bcd4e92b54477b3635fcf5fae0d6811fce4f2186863716",
+  "en": "Mash"
+ },
+ "0D5510": {
+  "sha": "b645f95a98f59c965981d5e01009d620031827fd3bcd6b1db584b5e2f26a03a6",
+  "en": "Nicki"
+ },
+ "0D5590": {
+  "sha": "620799a08230e100f3624b2c360fac420a64d7c5efacd68adfa1959e245e16e3",
+  "en": "Charlotte"
+ },
+ "0D5610": {
+  "sha": "77f98a04ab893efc25a3f6bc1966e960475f2ea74d55f6a81d06b786153f4688",
+  "en": "Jake"
+ },
+ "0D5690": {
+  "sha": "d0232d75d147f1816acbe984b34d3a97e02248ca7147711a2a17604e449ca369",
+  "en": "Garsky"
+ },
+ "0EC3C0": {
+  "sha": "0b4f6e0a8c648ee854f9726903e62ec9c46e61ebeb3d1aed9ac765757f0352f4",
+  "en": "Delete this save data?"
+ },
+ "0EC3E0": {
+  "sha": "3a7b4efd12e45330bc0697a6ebd2641073759db4a20cb78121bbda093a691992",
+  "en": "Saving system data.\nDo not remove the Memory Stick."
+ },
+ "0EC42C": {
+  "sha": "e603548443d88cd9dfa565e9c52c3ef3494e419d06609578e4ac7e78de2753d0",
+  "en": "Loading system data.\nDo not remove the Memory Stick."
+ },
+ "0D1370": {
+  "sha": "4a765b97f082f62dbb278def3b97df956e56648a9e92069d71a32b9f93f423e0",
+  "en": "\"%s\""
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "game": "ULJS00025",
+ "framebuffer": [
+  480,
+  270
+ ],
+ "bounds": "Approximate x, y, width, height in captured pixels, origin at top left.",
+ "preview_index": "20261229-193200/panels.json",
+ "localized_graphics": "graphics.json",
+ "0.1.1": [
+  [
+   "20261229-193130/26-circle.png",
+   "Federation pilot confirmation",
+   "0D1578",
+   [
+    96,
+    87,
+    290,
+    95
+   ]
+  ],
+  [
+   "20261229-193130/29-210.png",
+   "Federation prologue, substituted name",
+   "0D1370",
+   [
+    155,
+    178,
+    310,
+    16
+   ]
+  ],
+  [
+   "20261229-193130/33-60.png",
+   "Enemy Advance mission title",
+   "0C352C",
+   [
+    31,
+    45,
+    145,
+    20
+   ]
+  ],
+  [
+   "20261229-193130/33-60.png",
+   "Enemy Advance briefing",
+   "0C3580",
+   [
+    232,
+    180,
+    238,
+    38
+   ]
+  ],
+  [
+   "20261229-193130/35-60.png",
+   "Enemy Advance objective",
+   "0C3560",
+   [
+    248,
+    175,
+    229,
+    37
+   ]
+  ],
+  [
+   "20261229-193130/48-40.png",
+   "GM live combat HUD",
+   null,
+   [
+    0,
+    0,
+    480,
+    270
+   ]
+  ],
+  [
+   "20261229-193113/11-180.png",
+   "Ordinary save loaded in PSP utility",
+   null,
+   [
+    12,
+    25,
+    457,
+    195
+   ]
+  ],
+  [
+   "20261229-193113/15-90.png",
+   "The Front Line briefing",
+   "0C4704",
+   [
+    232,
+    180,
+    238,
+    38
+   ]
+  ],
+  [
+   "20261229-193113/18-120.png",
+   "The Front Line title",
+   "0C46A8",
+   [
+    326,
+    22,
+    144,
+    18
+   ]
+  ],
+  [
+   "20261229-193113/18-120.png",
+   "The Front Line objectives",
+   "0C46C4",
+   [
+    248,
+    175,
+    229,
+    37
+   ]
+  ],
+  [
+   "20261229-193113/18-120.png",
+   "Sortie selection help",
+   "0CF190",
+   [
+    12,
+    234,
+    284,
+    16
+   ]
+  ],
+  [
+   "20261229-193113/31-30.png",
+   "Zeon pause, Retry selected",
+   "0D08E8",
+   [
+    12,
+    234,
+    284,
+    16
+   ]
+  ]
+ ],
+ "0.1.0 development evidence": [
+  [
+   "20261229-190510/03-240.png",
+   "Ordinary PSP save",
+   null,
+   [
+    0,
+    0,
+    480,
+    270
+   ]
+  ],
+  [
+   "20261229-190422/31-210.png",
+   "Zeon introduction",
+   "0D13B4",
+   [
+    150,
+    40,
+    330,
+    183
+   ]
+  ],
+  [
+   "20261229-192141/00-850.png",
+   "Federation ending preview",
+   "ed_efsf",
+   [
+    0,
+    30,
+    480,
+    205
+   ]
+  ],
+  [
+   "20261229-192141/03-500.png",
+   "Title after Federation ending",
+   null,
+   [
+    0,
+    0,
+    480,
+    270
+   ]
+  ],
+  [
+   "20261229-192217/00-920.png",
+   "Zeon ending preview",
+   "ed_zeon",
+   [
+    0,
+    30,
+    480,
+    205
+   ]
+  ],
+  [
+   "20261229-192217/01-1600.png",
+   "Cast and original performers",
+   "cast",
+   [
+    70,
+    0,
+    400,
+    270
+   ]
+  ],
+  [
+   "20261229-192217/04-600.png",
+   "Title after Zeon ending",
+   null,
+   [
+    0,
+    0,
+    480,
+    270
+   ]
+  ]
+ ],
+ "fields": [
+  "file",
+  "scene",
+  "record_or_movie_key",
+  "bounds"
+ ]
+}

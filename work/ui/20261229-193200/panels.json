@@ -1,0 +1,2926 @@
+{
+ "mz_04.briefing": {
+  "id": "0C4704",
+  "file": "01-18.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Wipe out the tanks at the front\nand the roving enemy MS platoon.",
+  "ink_xywh": [
+   233,
+   184,
+   220,
+   28
+  ]
+ },
+ "me_00.briefing": {
+  "id": "0C376C",
+  "file": "03-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Cover the Guntanks in the city.\nWipe out the enemy task force.",
+  "ink_xywh": [
+   233,
+   184,
+   205,
+   28
+  ]
+ },
+ "me_01.briefing": {
+  "id": "0C3D4C",
+  "file": "05-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "A carrier and MS are advancing.\nIntercept them in the old town.",
+  "ink_xywh": [
+   234,
+   184,
+   208,
+   28
+  ]
+ },
+ "me_02.briefing": {
+  "id": "0C3F04",
+  "file": "07-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Air patrol reports a blue MS\ninbound. Scramble to intercept.",
+  "ink_xywh": [
+   234,
+   184,
+   205,
+   28
+  ]
+ },
+ "me_10.briefing": {
+  "id": "0C3580",
+  "file": "09-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "An enemy platoon is advancing.\nAmbush it at the intercept point.",
+  "ink_xywh": [
+   234,
+   184,
+   213,
+   28
+  ]
+ },
+ "me_11.briefing": {
+  "id": "0C3804",
+  "file": "11-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "A transport crashed in the buffer\nzone. Recover all classified cargo.",
+  "ink_xywh": [
+   234,
+   184,
+   227,
+   28
+  ]
+ },
+ "me_12.briefing": {
+  "id": "0C40FC",
+  "file": "13-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Test a top secret prototype MS.\nSpar with Blue Destiny.",
+  "ink_xywh": [
+   234,
+   184,
+   210,
+   28
+  ]
+ },
+ "me_13.briefing": {
+  "id": "0C3E50",
+  "file": "15-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Ambush the MS carrier. Down it\nbefore it enters enemy airspace.",
+  "ink_xywh": [
+   234,
+   184,
+   214,
+   28
+  ]
+ },
+ "me_20.briefing": {
+  "id": "0C3AF0",
+  "file": "17-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Intel suggests a new MS is in use.\nRaid its field test and destroy it.",
+  "ink_xywh": [
+   234,
+   184,
+   221,
+   28
+  ]
+ },
+ "me_21.briefing": {
+  "id": "0C44E0",
+  "file": "19-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Our scout MS is being pursued.\nGuard it until pickup arrives.",
+  "ink_xywh": [
+   234,
+   184,
+   202,
+   28
+  ]
+ },
+ "me_22.briefing": {
+  "id": "0C3A6C",
+  "file": "21-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Enemy landing reported on Earth.\nDefend White Base.",
+  "ink_xywh": [
+   234,
+   184,
+   218,
+   26
+  ]
+ },
+ "me_23.briefing": {
+  "id": "0C3DC8",
+  "file": "23-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Collect Gundam combat data.\nSpar with the RX-78-2 Gundam.",
+  "ink_xywh": [
+   234,
+   184,
+   202,
+   28
+  ]
+ },
+ "me_30.briefing": {
+  "id": "0C45E0",
+  "file": "25-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Their main force plans to return\nto space. Stop the HLV launch.",
+  "ink_xywh": [
+   235,
+   184,
+   210,
+   28
+  ]
+ },
+ "me_31.briefing": {
+  "id": "0C4664",
+  "file": "27-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Final phase of Operation Odessa.\nDestroy their MS. Take the base.",
+  "ink_xywh": [
+   234,
+   184,
+   217,
+   28
+  ]
+ },
+ "me_32.briefing": {
+  "id": "0C4554",
+  "file": "29-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Black Tri-Stars landing reported.\nGuard White Base during repairs.",
+  "ink_xywh": [
+   234,
+   184,
+   217,
+   28
+  ]
+ },
+ "me_33.briefing": {
+  "id": "0C3B98",
+  "file": "31-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Raiders are nearing the base.\nGuard Big Tray at anchor.",
+  "ink_xywh": [
+   234,
+   184,
+   193,
+   28
+  ]
+ },
+ "me_40.briefing": {
+  "id": "0C36BC",
+  "file": "33-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Saboteurs planted bombs on base.\nCollect them all before they blow.",
+  "ink_xywh": [
+   234,
+   184,
+   225,
+   28
+  ]
+ },
+ "me_41.briefing": {
+  "id": "0C428C",
+  "file": "35-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Test a top secret prototype MS.\nSpar with the Gundam NT-1.",
+  "ink_xywh": [
+   234,
+   184,
+   210,
+   28
+  ]
+ },
+ "me_42.briefing": {
+  "id": "0C38B8",
+  "file": "37-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Seize the port. Land alone and\nwipe out the platoon quickly.",
+  "ink_xywh": [
+   234,
+   184,
+   203,
+   28
+  ]
+ },
+ "me_43.briefing": {
+  "id": "0C3C4C",
+  "file": "39-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Enemy MS struck by surprise.\nGuard White Base during repairs.",
+  "ink_xywh": [
+   234,
+   184,
+   214,
+   28
+  ]
+ },
+ "me_50.briefing": {
+  "id": "0C3CBC",
+  "file": "41-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Submerged foes in patrol waters.\nIntercept them in nearby shallows.",
+  "ink_xywh": [
+   234,
+   184,
+   226,
+   28
+  ]
+ },
+ "me_51.briefing": {
+  "id": "0C3FC0",
+  "file": "43-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Get ahead of Big Tray and clear\nthe mines along its route.",
+  "ink_xywh": [
+   234,
+   184,
+   211,
+   28
+  ]
+ },
+ "me_60.briefing": {
+  "id": "0C406C",
+  "file": "45-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "They found a tunnel entrance.\nStop the invasion of Jaburo.",
+  "ink_xywh": [
+   234,
+   184,
+   197,
+   28
+  ]
+ },
+ "me_61.briefing": {
+  "id": "0C41A8",
+  "file": "47-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Enemies surround the base.\nHelp the Medea transport escape.",
+  "ink_xywh": [
+   234,
+   184,
+   221,
+   28
+  ]
+ },
+ "me_62.briefing": {
+  "id": "0C361C",
+  "file": "49-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "MS spotted near the base.\nDestroy the enemy suits.",
+  "ink_xywh": [
+   233,
+   184,
+   172,
+   28
+  ]
+ },
+ "me_63.briefing": {
+  "id": "0C3944",
+  "file": "51-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Enemy MS are nearing the base.\nDrive them back.",
+  "ink_xywh": [
+   234,
+   184,
+   208,
+   26
+  ]
+ },
+ "me_64.briefing": {
+  "id": "0C39C4",
+  "file": "53-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Jungle combat exercise.\nSpar with the Gundam Ez8.",
+  "ink_xywh": [
+   234,
+   184,
+   173,
+   28
+  ]
+ },
+ "me_65.briefing": {
+  "id": "0C57EC",
+  "file": "55-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Destroy every wave of Zeon MS.\nGood luck out there.",
+  "ink_xywh": [
+   234,
+   184,
+   211,
+   26
+  ]
+ },
+ "me_70.briefing": {
+  "id": "0C4218",
+  "file": "57-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Enemy MS breached the tunnels.\nProtect the base facilities.",
+  "ink_xywh": [
+   234,
+   184,
+   212,
+   26
+  ]
+ },
+ "me_71.briefing": {
+  "id": "0C4330",
+  "file": "59-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Our defense unit is under attack.\nProtect its MS hangar.",
+  "ink_xywh": [
+   234,
+   184,
+   217,
+   28
+  ]
+ },
+ "me_72.briefing": {
+  "id": "0C43E4",
+  "file": "61-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "A detachment is closing in on\nthe service bay. Repel its MS.",
+  "ink_xywh": [
+   234,
+   184,
+   194,
+   28
+  ]
+ },
+ "me_73.briefing": {
+  "id": "0C445C",
+  "file": "63-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Test a top secret prototype MS.\nSpar with Gundam Unit 6.",
+  "ink_xywh": [
+   234,
+   184,
+   210,
+   28
+  ]
+ },
+ "mt_00.briefing": {
+  "id": "0C58A4",
+  "file": "65-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_01.briefing": {
+  "id": "0C58A4",
+  "file": "67-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_10.briefing": {
+  "id": "0C58A4",
+  "file": "69-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_11.briefing": {
+  "id": "0C58A4",
+  "file": "71-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_20.briefing": {
+  "id": "0C58A4",
+  "file": "73-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_21.briefing": {
+  "id": "0C58A4",
+  "file": "75-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_30.briefing": {
+  "id": "0C58A4",
+  "file": "77-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_31.briefing": {
+  "id": "0C58A4",
+  "file": "79-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_40.briefing": {
+  "id": "0C58A4",
+  "file": "81-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_41.briefing": {
+  "id": "0C58A4",
+  "file": "83-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_50.briefing": {
+  "id": "0C58A4",
+  "file": "85-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_51.briefing": {
+  "id": "0C58A4",
+  "file": "87-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_60.briefing": {
+  "id": "0C58A4",
+  "file": "89-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_61.briefing": {
+  "id": "0C58A4",
+  "file": "91-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_70.briefing": {
+  "id": "0C58A4",
+  "file": "93-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mt_71.briefing": {
+  "id": "0C58A4",
+  "file": "95-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mv_00.briefing": {
+  "id": "0C58A4",
+  "file": "97-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mv_10.briefing": {
+  "id": "0C58A4",
+  "file": "99-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mv_20.briefing": {
+  "id": "0C58A4",
+  "file": "101-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mv_30.briefing": {
+  "id": "0C58A4",
+  "file": "103-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mv_40.briefing": {
+  "id": "0C58A4",
+  "file": "105-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mv_50.briefing": {
+  "id": "0C58A4",
+  "file": "107-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mv_60.briefing": {
+  "id": "0C58A4",
+  "file": "109-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mv_70.briefing": {
+  "id": "0C58A4",
+  "file": "111-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "-",
+  "ink_xywh": [
+   234,
+   188,
+   7,
+   1
+  ]
+ },
+ "mz_00.briefing": {
+  "id": "0C4AFC",
+  "file": "113-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Evade enemy ground fire in town.\nDestroy every Guntank.",
+  "ink_xywh": [
+   234,
+   184,
+   217,
+   28
+  ]
+ },
+ "mz_01.briefing": {
+  "id": "0C4B80",
+  "file": "115-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Urban combat exercise.\nSpar with the Gouf Custom.",
+  "ink_xywh": [
+   234,
+   184,
+   177,
+   28
+  ]
+ },
+ "mz_02.briefing": {
+  "id": "0C5164",
+  "file": "117-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Lure the new EXAM suit into\nthe old town and destroy it.",
+  "ink_xywh": [
+   235,
+   184,
+   185,
+   28
+  ]
+ },
+ "mz_03.briefing": {
+  "id": "0C53C4",
+  "file": "119-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Test the captured Federation MS.\nSpar with Blue Destiny.",
+  "ink_xywh": [
+   234,
+   184,
+   221,
+   28
+  ]
+ },
+ "mz_10.briefing": {
+  "id": "0C4BE8",
+  "file": "121-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "A transport was shot down.\nRecover all cargo at the site.",
+  "ink_xywh": [
+   234,
+   184,
+   191,
+   28
+  ]
+ },
+ "mz_11.briefing": {
+  "id": "0C5338",
+  "file": "123-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Reports place the Trojan Horse in\nthe valley. Launch now and sink it.",
+  "ink_xywh": [
+   234,
+   184,
+   227,
+   28
+  ]
+ },
+ "mz_12.briefing": {
+  "id": "0C5288",
+  "file": "125-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Launch with the Gaw. Wipe out the\nTrojan Horse force in the canyon.",
+  "ink_xywh": [
+   235,
+   184,
+   225,
+   28
+  ]
+ },
+ "mz_20.briefing": {
+  "id": "0C484C",
+  "file": "127-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Escort the Gallop carrying mined\nore to the supply depot.",
+  "ink_xywh": [
+   234,
+   184,
+   217,
+   28
+  ]
+ },
+ "mz_21.briefing": {
+  "id": "0C4C74",
+  "file": "129-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Our depot is under siege.\nAmbush and destroy Big Tray.",
+  "ink_xywh": [
+   234,
+   184,
+   195,
+   28
+  ]
+ },
+ "mz_22.briefing": {
+  "id": "0C4A68",
+  "file": "131-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Guard the prototype mobile armor\nduring trials at the firing range.",
+  "ink_xywh": [
+   234,
+   184,
+   223,
+   28
+  ]
+ },
+ "mz_23.briefing": {
+  "id": "0C4954",
+  "file": "133-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Desert combat exercise.\nSpar with the Gouf.",
+  "ink_xywh": [
+   234,
+   184,
+   159,
+   28
+  ]
+ },
+ "mz_24.briefing": {
+  "id": "0C4E10",
+  "file": "135-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Test heavy MS mobility in gravity.\nSpar with the Dom.",
+  "ink_xywh": [
+   234,
+   184,
+   222,
+   28
+  ]
+ },
+ "mz_30.briefing": {
+  "id": "0C5050",
+  "file": "137-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Help our troops flee the mine.\nCover the Gaw as it takes off.",
+  "ink_xywh": [
+   234,
+   184,
+   196,
+   26
+  ]
+ },
+ "mz_31.briefing": {
+  "id": "0C4F28",
+  "file": "139-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Guard the mine. Destroy the MS.\nShoot down the inbound transport.",
+  "ink_xywh": [
+   234,
+   184,
+   227,
+   28
+  ]
+ },
+ "mz_32.briefing": {
+  "id": "0C4EA0",
+  "file": "141-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Help our troops return to space.\nProtect the HLV shuttle.",
+  "ink_xywh": [
+   234,
+   184,
+   211,
+   26
+  ]
+ },
+ "mz_33.briefing": {
+  "id": "0C4FB0",
+  "file": "143-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "A landship may hold secret cargo.\nRaid the base and destroy it.",
+  "ink_xywh": [
+   234,
+   184,
+   221,
+   28
+  ]
+ },
+ "mz_34.briefing": {
+  "id": "0C51E0",
+  "file": "145-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Tune the new MS and test it under\ngravity. Spar with the Gelgoog.",
+  "ink_xywh": [
+   234,
+   184,
+   228,
+   28
+  ]
+ },
+ "mz_40.briefing": {
+  "id": "0C47A8",
+  "file": "147-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Raiders slipped through our lines.\nIntercept them with your wingman.",
+  "ink_xywh": [
+   234,
+   184,
+   224,
+   28
+  ]
+ },
+ "mz_41.briefing": {
+  "id": "0C50B8",
+  "file": "149-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Raid the port by sea. Destroy\nthe Trojan Horse during repairs.",
+  "ink_xywh": [
+   234,
+   184,
+   212,
+   28
+  ]
+ },
+ "mz_42.briefing": {
+  "id": "0C4D94",
+  "file": "151-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Secure the Atlantic sea lanes.\nEliminate the naval base raiders.",
+  "ink_xywh": [
+   234,
+   184,
+   215,
+   26
+  ]
+ },
+ "mz_43.briefing": {
+  "id": "0C5848",
+  "file": "153-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Destroy wave after wave of\nFederation MS. Sieg Zeon!",
+  "ink_xywh": [
+   234,
+   184,
+   185,
+   28
+  ]
+ },
+ "mz_50.briefing": {
+  "id": "0C48D8",
+  "file": "155-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Scouts ahead of the sub carrier\nspotted hostiles. Launch now!",
+  "ink_xywh": [
+   234,
+   184,
+   213,
+   28
+  ]
+ },
+ "mz_51.briefing": {
+  "id": "0C5454",
+  "file": "157-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Shield the carrier from MS and\nground fire. Escort it out safely.",
+  "ink_xywh": [
+   234,
+   184,
+   213,
+   28
+  ]
+ },
+ "mz_60.briefing": {
+  "id": "0C5500",
+  "file": "159-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "We found a way into Jaburo.\nClear the guards. Secure a route.",
+  "ink_xywh": [
+   233,
+   184,
+   219,
+   28
+  ]
+ },
+ "mz_61.briefing": {
+  "id": "0C49C8",
+  "file": "161-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Help seize the field base.\nDestroy all guns around it.",
+  "ink_xywh": [
+   234,
+   184,
+   173,
+   28
+  ]
+ },
+ "mz_62.briefing": {
+  "id": "0C4D04",
+  "file": "163-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "A new MS arrived at the service\nbase. Find it and destroy it.",
+  "ink_xywh": [
+   234,
+   184,
+   210,
+   28
+  ]
+ },
+ "mz_70.briefing": {
+  "id": "0C5638",
+  "file": "165-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "A prototype is inside the lab.\nFind it and destroy it.",
+  "ink_xywh": [
+   234,
+   184,
+   189,
+   28
+  ]
+ },
+ "mz_71.briefing": {
+  "id": "0C55B0",
+  "file": "167-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "An MS research lab may be nearby.\nOpen the bulkhead leading to it.",
+  "ink_xywh": [
+   234,
+   184,
+   228,
+   28
+  ]
+ },
+ "mz_72.briefing": {
+  "id": "0C56C0",
+  "file": "169-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Our troops are struggling. Destroy\nthe enemy MS and storm the base.",
+  "ink_xywh": [
+   234,
+   184,
+   228,
+   28
+  ]
+ },
+ "mz_73.briefing": {
+  "id": "0C5764",
+  "file": "171-6.png",
+  "box": [
+   232,
+   180,
+   470,
+   218
+  ],
+  "text": "Final push into Jaburo. Wipe out\ntheir MS and seize the base.",
+  "ink_xywh": [
+   235,
+   184,
+   212,
+   26
+  ]
+ },
+ "mz_04.objective": {
+  "id": "0C46C4",
+  "file": "173-18.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Type 61 tanks.\nDestroy all Federation MS.",
+  "ink_xywh": [
+   251,
+   179,
+   173,
+   28
+  ]
+ },
+ "me_00.objective": {
+  "id": "0C3728",
+  "file": "175-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Protect the Guntanks.\nDestroy all enemy MS in time.",
+  "ink_xywh": [
+   251,
+   179,
+   190,
+   28
+  ]
+ },
+ "me_01.objective": {
+  "id": "0C3D28",
+  "file": "177-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Shoot down the advancing Gaw.",
+  "ink_xywh": [
+   251,
+   179,
+   206,
+   11
+  ]
+ },
+ "me_02.objective": {
+  "id": "0C3EC4",
+  "file": "179-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Zeon MS.\nDown the blue MS closing fast.",
+  "ink_xywh": [
+   251,
+   179,
+   200,
+   28
+  ]
+ },
+ "me_10.objective": {
+  "id": "0C3560",
+  "file": "181-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Zeon MS.",
+  "ink_xywh": [
+   251,
+   179,
+   133,
+   11
+  ]
+ },
+ "me_11.objective": {
+  "id": "0C37E0",
+  "file": "183-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Recover all classified cargo.",
+  "ink_xywh": [
+   251,
+   179,
+   187,
+   11
+  ]
+ },
+ "me_12.objective": {
+  "id": "0C40E4",
+  "file": "185-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Defeat Blue Destiny Unit 3.",
+  "ink_xywh": [
+   251,
+   179,
+   176,
+   11
+  ]
+ },
+ "me_13.objective": {
+  "id": "0C3E2C",
+  "file": "187-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Down the Gaw before it leaves.",
+  "ink_xywh": [
+   251,
+   179,
+   202,
+   9
+  ]
+ },
+ "me_20.objective": {
+  "id": "0C3AD0",
+  "file": "189-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy the new enemy MS.",
+  "ink_xywh": [
+   251,
+   179,
+   178,
+   11
+  ]
+ },
+ "me_21.objective": {
+  "id": "0C44BC",
+  "file": "191-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Guard the allied MS\nuntil the transport arrives.",
+  "ink_xywh": [
+   251,
+   179,
+   176,
+   28
+  ]
+ },
+ "me_22.objective": {
+  "id": "0C3A34",
+  "file": "193-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Wipe out the enemy MS force.\nProtect White Base.",
+  "ink_xywh": [
+   250,
+   179,
+   192,
+   26
+  ]
+ },
+ "me_23.objective": {
+  "id": "0C3DB4",
+  "file": "195-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Defeat the Gundam.",
+  "ink_xywh": [
+   251,
+   179,
+   126,
+   9
+  ]
+ },
+ "me_30.objective": {
+  "id": "0C45C0",
+  "file": "197-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy the shuttle in time.",
+  "ink_xywh": [
+   251,
+   179,
+   179,
+   11
+  ]
+ },
+ "me_31.objective": {
+  "id": "0C4648",
+  "file": "199-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Wipe out all troops left on base.",
+  "ink_xywh": [
+   250,
+   179,
+   209,
+   11
+  ]
+ },
+ "me_32.objective": {
+  "id": "0C43A4",
+  "file": "201-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.\nProtect White Base.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   26
+  ]
+ },
+ "me_33.objective": {
+  "id": "0C3B5C",
+  "file": "203-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.\nProtect Big Tray.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   28
+  ]
+ },
+ "me_40.objective": {
+  "id": "0C367C",
+  "file": "205-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Collect every time bomb on base.\nFinish before time runs out.",
+  "ink_xywh": [
+   251,
+   179,
+   215,
+   26
+  ]
+ },
+ "me_41.objective": {
+  "id": "0C4274",
+  "file": "207-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Defeat the Alex.",
+  "ink_xywh": [
+   251,
+   179,
+   104,
+   9
+  ]
+ },
+ "me_42.objective": {
+  "id": "0C3878",
+  "file": "209-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy every Zeon MS.\nFinish within the time limit.",
+  "ink_xywh": [
+   251,
+   179,
+   175,
+   26
+  ]
+ },
+ "me_43.objective": {
+  "id": "0C3C08",
+  "file": "211-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Zeon MS.\nProtect White Base.",
+  "ink_xywh": [
+   251,
+   179,
+   133,
+   26
+  ]
+ },
+ "me_50.objective": {
+  "id": "0C3924",
+  "file": "213-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   11
+  ]
+ },
+ "me_51.objective": {
+  "id": "0C3F7C",
+  "file": "215-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Keep Big Tray safe.\nEscort it out of the combat zone.",
+  "ink_xywh": [
+   251,
+   179,
+   217,
+   26
+  ]
+ },
+ "me_60.objective": {
+  "id": "0C4034",
+  "file": "217-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.\nGuard the entrance to Jaburo.",
+  "ink_xywh": [
+   251,
+   179,
+   198,
+   26
+  ]
+ },
+ "me_61.objective": {
+  "id": "0C4168",
+  "file": "219-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.\nEscort the Medea to safety.",
+  "ink_xywh": [
+   251,
+   179,
+   183,
+   28
+  ]
+ },
+ "me_62.objective": {
+  "id": "0C35E8",
+  "file": "221-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Clear the enemy mines.\nDestroy the enemy MS.",
+  "ink_xywh": [
+   251,
+   179,
+   149,
+   28
+  ]
+ },
+ "me_63.objective": {
+  "id": "0C3924",
+  "file": "223-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   11
+  ]
+ },
+ "me_64.objective": {
+  "id": "0C39B0",
+  "file": "225-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Defeat the Ez8.",
+  "ink_xywh": [
+   251,
+   179,
+   100,
+   9
+  ]
+ },
+ "me_65.objective": {
+  "id": "0C57CC",
+  "file": "227-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy every Zeon MS.",
+  "ink_xywh": [
+   251,
+   179,
+   155,
+   11
+  ]
+ },
+ "me_70.objective": {
+  "id": "0C3924",
+  "file": "229-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   11
+  ]
+ },
+ "me_71.objective": {
+  "id": "0C42F4",
+  "file": "231-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.\nDefend the hangar.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   28
+  ]
+ },
+ "me_72.objective": {
+  "id": "0C43A4",
+  "file": "233-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.\nProtect White Base.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   26
+  ]
+ },
+ "me_73.objective": {
+  "id": "0C4444",
+  "file": "235-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Defeat the Mudrock.",
+  "ink_xywh": [
+   251,
+   179,
+   131,
+   9
+  ]
+ },
+ "mt_00.objective": {
+  "id": "0C58A4",
+  "file": "237-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_01.objective": {
+  "id": "0C58A4",
+  "file": "239-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_10.objective": {
+  "id": "0C58A4",
+  "file": "241-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_11.objective": {
+  "id": "0C58A4",
+  "file": "243-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_20.objective": {
+  "id": "0C58A4",
+  "file": "245-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_21.objective": {
+  "id": "0C58A4",
+  "file": "247-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_30.objective": {
+  "id": "0C58A4",
+  "file": "249-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_31.objective": {
+  "id": "0C58A4",
+  "file": "251-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_40.objective": {
+  "id": "0C58A4",
+  "file": "253-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_41.objective": {
+  "id": "0C58A4",
+  "file": "255-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_50.objective": {
+  "id": "0C58A4",
+  "file": "257-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_51.objective": {
+  "id": "0C58A4",
+  "file": "259-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_60.objective": {
+  "id": "0C58A4",
+  "file": "261-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_61.objective": {
+  "id": "0C58A4",
+  "file": "263-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_70.objective": {
+  "id": "0C58A4",
+  "file": "265-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mt_71.objective": {
+  "id": "0C58A4",
+  "file": "267-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mv_00.objective": {
+  "id": "0C58A4",
+  "file": "269-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mv_10.objective": {
+  "id": "0C58A4",
+  "file": "271-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mv_20.objective": {
+  "id": "0C58A4",
+  "file": "273-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mv_30.objective": {
+  "id": "0C58A4",
+  "file": "275-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mv_40.objective": {
+  "id": "0C58A4",
+  "file": "277-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mv_50.objective": {
+  "id": "0C58A4",
+  "file": "279-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mv_60.objective": {
+  "id": "0C58A4",
+  "file": "281-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mv_70.objective": {
+  "id": "0C58A4",
+  "file": "283-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "-",
+  "ink_xywh": [
+   251,
+   183,
+   7,
+   1
+  ]
+ },
+ "mz_00.objective": {
+  "id": "0C4AD8",
+  "file": "285-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Guntanks in time.",
+  "ink_xywh": [
+   251,
+   179,
+   188,
+   11
+  ]
+ },
+ "mz_01.objective": {
+  "id": "0C4B68",
+  "file": "287-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Defeat the Gouf Custom.",
+  "ink_xywh": [
+   251,
+   179,
+   159,
+   9
+  ]
+ },
+ "mz_02.objective": {
+  "id": "0C5120",
+  "file": "289-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Federation MS.\nDown the EXAM-equipped suit.",
+  "ink_xywh": [
+   251,
+   179,
+   198,
+   28
+  ]
+ },
+ "mz_03.objective": {
+  "id": "0C53AC",
+  "file": "291-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Defeat Blue Destiny Unit 2.",
+  "ink_xywh": [
+   251,
+   179,
+   176,
+   11
+  ]
+ },
+ "mz_10.objective": {
+  "id": "0C4BC4",
+  "file": "293-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Recover all scattered supplies.",
+  "ink_xywh": [
+   251,
+   179,
+   205,
+   11
+  ]
+ },
+ "mz_11.objective": {
+  "id": "0C52F8",
+  "file": "295-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy White Base at anchor.\nDefeat Amuro's Gundam.",
+  "ink_xywh": [
+   251,
+   179,
+   198,
+   26
+  ]
+ },
+ "mz_12.objective": {
+  "id": "0C5244",
+  "file": "297-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Federation weapons.\nProtect the Gaw attack carrier.",
+  "ink_xywh": [
+   251,
+   179,
+   212,
+   26
+  ]
+ },
+ "mz_20.objective": {
+  "id": "0C4810",
+  "file": "299-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.\nProtect the Gallop.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   28
+  ]
+ },
+ "mz_21.objective": {
+  "id": "0C4C58",
+  "file": "301-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy the Federation landship.",
+  "ink_xywh": [
+   251,
+   179,
+   216,
+   11
+  ]
+ },
+ "mz_22.objective": {
+  "id": "0C4A2C",
+  "file": "303-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Guard the prototype MA.\nRepel the enemy MS force.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   28
+  ]
+ },
+ "mz_23.objective": {
+  "id": "0C4944",
+  "file": "305-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Defeat the Gouf.",
+  "ink_xywh": [
+   251,
+   179,
+   106,
+   9
+  ]
+ },
+ "mz_24.objective": {
+  "id": "0C4E00",
+  "file": "307-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Defeat the Dom.",
+  "ink_xywh": [
+   251,
+   179,
+   102,
+   9
+  ]
+ },
+ "mz_30.objective": {
+  "id": "0C5014",
+  "file": "309-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.\nGuard the carrier until takeoff.",
+  "ink_xywh": [
+   251,
+   179,
+   203,
+   26
+  ]
+ },
+ "mz_31.objective": {
+  "id": "0C4F10",
+  "file": "311-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Shoot down the enemy transport.",
+  "ink_xywh": [
+   251,
+   179,
+   217,
+   11
+  ]
+ },
+ "mz_32.objective": {
+  "id": "0C4E68",
+  "file": "313-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Repel the enemy MS force.\nProtect the shuttle.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   26
+  ]
+ },
+ "mz_33.objective": {
+  "id": "0C4F98",
+  "file": "315-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy the Federation landship.",
+  "ink_xywh": [
+   251,
+   179,
+   216,
+   11
+  ]
+ },
+ "mz_34.objective": {
+  "id": "0C51CC",
+  "file": "317-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Defeat the Gelgoog.",
+  "ink_xywh": [
+   251,
+   179,
+   128,
+   11
+  ]
+ },
+ "mz_40.objective": {
+  "id": "0C4768",
+  "file": "319-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Federation MS.\nFinish within the time limit.",
+  "ink_xywh": [
+   251,
+   179,
+   175,
+   26
+  ]
+ },
+ "mz_41.objective": {
+  "id": "0C5094",
+  "file": "321-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy White Base mid-repair.",
+  "ink_xywh": [
+   251,
+   179,
+   202,
+   11
+  ]
+ },
+ "mz_42.objective": {
+  "id": "0C4D74",
+  "file": "323-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Federation MS.",
+  "ink_xywh": [
+   251,
+   179,
+   173,
+   11
+  ]
+ },
+ "mz_43.objective": {
+  "id": "0C48B8",
+  "file": "325-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Federation MS.",
+  "ink_xywh": [
+   251,
+   179,
+   173,
+   11
+  ]
+ },
+ "mz_50.objective": {
+  "id": "0C48B8",
+  "file": "327-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all Federation MS.",
+  "ink_xywh": [
+   251,
+   179,
+   173,
+   11
+  ]
+ },
+ "mz_51.objective": {
+  "id": "0C5430",
+  "file": "329-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Protect the Gaw attack carrier.",
+  "ink_xywh": [
+   251,
+   179,
+   206,
+   9
+  ]
+ },
+ "mz_60.objective": {
+  "id": "0C54C4",
+  "file": "331-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Wipe out the entrance guards.\nSecure access to the tunnels.",
+  "ink_xywh": [
+   250,
+   179,
+   198,
+   26
+  ]
+ },
+ "mz_61.objective": {
+  "id": "0C49A8",
+  "file": "333-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy all guns near the base.",
+  "ink_xywh": [
+   251,
+   179,
+   205,
+   11
+  ]
+ },
+ "mz_62.objective": {
+  "id": "0C4CE0",
+  "file": "335-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy the new Federation MS.",
+  "ink_xywh": [
+   251,
+   179,
+   209,
+   11
+  ]
+ },
+ "mz_70.objective": {
+  "id": "0C5618",
+  "file": "337-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Destroy the prototype MS.",
+  "ink_xywh": [
+   251,
+   179,
+   172,
+   11
+  ]
+ },
+ "mz_71.objective": {
+  "id": "0C5574",
+  "file": "339-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Find the bulkhead switch.\nLock on and approach to open it.",
+  "ink_xywh": [
+   252,
+   179,
+   214,
+   28
+  ]
+ },
+ "mz_72.objective": {
+  "id": "0C56A0",
+  "file": "341-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Wipe out the enemy MS force.",
+  "ink_xywh": [
+   250,
+   179,
+   192,
+   11
+  ]
+ },
+ "mz_73.objective": {
+  "id": "0C5730",
+  "file": "343-6.png",
+  "box": [
+   248,
+   175,
+   477,
+   212
+  ],
+  "text": "Storm the base.\nWipe out the MS guarding it.",
+  "ink_xywh": [
+   250,
+   179,
+   182,
+   28
+  ]
+ }
+}
