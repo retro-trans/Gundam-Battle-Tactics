@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0 • 2026-12-31
+
+First English release for the Japanese PSP disc ULJS-00025 v1.02.
+
+- Includes the campaign text, menu and graphic translations, both ending sequences and all fixes through 0.1.3. The English ISO is byte-identical to that local test build.
+- Added the full xdelta patch for an original ISO, Retro Trans Automatic support, a build manifest, validation results and checksums. No previous public build or DLC requires an upgrade patch.
+
 ## Repository setup • 2026-12-30
 
 - Added contributor instructions, build steps, verification notes and project credits. Kept game data, private drafts, test saves and builds out of Git.

@@ -10,31 +10,32 @@ Join the [Retro Trans Discord](https://discord.gg/nZBZfTDfCP) to share feedback 
 
 ## Play it
 
-**No patch has been published yet.** Version 0.1.3 is a local test build. You can [build it from the English files](#translate-it) with your own copy of the game.
+[Download the v0.8.0 English patch](https://github.com/retro-trans/Gundam-Battle-Tactics/releases/tag/v0.8.0) or [build it from the English files](#translate-it). You need a clean ISO from your own Japanese disc.
 
 ### Apply
 
-| Original disc image | Local patch | Tested output |
-|---|---|---|
-| Japan, ULJS-00025 v1.02, uncompressed ISO, 278,200,320 bytes | `GBT-0.1.3.xdelta` | `GBT-0.1.3.iso` |
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), choose **Automatic**, refresh the catalog and select your original ISO. Choose **Latest** and save to a new ISO. For manual patching, use the asset below.
 
-Use the original Japanese ISO as the source even if you have an earlier English build. If you already have the local patch, put it in `work/output/`, place xdelta3 in `work/bin/` and run the commands below from the repository root. The example writes a separate copy. Choose an unused output filename.
+| Original disc image | Full patch | Tested output |
+|---|---|---|
+| Japan, ULJS-00025 v1.02, uncompressed ISO, 278,200,320 bytes | [`GBT-0.8.0.xdelta`](https://github.com/retro-trans/Gundam-Battle-Tactics/releases/download/v0.8.0/GBT-0.8.0.xdelta) | `GBT-0.8.0.iso` |
+
+Use the original Japanese ISO as the source even if you have an earlier English build. Put the downloaded patch in `work/output/`, place xdelta3 in `work/bin/` and run the commands below from the repository root. The example writes a separate copy. Choose an unused output filename.
 
 ```powershell
 $original = 'Gundam Battle Tactics (Japan) [PSP].iso'
 Get-FileHash -Algorithm SHA256 -LiteralPath $original
-.\work\bin\xdelta3.exe -d -s $original .\work\output\GBT-0.1.3.xdelta .\work\output\applied.iso
+.\work\bin\xdelta3.exe -d -s $original .\work\output\GBT-0.8.0.xdelta .\work\output\applied.iso
 Get-FileHash -Algorithm SHA256 -LiteralPath .\work\output\applied.iso
 ```
 
 | File | SHA-256 of the tested files |
 |---|---|
 | Japanese ISO | `db0831c2eedb3e9576aa5bc6ff5ea04210b95d6ad6f07a368a753611dde68071` |
-| 0.1.3 patch built with these tools | `08b47f2ec9a670b781a344401ab0383df077a8d3f6569d51fd5fccb937f7c23a` |
-| 0.1.3 original local test patch | `49c5e225a3963611b44d0bf64722239a0e257faeb8646f81cd1891da7c53896d` |
+| 0.8.0 full patch | `08b47f2ec9a670b781a344401ab0383df077a8d3f6569d51fd5fccb937f7c23a` |
 | English ISO | `06039f79e2afa9bb1e5ac53f373aceb89e47c35bba33857ad10ff347ceb06cca` |
 
-Both patches produce the same English ISO. The build tools now omit local file paths from the xdelta header.
+Players already using the local 0.1.3 build have the same English ISO. No upgrade is needed.
 
 Back up your saves before playing. The patch keeps the original save ID. We loaded a 0.1.1 pilot in 0.1.3 and verified three test slots after restarting PPSSPP. A stock PSP may reject the unsigned executable.
 
@@ -65,7 +66,7 @@ py -3.11 tools/gbt.py verify
 py -3.11 tools/qa.py --write
 ```
 
-The build writes `work/output/GBT-0.1.3.iso`. Test your changes from a fresh boot so the game loads the new text.
+The build writes `work/output/GBT-0.8.0.iso`. Test your changes from a fresh boot so the game loads the new text.
 
 ## What is here
 

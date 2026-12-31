@@ -5,7 +5,7 @@ import hashlib, struct, re, collections, sys, json, subprocess, os
 from assets import ROOT, SRC, catalog, sets
 import pycdlib
 
-VERSION = "0.1.3"
+VERSION = "0.8.0"
 SHA = "db0831c2eedb3e9576aa5bc6ff5ea04210b95d6ad6f07a368a753611dde68071"
 WORK = ROOT / "work"
 TARGET = WORK / "translation/en/strings.en.json"

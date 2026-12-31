@@ -1,4 +1,4 @@
-# Translation and test coverage • 0.1.3
+# Translation and test coverage • 0.8.0
 
 ## Scope
 
@@ -50,7 +50,7 @@ The isolated PPSSPP run cleared Enemy Advance on 0.1.1 and both Jungle Encounter
 
 ## Remaining scope and compatibility
 
-This is a playable test build. Neither campaign has been completed. Remaining gaps include later unlocks, the bulkhead warning, all rank variants, every possible player name, the developer slideshow, full versus coverage and ad hoc multiplayer. Hardware testing needs a compatible PSP. Multiplayer testing needs another compatible peer.
+The first public build uses the same ISO bytes as the 0.1.3 playtest. Neither campaign has been completed. Remaining gaps include later unlocks, the bulkhead warning, all rank variants, every possible player name, the developer slideshow, full versus coverage and ad hoc multiplayer. Hardware testing needs a compatible PSP. Multiplayer testing needs another compatible peer.
 
 The original logo's Japanese subtitle, save thumbnail, copyright marks, keyboard kana and individual human staff and performer names in the credits are retained. Some original English labels and loading subtitles use the game's spelling. Review of the other 2,319 GIMs was selective. The ten TM2 model textures, embedded model art and opening frames have no exhaustive visual certification. Sound-authoring spreadsheets and lists, update files, fonts, glyph conversion tables, script opcodes and resource paths are preserved. The script scan does not prove that unrecognized fields or images contain no further language.
 
